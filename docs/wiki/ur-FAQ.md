@@ -26,7 +26,7 @@
 
 ## JAR شروع نہیں ہوتا
 
-Minecraft، Fabric Loader، Fabric API اور JAR سب 26.3 یا 26.4 Snapshot 7 سے مطابقت رکھنے چاہییں۔ تنصیب اور مطابقت دیکھیں۔
+Minecraft 26.3، Fabric Loader 0.19.5 یا اس کے بعد کا، Fabric API 0.169.0+26.3 اور Java 25 سب 2.0 build سے مطابقت رکھنے چاہئیں۔ یہ بھی دیکھیں کہ `mods` میں کوئی 1.1.0 JAR باقی نہ ہو۔ دیکھیں [انسٹالیشن](ur-Installation.md) اور [مطابقت](ur-Compatibility.md)۔
 
 ---
 

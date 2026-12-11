@@ -24,7 +24,7 @@ Confira nível 4, Regeneração primária ou secundária e maçã dourada direta
 
 ## O JAR não inicia
 
-Minecraft, Fabric Loader, Fabric API e JAR devem corresponder a 26.3 ou 26.4 Snapshot 7. Consulte instalação e compatibilidade.
+Minecraft 26.3, Fabric Loader 0.19.5 ou posterior, Fabric API 0.169.0+26.3 e Java 25 devem corresponder à versão 2.0. Verifique também se nenhum JAR 1.1.0 restou em `mods`. Consulte [Instalação](pt-Installation.md) e [Compatibilidade](pt-Compatibility.md).
 
 ---
 

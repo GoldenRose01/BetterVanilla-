@@ -4,18 +4,17 @@ Languages: [Italiano](Compatibilita.md) | [English](en-Compatibility.md) | [Espa
 
 | Component | Requirement |
 |---|---|
-| Minecraft Java | 26.3 or 26.4 Snapshot 7 |
-| Mod loader | Fabric Loader compatible with the chosen JAR |
-| API | Fabric API for the same Minecraft version |
-| Java | 25 or later |
-| Multiplayer | Mod installed on both server and clients |
+| Minecraft Java | 26.3 |
+| Mod loader | Fabric Loader 0.19.5 or later |
+| API | Fabric API 0.169.0+26.3 |
+| Java | 25 |
+| Multiplayer | the same sub-mods on server and clients |
 
-Two separate builds are available below. Use only the one for your Minecraft version and add the corresponding Fabric API. Do not mix snapshots, APIs or JARs intended for different versions.
+Version 2.0 is built for Minecraft 26.3 only. The 1.1.0 builds for 26.3 and 26.4 Snapshot 7 are not rebuilt for 2.0.
+
+The core declares `breaks: elevators`: Fabric refuses to start if the monolithic 1.1.0 JAR is installed next to the core, and shows an incompatibility message.
 
 Elevator textures and models use dedicated resources: vanilla resource-pack replacements do not automatically affect elevators. Explicit overrides can be placed under `assets/elevators/`.
-
-- [Minecraft 26.3 — JAR](../../jar/BetterVanilla+-1.1.0-26.3.jar)
-- [Minecraft 26.4 Snapshot 7 — JAR](../../jar/BetterVanilla+-1.1.0-26.4-snapshot-7.jar)
 
 ---
 
@@ -28,6 +27,7 @@ Elevator textures and models use dedicated resources: vanilla resource-pack repl
 - [Cauldrons](en-Cauldrons.md)
 - [Beacon bonus](en-Beacon.md)
 - [Commands](en-Commands.md)
+- [Migration](en-Migration.md)
 - [Release 1.1.0](en-Release-1.1.0.md)
 - [Compatibility](en-Compatibility.md)
 - [Frequently asked questions](en-FAQ.md)

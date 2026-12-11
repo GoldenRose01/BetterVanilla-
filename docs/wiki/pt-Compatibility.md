@@ -4,18 +4,17 @@ Idiomas: [Italiano](Compatibilita.md) | [English](en-Compatibility.md) | [Españ
 
 | Componente | Requisito |
 |---|---|
-| Minecraft Java | 26.3 ou 26.4 Snapshot 7 |
-| Carregador | Fabric Loader compatível com o JAR |
-| API | Fabric API da mesma versão de Minecraft |
-| Java | 25 ou superior |
-| Multijogador | Mod no servidor e nos clientes |
+| Minecraft Java | 26.3 |
+| Mod loader | Fabric Loader 0.19.5 ou posterior |
+| API | Fabric API 0.169.0+26.3 |
+| Java | 25 |
+| Multijogador | os mesmos sub-mods no servidor e nos clientes |
 
-Há duas compilações distintas abaixo. Use apenas a da sua versão de Minecraft e a Fabric API correspondente. Não misture snapshots, APIs ou JARs de versões diferentes.
+A versão 2.0 é construída apenas para Minecraft 26.3. As versões 1.1.0 para 26.3 e 26.4 Snapshot 7 não são recompiladas para a 2.0.
 
-Texturas e modelos dos elevadores usam recursos próprios. Pacotes Vanilla não os alteram automaticamente; substituições explícitas podem ser colocadas em `assets/elevators/`.
+O core declara `breaks: elevators`: se o JAR monolítico 1.1.0 estiver instalado junto do core, o Fabric se recusa a iniciar e mostra uma mensagem de incompatibilidade.
 
-- [Minecraft 26.3 — JAR](../../jar/BetterVanilla+-1.1.0-26.3.jar)
-- [Minecraft 26.4 Snapshot 7 — JAR](../../jar/BetterVanilla+-1.1.0-26.4-snapshot-7.jar)
+As texturas e modelos dos elevadores usam recursos próprios: as substituições vanilla de pacotes de recursos não os afetam automaticamente. Sobrescritas explícitas podem ser colocadas em `assets/elevators/`.
 
 ---
 
@@ -26,8 +25,9 @@ Texturas e modelos dos elevadores usam recursos próprios. Pacotes Vanilla não 
 - [Elevadores](pt-Elevators.md)
 - [Receitas](pt-Recipes.md)
 - [Caldeirões](pt-Cauldrons.md)
-- [Bônus do sinalizador](pt-Beacon.md)
+- [Beacon](pt-Beacon.md)
 - [Comandos](pt-Commands.md)
+- [Migração](pt-Migration.md)
 - [Versão 1.1.0](pt-Release-1.1.0.md)
 - [Compatibilidade](pt-Compatibility.md)
 - [Perguntas frequentes](pt-FAQ.md)

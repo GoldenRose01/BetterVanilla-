@@ -1,49 +1,62 @@
-# स्थापना
+# इंस्टॉलेशन
 
 भाषाएँ: [Italiano](Installazione.md) | [English](en-Installation.md) | [Español](es-Installation.md) | [简体中文](zh-Installation.md) | [हिन्दी](hi-Installation.md) | [العربية](ar-Installation.md) | [Português](pt-Installation.md) | [বাংলা](bn-Installation.md) | [Русский](ru-Installation.md) | [اردو](ur-Installation.md)
 
 ## आवश्यकताएँ
 
-- चुने हुए JAR के अनुसार Minecraft Java **26.3** या **26.4 Snapshot 7**।
-- गेम संस्करण के अनुकूल Fabric Loader।
-- उसी Minecraft संस्करण का Fabric API।
-- Java 25 या नया।
+- Minecraft Java **26.3**।
+- Fabric Loader **0.19.5** या बाद का।
+- Fabric API **0.169.0+26.3**।
+- Java **25**।
 
-## स्थापना
+## कौन-से JAR इंस्टॉल करें
 
-1. चुने हुए Minecraft संस्करण के लिए Fabric Loader स्थापित करें।
-2. अनुकूल Fabric API को `mods` में जोड़ें।
-3. BetterVanilla+ 1.1.0 का **केवल एक** JAR `mods` में कॉपी करें।
-4. संबंधित Fabric प्रोफ़ाइल से Minecraft चलाएँ।
+हमेशा **core** इंस्टॉल करें, फिर केवल ज़रूरी sub-mods जोड़ें। sub-mods एक-दूसरे पर निर्भर नहीं हैं।
 
-नीचे दिए डाउनलोड में से एक चुनें; दोनों को एक ही प्रोफ़ाइल में स्थापित न करें।
+| JAR | सामग्री | ज़रूरी |
+|---|---|---|
+| `BetterVanilla+-core-<संस्करण>-26.3.jar` | कॉन्फ़िगरेशन और `/gameset` | हाँ |
+| `BetterVanilla+-elevators-<संस्करण>-26.3.jar` | elevators | नहीं |
+| `BetterVanilla+-beacon-<संस्करण>-26.3.jar` | beacon पर सुनहरा सेब | नहीं |
+| `BetterVanilla+-cauldrons-<संस्करण>-26.3.jar` | cauldrons | नहीं |
+| `BetterVanilla+-treecut-<संस्करण>-26.3.jar` | पेड़ काटना | नहीं |
+| `BetterVanilla+-keepinventory-<संस्करण>-26.3.jar` | व्यक्तिगत keep-inventory | नहीं |
+| `BetterVanilla+-villagertrade-<संस्करण>-26.3.jar` | villager ट्रेड संपादक | नहीं |
+| `BetterVanilla+-underwatertorch-<संस्करण>-26.3.jar` | पानी के अंदर glow torch (वैकल्पिक, बंद) | नहीं |
+| `BetterVanilla+-glisteringmelon-<संस्करण>-26.3.jar` | glistering melon block (वैकल्पिक, बंद) | नहीं |
+| `BetterVanilla+-trainingdummy-<संस्करण>-26.3.jar` | training dummy (वैकल्पिक, बंद) | नहीं |
 
-## सर्वर और क्लाइंट
+हर sub-mod को core चाहिए।
 
-लिफ्ट इस्तेमाल करने और कस्टम आइटम देखने के लिए मॉड सर्वर और हर क्लाइंट पर होना चाहिए। एकल खिलाड़ी का एकीकृत सर्वर स्थानीय प्रोफ़ाइल की स्थापना ही इस्तेमाल करता है। इन्हीं परिवेशों में Fabric API भी होना चाहिए।
+## इंस्टॉल करें
 
-कमांड और ग्रामीणों के बदलाव सर्वर पर चलते हैं। लिफ्ट गतिविधि के कण क्लाइंट प्रभाव हैं और मॉड स्थापित करने वाले खिलाड़ियों को दिखाई देते हैं।
+1. Minecraft 26.3 के लिए Fabric Loader इंस्टॉल करें।
+2. Fabric API, core और चुने हुए sub-mods को `mods` फ़ोल्डर में कॉपी करें।
+3. कोई भी 1.1.0 JAR हटा दें। core उसके साथ शुरू नहीं होता। देखें [Migration](hi-Migration.md)।
+4. Fabric प्रोफ़ाइल से Minecraft शुरू करें।
 
-## प्रोजेक्ट बिल्ड
+## सर्वर और client
 
-JDK 25 के साथ Windows पर `gradlew.bat build` चलाएँ। विकास JAR `build/libs/` में बनता है; वितरित बिल्ड `jar/` में हैं।
+सर्वर और हर जुड़ने वाले client पर एक ही sub-mods इंस्टॉल करें। जिस sub-mod की कमी हो, उसके ब्लॉक अज्ञात ब्लॉक के रूप में दिखेंगे। कमांड और सेटिंग सर्वर पर चलती हैं; elevator के कण elevators sub-mod का client-प्रभाव हैं।
 
-- [Minecraft 26.3 — JAR](../../jar/BetterVanilla+-1.1.0-26.3.jar)
-- [Minecraft 26.4 Snapshot 7 — JAR](../../jar/BetterVanilla+-1.1.0-26.4-snapshot-7.jar)
+## स्रोत से बिल्ड
+
+JDK 25 के साथ `./gradlew build` चलाएँ (Windows पर `gradlew.bat build`)। सभी मॉड्यूल के JAR `*/build/libs/` में होंगे। स्वचालित बिल्ड रिपॉज़िटरी के **Actions** टैब में मिलते हैं।
 
 ---
 
-## विषय सूची
+## सूची
 
 - [मुखपृष्ठ](hi-Home.md)
-- [स्थापना](hi-Installation.md)
-- [लिफ्ट](hi-Elevators.md)
-- [निर्माण विधियाँ](hi-Recipes.md)
-- [कड़ाहे](hi-Cauldrons.md)
-- [बीकन बोनस](hi-Beacon.md)
+- [इंस्टॉलेशन](hi-Installation.md)
+- [Elevators](hi-Elevators.md)
+- [रेसिपी](hi-Recipes.md)
+- [Cauldrons](hi-Cauldrons.md)
+- [Beacon](hi-Beacon.md)
 - [कमांड](hi-Commands.md)
+- [Migration](hi-Migration.md)
 - [संस्करण 1.1.0](hi-Release-1.1.0.md)
-- [अनुकूलता](hi-Compatibility.md)
+- [संगतता](hi-Compatibility.md)
 - [अक्सर पूछे जाने वाले प्रश्न](hi-FAQ.md)
 
-[रिपॉज़िटरी](https://github.com/GoldenRose01/BetterVanilla-) | [समस्या बताएँ](https://github.com/GoldenRose01/BetterVanilla-/issues)
+[रिपॉज़िटरी](https://github.com/GoldenRose01/BetterVanilla-) | [समस्या दर्ज करें](https://github.com/GoldenRose01/BetterVanilla-/issues)

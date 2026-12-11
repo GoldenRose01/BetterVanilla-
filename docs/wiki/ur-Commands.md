@@ -1,60 +1,60 @@
-<div dir="rtl" lang="ur">
-
 # کمانڈز
 
 زبانیں: [Italiano](Comandi.md) | [English](en-Commands.md) | [Español](es-Commands.md) | [简体中文](zh-Commands.md) | [हिन्दी](hi-Commands.md) | [العربية](ar-Commands.md) | [Português](pt-Commands.md) | [বাংলা](bn-Commands.md) | [Русский](ru-Commands.md) | [اردو](ur-Commands.md)
 
-`/gameset` کمانڈز کے لیے Minecraft کی انتظامی اجازت `COMMANDS_GAMEMASTER` چاہیے۔ KeepInventory کا ہدف کھلاڑی آن لائن ہونا چاہیے۔
+تمام `/gameset` کمانڈز کے لیے `COMMANDS_GAMEMASTER` اجازت درکار ہے۔ core ایک ہی `/gameset` روٹ رجسٹر کرتا ہے؛ ہر انسٹال شدہ sub-mod اپنی شاخ شامل کرتا ہے، اس لیے صرف انسٹال شدہ sub-mods کی کمانڈز دکھائی دیتی ہیں۔
 
-## ذاتی KeepInventory
-
-<div dir="ltr">
+## ذاتی KeepInventory (`keepinventory`)
 
 ```text
-/gameset player keepinventory on <player>
-/gameset player keepinventory off <player>
+/gameset player keepinventory on <کھلاڑی>
+/gameset player keepinventory off <کھلاڑی>
 ```
 
-</div>
+دیے گئے کھلاڑی کے موت پر انوینٹری اور تجربہ برقرار رکھنے یا نہ رکھنے کو فعال یا غیر فعال کرتا ہے۔ یہ ترتیب ذاتی ہے، `keepInventory` گیم رول سے آزاد ہے، اور کھلاڑی کے ڈیٹا کے ساتھ محفوظ ہوتی ہے۔ کھلاڑی آن لائن ہونا چاہیے۔
 
-مخصوص کھلاڑی کی موت پر انوینٹری اور تجربہ محفوظ رکھنا فعال یا غیر فعال کرتا ہے۔ یہ ذاتی ترتیب عالمی `keepInventory` اصول سے آزاد ہے اور کھلاڑی کے ڈیٹا میں محفوظ ہوتی ہے۔
-
-## دیہاتی کی تجارت کا ایڈیٹر
-
-<div dir="ltr">
+## Villager ٹریڈ ایڈیٹر (`villagertrade`)
 
 ```text
 /gameset villagertrade
 ```
 
-</div>
+افقی طور پر تقریباً 16 بلاکس کے اندر قریب ترین villager کا ایڈیٹر کھولتا ہے۔ آفرز بنائیں، بدلیں یا حذف کریں: لاگت کی چیز اور مقدار، اختیاری دوسری لاگت، نتیجہ، اور زیادہ سے زیادہ استعمال کی تعداد۔ کوئی چیز اٹھا کر اس کے سلاٹ پر کلک کریں: مینو قسم کاپی کرتا ہے، ہاتھ میں موجود چیز خرچ نہیں ہوتی۔
 
-افقی طور پر تقریباً 16 بلاک کے اندر قریب ترین دیہاتی کا ایڈیٹر کھولتا ہے۔ پیشکشیں بنائیں، بدلیں یا حذف کریں، اور طے کریں:
+## درخت کاٹنا (`treecut`)
 
-- بنیادی قیمت کی شے اور مقدار۔
-- اختیاری دوسری قیمت کی شے اور مقدار۔
-- حاصل ہونے والی شے اور مقدار۔
-- استعمال کی زیادہ سے زیادہ تعداد۔
+```text
+/gameset treecut off
+/gameset treecut fell
+/gameset treecut chop
+```
 
-انوینٹری میں شے اٹھا کر ایڈیٹر کے متعلقہ خانے پر کلک کریں۔ مینو اس کی قسم نقل کرتا ہے، کرسر پر موجود شے خرچ نہیں کرتا۔ دیہاتی نہ ملے تو غلطی کا پیغام آتا ہے۔
+sneak کرتے ہوئے کلہاڑی سے کاٹنے کا طریقہ طے کرتا ہے: `off` (vanilla توڑ پھوڑ)، `fell` (ایک وقت میں ایک لاگ، درخت گرتا ہے) یا `chop` (پورا درخت)۔ یہ موڈ `config/bettervanilla/config.json` میں محفوظ ہوتا ہے۔
 
-محفوظ تبدیلیاں دیہاتی پر لاگو ہوتی ہیں اور دنیا میں برقرار رہتی ہیں۔ مینو کھلا ہو تو دیہاتی کے قریب رہیں۔
+## اختیاری فیچرز (`underwatertorch`، `glisteringmelon`، `trainingdummy`)
+
+```text
+/gameset glow_torch [on|off]
+/gameset glistering_melon_block [on|off]
+/gameset training_dummy [on|off]
+```
+
+بغیر آرگومنٹ کے موجودہ حالت دکھاتا ہے۔ `on` یا `off` کے ساتھ سوئچ بدلتا ہے۔ ترکیبیں بھی بدلتی ہیں: اس کے بعد `/reload` چلائیں (یا سرور دوبارہ شروع کریں)۔ تمام اختیاری فیچرز پہلے سے بند ہیں۔
 
 ---
 
 ## فہرست
 
 - [مرکزی صفحہ](ur-Home.md)
-- [تنصیب](ur-Installation.md)
-- [لفٹیں](ur-Elevators.md)
-- [بنانے کی ترکیبیں](ur-Recipes.md)
-- [کڑاہے](ur-Cauldrons.md)
-- [بیکن بونس](ur-Beacon.md)
+- [انسٹالیشن](ur-Installation.md)
+- [Elevators](ur-Elevators.md)
+- [ترکیبیں](ur-Recipes.md)
+- [Cauldrons](ur-Cauldrons.md)
+- [Beacon](ur-Beacon.md)
 - [کمانڈز](ur-Commands.md)
-- [نسخہ 1.1.0](ur-Release-1.1.0.md)
+- [Migration](ur-Migration.md)
+- [ورژن 1.1.0](ur-Release-1.1.0.md)
 - [مطابقت](ur-Compatibility.md)
 - [عام سوالات](ur-FAQ.md)
 
-[ریپوزٹری](https://github.com/GoldenRose01/BetterVanilla-) | [مسئلے کی اطلاع دیں](https://github.com/GoldenRose01/BetterVanilla-/issues)
-
-</div>
+[ریپوزٹری](https://github.com/GoldenRose01/BetterVanilla-) | [مسئلہ رپورٹ کریں](https://github.com/GoldenRose01/BetterVanilla-/issues)

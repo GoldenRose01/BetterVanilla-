@@ -2,24 +2,27 @@
 
 Idiomas: [Italiano](Home.md) | [English](en-Home.md) | [Español](es-Home.md) | [简体中文](zh-Home.md) | [हिन्दी](hi-Home.md) | [العربية](ar-Home.md) | [Português](pt-Home.md) | [বাংলা](bn-Home.md) | [Русский](ru-Home.md) | [اردو](ur-Home.md)
 
-**BetterVanilla+ 1.1.0 | Minecraft 26.3 / 26.4 Snapshot 7 | Fabric**
+**BetterVanilla+ 2.0.0-alpha.1 | Minecraft 26.3 | Fabric | Java 25**
 
-Recursos inspirados no Vanilla: elevadores fabricáveis, interações com caldeirões e sinalizadores e ferramentas administrativas para jogadores e aldeões.
+O BetterVanilla+ é dividido em um **core** e em sub-mods separados. O core fornece a configuração compartilhada e o comando `/gameset`. Cada função é um sub-mod: instale apenas os que quiser.
 
 ## Comece em três passos
 
-1. Instale Fabric Loader e Fabric API para a versão de Minecraft correspondente ao JAR.
-2. Coloque BetterVanilla+ em `mods` no servidor e em cada cliente. No modo individual, instale no perfil do jogo.
-3. Entre no mundo, fabrique um elevador ou use `/gameset` com as permissões necessárias.
+1. Instale o Fabric Loader 0.19.5 ou posterior, a Fabric API 0.169.0+26.3 e o JAR do **core**.
+2. Adicione os sub-mods desejados, por exemplo `elevators`, `beacon` ou `cauldrons`.
+3. Instale o mesmo conjunto no servidor e em cada cliente que se conectar.
 
-## Recursos
+## Sub-mods
 
-- **Elevadores:** 29 variantes com texturas próprias, receitas individuais, aba criativa e teletransporte vertical.
-- **Caldeirões:** transformam terra em lama e pó de concreto em concreto da mesma cor quando jogados na água.
-- **Sinalizadores:** uma maçã dourada sobre um sinalizador completo com Regeneração concede Saturação V aos jogadores próximos.
-- **Administração:** KeepInventory individual e editor interativo das trocas do aldeão mais próximo.
+- **Elevadores:** 29 variantes com texturas, receitas, aba criativa e teletransporte vertical.
+- **Beacon:** uma maçã dourada em um beacon completo concede Saturação V aos jogadores próximos.
+- **Caldeirões:** terra vira lama e pó de concreto vira concreto nos caldeirões com água.
+- **TreeCut:** derrube árvores inteiras com machado ao agachar.
+- **KeepInventory:** retenção pessoal do inventário e da experiência ao morrer.
+- **Negociações de aldeões:** editor interativo das ofertas do aldeão mais próximo.
+- **Opcionais, desativados por padrão:** tocha subaquática, bloco de melão reluzente e boneco de treino.
 
-As páginas temáticas explicam condições e limites. A versão 1.1.0 está disponível para Minecraft 26.3 e 26.4 Snapshot 7.
+Veio da versão 1.1.0? Leia antes a [Migração](pt-Migration.md).
 
 ---
 
@@ -30,8 +33,9 @@ As páginas temáticas explicam condições e limites. A versão 1.1.0 está dis
 - [Elevadores](pt-Elevators.md)
 - [Receitas](pt-Recipes.md)
 - [Caldeirões](pt-Cauldrons.md)
-- [Bônus do sinalizador](pt-Beacon.md)
+- [Beacon](pt-Beacon.md)
 - [Comandos](pt-Commands.md)
+- [Migração](pt-Migration.md)
 - [Versão 1.1.0](pt-Release-1.1.0.md)
 - [Compatibilidade](pt-Compatibility.md)
 - [Perguntas frequentes](pt-FAQ.md)

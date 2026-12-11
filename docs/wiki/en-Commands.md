@@ -2,33 +2,44 @@
 
 Languages: [Italiano](Comandi.md) | [English](en-Commands.md) | [Español](es-Commands.md) | [简体中文](zh-Commands.md) | [हिन्दी](hi-Commands.md) | [العربية](ar-Commands.md) | [Português](pt-Commands.md) | [বাংলা](bn-Commands.md) | [Русский](ru-Commands.md) | [اردو](ur-Commands.md)
 
-The `/gameset` commands require Minecraft's `COMMANDS_GAMEMASTER` administrative permission. The player targeted by KeepInventory must be online.
+All `/gameset` commands require the `COMMANDS_GAMEMASTER` permission. The core registers a single `/gameset` root; each installed sub-mod adds its own branch, so only the commands of installed sub-mods appear.
 
-## Personal KeepInventory
+## Personal KeepInventory (`keepinventory`)
 
 ```text
 /gameset player keepinventory on <player>
 /gameset player keepinventory off <player>
 ```
 
-Enable or disable retaining the selected player's inventory and experience on death. This personal setting is independent of the global `keepInventory` gamerule and is saved with player data.
+Keeps or drops the inventory and experience of the given player on death. The setting is personal, independent of the `keepInventory` gamerule, and saved with player data. The player must be online.
 
-## Villager trade editor
+## Villager trade editor (`villagertrade`)
 
 ```text
 /gameset villagertrade
 ```
 
-Opens the editor for the nearest villager within approximately 16 blocks horizontally. Create, edit or delete offers, setting:
+Opens the editor for the nearest villager within about 16 blocks horizontally. Create, edit or delete offers, setting the cost item and quantity, an optional second cost, the result, and the maximum number of uses. Pick up an item and click its slot: the menu copies the type without consuming the held item.
 
-- Main cost item and quantity.
-- Optional second cost item and quantity.
-- Result item and quantity.
-- Maximum number of uses.
+## Tree cutting (`treecut`)
 
-Pick up an item in your inventory and click the corresponding editor slot. The menu copies its type without consuming the held item. If no villager is found, the command displays an error.
+```text
+/gameset treecut off
+/gameset treecut fell
+/gameset treecut chop
+```
 
-Saved changes are assigned to the villager and persist in the world. Stay near the villager while the menu is open.
+Sets the mode for sneaking with an axe: `off` (vanilla breaking), `fell` (one log at a time, the tree falls) or `chop` (the whole tree). The mode is saved in `config/bettervanilla/config.json`.
+
+## Optional features (`underwatertorch`, `glisteringmelon`, `trainingdummy`)
+
+```text
+/gameset glow_torch [on|off]
+/gameset glistering_melon_block [on|off]
+/gameset training_dummy [on|off]
+```
+
+Without an argument, shows the current state. With `on` or `off`, changes the switch. Recipes change too: run `/reload` (or restart the server) afterwards. All optional features are off by default.
 
 ---
 
@@ -41,6 +52,7 @@ Saved changes are assigned to the villager and persist in the world. Stay near t
 - [Cauldrons](en-Cauldrons.md)
 - [Beacon bonus](en-Beacon.md)
 - [Commands](en-Commands.md)
+- [Migration](en-Migration.md)
 - [Release 1.1.0](en-Release-1.1.0.md)
 - [Compatibility](en-Compatibility.md)
 - [Frequently asked questions](en-FAQ.md)

@@ -24,4 +24,4 @@ Serve un calderone d’acqua. Le conversioni supportate sono terra, terra steril
 
 ## Il JAR non si avvia
 
-Controlla che Minecraft, Fabric Loader, Fabric API e JAR corrispondano tutti alla stessa versione: 26.3 oppure 26.4 Snapshot 7. Consulta [Installazione](Installazione.md) e [Compatibilità](Compatibilita.md).
+Controlla che Minecraft 26.3, Fabric Loader 0.19.5 o successivo, Fabric API 0.169.0+26.3 e Java 25 corrispondano alla versione 2.0. Verifica anche che in `mods` non sia rimasto alcun JAR 1.1.0. Consulta [Installazione](Installazione.md) e [Compatibilità](Compatibilita.md).

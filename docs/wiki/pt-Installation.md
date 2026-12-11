@@ -4,32 +4,44 @@ Idiomas: [Italiano](Installazione.md) | [English](en-Installation.md) | [Españo
 
 ## Requisitos
 
-- Minecraft Java **26.3** ou **26.4 Snapshot 7**, conforme o JAR escolhido.
-- Fabric Loader compatível com o jogo.
-- Fabric API para a mesma versão de Minecraft.
-- Java 25 ou superior.
+- Minecraft Java **26.3**.
+- Fabric Loader **0.19.5** ou posterior.
+- Fabric API **0.169.0+26.3**.
+- Java **25**.
+
+## Quais JARs instalar
+
+Instale sempre o **core** e depois adicione apenas os sub-mods de que precisar. Os sub-mods não dependem uns dos outros.
+
+| JAR | Conteúdo | Obrigatório |
+|---|---|---|
+| `BetterVanilla+-core-<versão>-26.3.jar` | configuração e `/gameset` | sim |
+| `BetterVanilla+-elevators-<versão>-26.3.jar` | elevadores | não |
+| `BetterVanilla+-beacon-<versão>-26.3.jar` | maçã dourada em beacons | não |
+| `BetterVanilla+-cauldrons-<versão>-26.3.jar` | caldeirões | não |
+| `BetterVanilla+-treecut-<versão>-26.3.jar` | corte de árvores | não |
+| `BetterVanilla+-keepinventory-<versão>-26.3.jar` | keep-inventory pessoal | não |
+| `BetterVanilla+-villagertrade-<versão>-26.3.jar` | editor de negociações de aldeões | não |
+| `BetterVanilla+-underwatertorch-<versão>-26.3.jar` | tocha subaquática (opcional, desativada) | não |
+| `BetterVanilla+-glisteringmelon-<versão>-26.3.jar` | bloco de melão reluzente (opcional, desativado) | não |
+| `BetterVanilla+-trainingdummy-<versão>-26.3.jar` | boneco de treino (opcional, desativado) | não |
+
+Cada sub-mod requer o core.
 
 ## Instalar
 
-1. Instale Fabric Loader para a versão escolhida.
-2. Adicione Fabric API compatível a `mods`.
-3. Copie **apenas um** JAR de BetterVanilla+ 1.1.0 para `mods`.
-4. Inicie Minecraft com o perfil Fabric correspondente.
+1. Instale o Fabric Loader para Minecraft 26.3.
+2. Copie a Fabric API, o core e os sub-mods escolhidos para a pasta `mods`.
+3. Remova qualquer JAR 1.1.0. O core não inicia junto com ele. Veja [Migração](pt-Migration.md).
+4. Inicie o Minecraft com o perfil Fabric.
 
-Escolha um dos downloads abaixo; não instale ambos no mesmo perfil.
+## Servidor e cliente
 
-## Servidor e clientes
+Instale os mesmos sub-mods no servidor e em cada cliente que se conectar. Um bloco de um sub-mod ausente aparece como bloco desconhecido. Comandos e configurações são executados no servidor; as partículas dos elevadores são um efeito do cliente do sub-mod elevators.
 
-Instale a mod no servidor e em todos os clientes para usar elevadores e ver itens personalizados. No modo individual, o servidor integrado compartilha a instalação local. Fabric API deve estar presente nos mesmos ambientes.
+## Compilar a partir do código
 
-Comandos e alterações nos aldeões são executados no servidor. As partículas de atividade são um efeito do cliente, visível para quem tem a mod instalada.
-
-## Compilar
-
-Com JDK 25, execute `gradlew.bat build` no Windows. O JAR de desenvolvimento fica em `build/libs/`; as versões distribuídas ficam em `jar/`.
-
-- [Minecraft 26.3 — JAR](../../jar/BetterVanilla+-1.1.0-26.3.jar)
-- [Minecraft 26.4 Snapshot 7 — JAR](../../jar/BetterVanilla+-1.1.0-26.4-snapshot-7.jar)
+Com JDK 25, execute `./gradlew build` (no Windows, `gradlew.bat build`). Os JARs de todos os módulos ficam em `*/build/libs/`. Builds automáticos estão na aba **Actions** do repositório.
 
 ---
 
@@ -40,8 +52,9 @@ Com JDK 25, execute `gradlew.bat build` no Windows. O JAR de desenvolvimento fic
 - [Elevadores](pt-Elevators.md)
 - [Receitas](pt-Recipes.md)
 - [Caldeirões](pt-Cauldrons.md)
-- [Bônus do sinalizador](pt-Beacon.md)
+- [Beacon](pt-Beacon.md)
 - [Comandos](pt-Commands.md)
+- [Migração](pt-Migration.md)
 - [Versão 1.1.0](pt-Release-1.1.0.md)
 - [Compatibilidade](pt-Compatibility.md)
 - [Perguntas frequentes](pt-FAQ.md)

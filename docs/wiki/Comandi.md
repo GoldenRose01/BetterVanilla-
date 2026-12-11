@@ -2,7 +2,6 @@
 
 Lingue: [Italiano](Comandi.md) | [English](en-Commands.md) | [Español](es-Commands.md) | [简体中文](zh-Commands.md) | [हिन्दी](hi-Commands.md) | [العربية](ar-Commands.md) | [Português](pt-Commands.md) | [বাংলা](bn-Commands.md) | [Русский](ru-Commands.md) | [اردو](ur-Commands.md)
 
-> Le altre lingue di questa pagina descrivono ancora la versione 1.1.0 e vanno aggiornate.
 
 Tutti i comandi `/gameset` richiedono il permesso `COMMANDS_GAMEMASTER`. Il core registra un solo comando `/gameset`;
 ogni sub-mod aggiunge il proprio ramo, quindi compaiono solo i comandi dei moduli installati.

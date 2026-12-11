@@ -1,43 +1,43 @@
-<div dir="rtl" lang="ur">
-
 # مرکزی صفحہ
 
 زبانیں: [Italiano](Home.md) | [English](en-Home.md) | [Español](es-Home.md) | [简体中文](zh-Home.md) | [हिन्दी](hi-Home.md) | [العربية](ar-Home.md) | [Português](pt-Home.md) | [বাংলা](bn-Home.md) | [Русский](ru-Home.md) | [اردو](ur-Home.md)
 
-**BetterVanilla+ 1.1.0 | Minecraft 26.3 / 26.4 Snapshot 7 | Fabric**
+**BetterVanilla+ 2.0.0-alpha.1 | Minecraft 26.3 | Fabric | Java 25**
 
-Vanilla سے متاثر سہولیات: بنائی جا سکنے والی لفٹیں، کڑاہوں اور بیکن کے ساتھ تعامل، اور کھلاڑیوں اور دیہاتیوں کے انتظام کے اوزار۔
+BetterVanilla+ اب ایک **core** اور الگ الگ sub-mods میں تقسیم ہے۔ core مشترکہ کنفیگریشن اور `/gameset` کمانڈ فراہم کرتا ہے۔ ہر فیچر ایک sub-mod ہے: صرف وہی انسٹال کریں جو چاہئیں۔
 
-## تین قدموں میں آغاز
+## تین مراحل میں شروع کریں
 
-1. JAR کے Minecraft نسخے کے مطابق Fabric Loader اور Fabric API نصب کریں۔
-2. سرور اور ہر جڑنے والے کلائنٹ کے `mods` فولڈر میں BetterVanilla+ رکھیں۔ اکیلے کھیلنے کے لیے گیم پروفائل میں تنصیب کافی ہے۔
-3. دنیا میں داخل ہو کر لفٹ بنائیں، یا مطلوبہ اجازت کے ساتھ `/gameset` استعمال کریں۔
+1. Fabric Loader 0.19.5 یا اس کے بعد کا، Fabric API 0.169.0+26.3 اور **core** JAR انسٹال کریں۔
+2. جو sub-mods چاہئیں شامل کریں، مثلاً `elevators`، `beacon` یا `cauldrons`۔
+3. سرور اور ہر جڑنے والے client پر وہی سیٹ انسٹال کریں۔
 
-## سہولیات
+## Sub-mods
 
-- **لفٹیں:** 29 اقسام، مخصوص ٹیکسچر، الگ ترکیبیں، کری ایٹو ٹیب اور عمودی ٹیلی پورٹ۔
-- **کڑاہے:** پانی والے کڑاہے میں مٹی ڈالنے سے کیچڑ اور کنکریٹ پاؤڈر ڈالنے سے اسی رنگ کا کنکریٹ بنتا ہے۔
-- **بیکن:** Regeneration منتخب مکمل بیکن پر سنہری سیب ڈالنے سے قریبی کھلاڑیوں کو Saturation V ملتا ہے۔
-- **انتظام:** ذاتی KeepInventory اور قریب ترین دیہاتی کی تجارت کا تعاملی ایڈیٹر۔
+- **Elevators:** 29 اقسام، مخصوص ٹیکسچرز، ترکیبیں، creative ٹیب اور عمودی ٹیلی پورٹ۔
+- **Beacon:** مکمل beacon پر سنہری سیب قریبی کھلاڑیوں کو Saturation V دیتا ہے۔
+- **Cauldrons:** پانی والے cauldron میں مٹی سے کیچڑ اور کنکریٹ پاؤڈر سے کنکریٹ۔
+- **TreeCut:** sneak کرتے ہوئے کلہاڑی سے پورا درخت کاٹیں۔
+- **KeepInventory:** موت پر ذاتی طور پر انوینٹری اور تجربہ محفوظ رکھنا۔
+- **Villager trades:** قریبی villager کی آفرز کا انٹرایکٹو ایڈیٹر۔
+- **اختیاری، پہلے سے بند:** پانی کے اندر glow torch، glistering melon block اور training dummy۔
 
-متعلقہ صفحات شرائط اور حدود بیان کرتے ہیں۔ نسخہ 1.1.0 Minecraft 26.3 اور 26.4 Snapshot 7 کے لیے دستیاب ہے۔
+ورژن 1.1.0 سے آ رہے ہیں؟ اپڈیٹ سے پہلے [Migration](ur-Migration.md) پڑھیں۔
 
 ---
 
 ## فہرست
 
 - [مرکزی صفحہ](ur-Home.md)
-- [تنصیب](ur-Installation.md)
-- [لفٹیں](ur-Elevators.md)
-- [بنانے کی ترکیبیں](ur-Recipes.md)
-- [کڑاہے](ur-Cauldrons.md)
-- [بیکن بونس](ur-Beacon.md)
+- [انسٹالیشن](ur-Installation.md)
+- [Elevators](ur-Elevators.md)
+- [ترکیبیں](ur-Recipes.md)
+- [Cauldrons](ur-Cauldrons.md)
+- [Beacon](ur-Beacon.md)
 - [کمانڈز](ur-Commands.md)
-- [نسخہ 1.1.0](ur-Release-1.1.0.md)
+- [Migration](ur-Migration.md)
+- [ورژن 1.1.0](ur-Release-1.1.0.md)
 - [مطابقت](ur-Compatibility.md)
 - [عام سوالات](ur-FAQ.md)
 
-[ریپوزٹری](https://github.com/GoldenRose01/BetterVanilla-) | [مسئلے کی اطلاع دیں](https://github.com/GoldenRose01/BetterVanilla-/issues)
-
-</div>
+[ریپوزٹری](https://github.com/GoldenRose01/BetterVanilla-) | [مسئلہ رپورٹ کریں](https://github.com/GoldenRose01/BetterVanilla-/issues)

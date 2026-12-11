@@ -1,44 +1,45 @@
-<div dir="rtl" lang="ar">
-
 # الأوامر
 
 اللغات: [Italiano](Comandi.md) | [English](en-Commands.md) | [Español](es-Commands.md) | [简体中文](zh-Commands.md) | [हिन्दी](hi-Commands.md) | [العربية](ar-Commands.md) | [Português](pt-Commands.md) | [বাংলা](bn-Commands.md) | [Русский](ru-Commands.md) | [اردو](ur-Commands.md)
 
-تتطلب أوامر `/gameset` الصلاحية الإدارية `COMMANDS_GAMEMASTER`. يجب أن يكون اللاعب المحدد لـKeepInventory متصلًا.
+تتطلب كل أوامر `/gameset` صلاحية `COMMANDS_GAMEMASTER`. يسجّل core أمر `/gameset` واحدًا؛ وتضيف كل إضافة فرعية مثبّتة فرعها الخاص، فلا تظهر إلا أوامر الإضافات المثبّتة.
 
-## KeepInventory الفردي
-
-<div dir="ltr">
+## KeepInventory الشخصي (`keepinventory`)
 
 ```text
-/gameset player keepinventory on <player>
-/gameset player keepinventory off <player>
+/gameset player keepinventory on <اللاعب>
+/gameset player keepinventory off <اللاعب>
 ```
 
-</div>
+يحدد الاحتفاظ بمخزون اللاعب المحدد وخبرته عند الموت أو عدمه. الإعداد شخصي ومستقل عن قاعدة `keepInventory` ويُحفظ مع بيانات اللاعب. يجب أن يكون اللاعب متصلًا.
 
-يُفعّل أو يُعطّل الاحتفاظ بالمخزون والخبرة عند موت اللاعب المحدد. الإعداد شخصي ومستقل عن قاعدة `keepInventory` العامة ويُحفظ مع بيانات اللاعب.
-
-## محرر مبادلات القرويين
-
-<div dir="ltr">
+## محرر تجارة القرويين (`villagertrade`)
 
 ```text
 /gameset villagertrade
 ```
 
-</div>
+يفتح محرر أقرب قروي ضمن نحو 16 كتلة أفقيًا. أنشئ العروض أو عدّلها أو احذفها، مع تحديد عنصر التكلفة وكميته، وتكلفة ثانية اختيارية، والناتج، والحد الأقصى لعدد الاستخدامات. التقط عنصرًا وانقر خانته: تنسخ القائمة النوع دون استهلاك العنصر في يدك.
 
-يفتح محرر أقرب قروي ضمن نحو 16 كتلة أفقيًا. يمكن إنشاء العروض وتعديلها وحذفها، مع تحديد:
+## قطع الأشجار (`treecut`)
 
-- عنصر التكلفة الأساسية وكميته.
-- عنصر التكلفة الثانية الاختيارية وكميته.
-- العنصر الناتج وكميته.
-- الحد الأقصى لمرات الاستخدام.
+```text
+/gameset treecut off
+/gameset treecut fell
+/gameset treecut chop
+```
 
-التقط عنصرًا في المخزون وانقر خانته في المحرر. تنسخ القائمة نوعه دون استهلاك العنصر المحمول بالمؤشر. إذا لم يُعثر على قروي تظهر رسالة خطأ.
+يحدد وضع القطع بالفأس أثناء التسلل: `off` (الكسر الأصلي)، أو `fell` (جذع واحد في كل مرة فتسقط الشجرة)، أو `chop` (الشجرة كاملة). يُحفظ الوضع في `config/bettervanilla/config.json`.
 
-تُطبّق التعديلات المحفوظة على القروي وتبقى في العالم. ابقَ قريبًا منه أثناء فتح القائمة.
+## الميزات الاختيارية (`underwatertorch`، `glisteringmelon`، `trainingdummy`)
+
+```text
+/gameset glow_torch [on|off]
+/gameset glistering_melon_block [on|off]
+/gameset training_dummy [on|off]
+```
+
+بدون وسيط يعرض الحالة الحالية. مع `on` أو `off` يغيّر المفتاح. تتغير الوصفات أيضًا: نفّذ بعد ذلك `/reload` (أو أعد تشغيل الخادم). كل الميزات الاختيارية معطّلة افتراضيًا.
 
 ---
 
@@ -47,14 +48,13 @@
 - [الرئيسية](ar-Home.md)
 - [التثبيت](ar-Installation.md)
 - [المصاعد](ar-Elevators.md)
-- [وصفات التصنيع](ar-Recipes.md)
-- [المراجل](ar-Cauldrons.md)
-- [مكافأة المنارة](ar-Beacon.md)
+- [الوصفات](ar-Recipes.md)
+- [Cauldrons](ar-Cauldrons.md)
+- [Beacon](ar-Beacon.md)
 - [الأوامر](ar-Commands.md)
+- [الترحيل](ar-Migration.md)
 - [الإصدار 1.1.0](ar-Release-1.1.0.md)
 - [التوافق](ar-Compatibility.md)
 - [الأسئلة الشائعة](ar-FAQ.md)
 
 [المستودع](https://github.com/GoldenRose01/BetterVanilla-) | [الإبلاغ عن مشكلة](https://github.com/GoldenRose01/BetterVanilla-/issues)
-
-</div>

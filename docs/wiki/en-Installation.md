@@ -4,32 +4,44 @@ Languages: [Italiano](Installazione.md) | [English](en-Installation.md) | [Espa�
 
 ## Requirements
 
-- Minecraft Java **26.3** or **26.4 Snapshot 7**, matching the chosen JAR.
-- Fabric Loader compatible with the game version.
-- Fabric API for the same Minecraft version.
-- Java 25 or later.
+- Minecraft Java **26.3**.
+- Fabric Loader **0.19.5** or later.
+- Fabric API **0.169.0+26.3**.
+- Java **25**.
+
+## Which JARs to install
+
+Always install the **core**, then add only the sub-mods you need. Sub-mods do not depend on each other.
+
+| JAR | Contents | Required |
+|---|---|---|
+| `BetterVanilla+-core-<version>-26.3.jar` | configuration and `/gameset` | yes |
+| `BetterVanilla+-elevators-<version>-26.3.jar` | elevators | no |
+| `BetterVanilla+-beacon-<version>-26.3.jar` | golden apple on beacons | no |
+| `BetterVanilla+-cauldrons-<version>-26.3.jar` | cauldrons | no |
+| `BetterVanilla+-treecut-<version>-26.3.jar` | tree cutting | no |
+| `BetterVanilla+-keepinventory-<version>-26.3.jar` | personal keep-inventory | no |
+| `BetterVanilla+-villagertrade-<version>-26.3.jar` | villager trade editor | no |
+| `BetterVanilla+-underwatertorch-<version>-26.3.jar` | underwater glow torch (optional, off) | no |
+| `BetterVanilla+-glisteringmelon-<version>-26.3.jar` | glistering melon block (optional, off) | no |
+| `BetterVanilla+-trainingdummy-<version>-26.3.jar` | training dummy (optional, off) | no |
+
+Every sub-mod requires the core.
 
 ## Install
 
-1. Install Fabric Loader for your chosen Minecraft version.
-2. Add the matching Fabric API to `mods`.
-3. Copy **one** BetterVanilla+ 1.1.0 JAR into `mods`.
-4. Start Minecraft with the corresponding Fabric profile.
-
-Choose one download below; do not install both in the same profile.
+1. Install Fabric Loader for Minecraft 26.3.
+2. Copy Fabric API, the core and your chosen sub-mods into `mods`.
+3. Remove any 1.1.0 JAR. The core does not start alongside it. See [Migration](en-Migration.md).
+4. Start Minecraft with the Fabric profile.
 
 ## Server and client
 
-Install the mod on the server and every client to use elevators and see custom items. In singleplayer, the integrated server shares the local profile installation. Fabric API must be present in the same environments.
+Install the same sub-mods on the server and on every client that connects. A block from a missing sub-mod appears as an unknown block. Commands and settings run on the server; elevator particles are a client effect of the elevators sub-mod.
 
-Commands and villager changes run on the server. Elevator activity particles are a client effect visible to players with the mod installed.
+## Build from source
 
-## Build
-
-With JDK 25 installed, run `gradlew.bat build` on Windows. The development JAR is created in `build/libs/`; distributed builds are in `jar/`.
-
-- [Minecraft 26.3 — JAR](../../jar/BetterVanilla+-1.1.0-26.3.jar)
-- [Minecraft 26.4 Snapshot 7 — JAR](../../jar/BetterVanilla+-1.1.0-26.4-snapshot-7.jar)
+With JDK 25, run `./gradlew build` (on Windows, `gradlew.bat build`). The JARs of all modules are in `*/build/libs/`. Automated builds are available from the repository's **Actions** tab.
 
 ---
 
@@ -42,6 +54,7 @@ With JDK 25 installed, run `gradlew.bat build` on Windows. The development JAR i
 - [Cauldrons](en-Cauldrons.md)
 - [Beacon bonus](en-Beacon.md)
 - [Commands](en-Commands.md)
+- [Migration](en-Migration.md)
 - [Release 1.1.0](en-Release-1.1.0.md)
 - [Compatibility](en-Compatibility.md)
 - [Frequently asked questions](en-FAQ.md)
