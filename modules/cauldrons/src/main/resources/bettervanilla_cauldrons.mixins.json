@@ -1,0 +1,9 @@
+{
+  "required": true,
+  "package": "it.bettervanilla.cauldrons.mixin",
+  "compatibilityLevel": "JAVA_25",
+  "mixins": ["ItemEntityCauldronMixin"],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

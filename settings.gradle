@@ -9,5 +9,13 @@ pluginManagement {
 	}
 }
 
-// Should match your modid
-rootProject.name = 'BetterVanilla+-Fabric-26.3'
+// BetterVanilla+ monorepo: one core mod plus separately installable sub-mods.
+rootProject.name = 'bettervanilla-plus'
+
+include 'core'
+include 'modules:elevators'
+include 'modules:beacon'
+include 'modules:cauldrons'
+include 'modules:treecut'
+include 'modules:keepinventory'
+include 'modules:villagertrade'

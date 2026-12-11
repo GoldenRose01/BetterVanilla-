@@ -1,0 +1,23 @@
+{
+	"schemaVersion": 1,
+	"id": "bettervanilla_keepinventory",
+	"version": "${version}",
+	"name": "BetterVanilla+ Keep Inventory",
+	"description": "Personal keep-inventory per player, managed with /gameset player keepinventory. Requires the BetterVanilla+ core.",
+	"authors": [
+		"Elevators Fabric contributors"
+	],
+	"license": "CC0-1.0",
+	"environment": "*",
+	"entrypoints": {
+		"main": ["it.bettervanilla.keepinventory.KeepInventoryMod"]
+	},
+	"mixins": ["bettervanilla_keepinventory.mixins.json"],
+	"depends": {
+		"fabricloader": ">=${loader_version}",
+		"minecraft": "~${minecraft_version}",
+		"java": ">=25",
+		"fabric-api": "*",
+		"bettervanilla": ">=${version}"
+	}
+}

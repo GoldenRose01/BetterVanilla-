@@ -1,0 +1,23 @@
+{
+	"schemaVersion": 1,
+	"id": "bettervanilla_beacon",
+	"version": "${version}",
+	"name": "BetterVanilla+ Beacon",
+	"description": "Golden Apple on a level 4 Regeneration beacon grants Saturation V to nearby players. Requires the BetterVanilla+ core.",
+	"authors": [
+		"Elevators Fabric contributors"
+	],
+	"license": "CC0-1.0",
+	"environment": "*",
+	"entrypoints": {
+		"main": ["it.bettervanilla.beacon.BeaconMod"]
+	},
+	"mixins": ["bettervanilla_beacon.mixins.json"],
+	"depends": {
+		"fabricloader": ">=${loader_version}",
+		"minecraft": "~${minecraft_version}",
+		"java": ">=25",
+		"fabric-api": "*",
+		"bettervanilla": ">=${version}"
+	}
+}

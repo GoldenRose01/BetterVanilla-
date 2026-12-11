@@ -1,0 +1,21 @@
+
+plugins {
+	id 'net.fabricmc.fabric-loom'
+}
+
+dependencies {
+	minecraft "com.mojang:minecraft:${project.minecraft_version}"
+	implementation "net.fabricmc:fabric-loader:${project.loader_version}"
+	implementation "net.fabricmc.fabric-api:fabric-api:${project.fabric_api_version}"
+	// The core is needed to compile and to run this module in a development client.
+	// It is not bundled into this module JAR.
+	implementation project(":core")
+}
+
+loom {
+	mods {
+		"bettervanilla_elevators" {
+			sourceSet sourceSets.main
+		}
+	}
+}

@@ -1,0 +1,9 @@
+{
+  "required": true,
+  "package": "it.bettervanilla.beacon.mixin",
+  "compatibilityLevel": "JAVA_25",
+  "mixins": ["BeaconBlockEntityAccessor", "ItemEntityBeaconMixin"],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}
