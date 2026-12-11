@@ -66,6 +66,8 @@ Quando attivo, lo Sniffer che scava nel deserto o nei biomi freddi trova il bott
 
 Sbloccano la ricetta dei quattro colori (ambra, acqua, indaco, marrone rossiccio) e della falce di legno. Default `off`. Dopo la modifica esegui `/reload`.
 
+Con l'interruttore acceso, una falce nella mano principale permette alla falce nella mano secondaria di attaccare un bersaglio (clic destro su un'entità, recupero di 12 tick). La falce di legno ha danno +1 e velocità di attacco -2.4.
+
 ## Ricette dei colori vanilla (`recipes`)
 
 ```text

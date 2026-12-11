@@ -10,11 +10,10 @@ import net.minecraft.core.registries.BuiltInRegistries;
 import net.minecraft.core.registries.Registries;
 import net.minecraft.resources.Identifier;
 import net.minecraft.resources.ResourceKey;
-import net.minecraft.world.item.Item;
 
 /**
- * Wooden sickle from Nekoma's Fixed (N41, wooden material only).
- * Only the item is provided: the sickle's special behaviour from the JAR (hand swap, speed) is not implemented yet.
+ * Wooden sickle from Nekoma's Fixed (N41, wooden material only) with its secondary-hand attack (N07).
+ * The sickle attack works while the farmtools switch is on; the attribute modifiers are always present.
  */
 public final class FarmToolsMod implements ModInitializer {
     public static final String FEATURE = "farmtools";
@@ -29,6 +28,8 @@ public final class FarmToolsMod implements ModInitializer {
 
         Identifier id = Identifier.fromNamespaceAndPath(NAMESPACE, "wooden_sickle");
         Registry.register(BuiltInRegistries.ITEM, id,
-                new Item(new Item.Properties().setId(ResourceKey.create(Registries.ITEM, id))));
+                new SickleItem(new SickleItem.Properties()
+                        .setId(ResourceKey.create(Registries.ITEM, id))
+                        .attributes(SickleItem.woodenAttributes())));
     }
 }

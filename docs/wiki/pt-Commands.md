@@ -60,6 +60,8 @@ Quando ativo, o Sniffer que escava em desertos ou biomas frios encontra o saque 
 
 Desbloqueiam as receitas dos quatro corantes (âmbar, água, índigo, marrom-avermelhado) e da foice de madeira. Padrão `off`. Depois de alterar, execute `/reload`.
 
+Com o interruptor ligado, uma foice na mão principal permite que a foice na mão secundária ataque um alvo (clique direito numa entidade, recarga de 12 ticks). A foice de madeira tem dano +1 e velocidade de ataque -2,4.
+
 ## Receitas de corantes vanilla (`recipes`)
 
 ```text
