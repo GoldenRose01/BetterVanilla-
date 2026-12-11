@@ -1,0 +1,23 @@
+{
+	"schemaVersion": 1,
+	"id": "bettervanilla_trainingdummy",
+	"version": "${version}",
+	"name": "BetterVanilla+ Training Dummy",
+	"description": "Training dummy armor stand that records hit damage. Optional; switch with /gameset training_dummy on|off.",
+	"authors": [
+		"Elevators Fabric contributors"
+	],
+	"license": "CC0-1.0",
+	"environment": "*",
+	"entrypoints": {
+		"main": ["it.bettervanilla.trainingdummy.TrainingDummyMod"]
+	},
+	"mixins": ["bettervanilla_trainingdummy.mixins.json"],
+	"depends": {
+		"fabricloader": ">=${loader_version}",
+		"minecraft": "~${minecraft_version}",
+		"java": ">=25",
+		"fabric-api": "*",
+		"bettervanilla": ">=${version}"
+	}
+}

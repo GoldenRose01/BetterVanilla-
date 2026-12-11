@@ -2,28 +2,47 @@
 
 Lingue: [Italiano](Installazione.md) | [English](en-Installation.md) | [Español](es-Installation.md) | [简体中文](zh-Installation.md) | [हिन्दी](hi-Installation.md) | [العربية](ar-Installation.md) | [Português](pt-Installation.md) | [বাংলা](bn-Installation.md) | [Русский](ru-Installation.md) | [اردو](ur-Installation.md)
 
+> Questa pagina descrive la versione 2.0 (core e sub-mod). Le altre lingue descrivono ancora il JAR 1.1.0 monolitico e vanno aggiornate.
+
 ## Requisiti
 
-- Minecraft Java **26.3** oppure **26.4 Snapshot 7**, secondo il JAR scelto.
-- Fabric Loader compatibile con la versione del gioco.
-- Fabric API corrispondente alla stessa versione di Minecraft.
-- Java 25 o successivo.
+- Minecraft Java **26.3**.
+- Fabric Loader 0.19.5 o successivo.
+- Fabric API per 26.3.
+- Java 25.
 
-## Installare la mod
+## Quali JAR installare
 
-1. Installa Fabric Loader per la versione di Minecraft che vuoi avviare.
-2. Aggiungi Fabric API compatibile nella cartella `mods`.
-3. Copia un solo JAR BetterVanilla+ 1.1.0 nella cartella `mods`.
-4. Avvia Minecraft con il profilo Fabric corrispondente.
+Installa sempre il **core**, poi aggiungi solo i sub-mod che ti servono.
 
-Scegli [il JAR per 26.3](../../jar/BetterVanilla+-1.1.0-26.3.jar) oppure [il JAR per 26.4 Snapshot 7](../../jar/BetterVanilla+-1.1.0-26.4-snapshot-7.jar). Non installare entrambi nello stesso profilo.
+| JAR | Contenuto | Obbligatorio |
+|---|---|---|
+| `BetterVanilla+-core-<versione>-26.3.jar` | configurazione e `/gameset` | sì |
+| `BetterVanilla+-elevators-<versione>-26.3.jar` | ascensori | no |
+| `BetterVanilla+-beacon-<versione>-26.3.jar` | mela d'oro sui beacon | no |
+| `BetterVanilla+-cauldrons-<versione>-26.3.jar` | calderoni | no |
+| `BetterVanilla+-treecut-<versione>-26.3.jar` | taglio alberi | no |
+| `BetterVanilla+-keepinventory-<versione>-26.3.jar` | keep-inventory personale | no |
+| `BetterVanilla+-villagertrade-<versione>-26.3.jar` | editor scambi villager | no |
+| `BetterVanilla+-underwatertorch-<versione>-26.3.jar` | torcia subacquea (opzionale, disattivata) | no |
+| `BetterVanilla+-glisteringmelon-<versione>-26.3.jar` | melone luccicante (opzionale, disattivato) | no |
+| `BetterVanilla+-trainingdummy-<versione>-26.3.jar` | manichino (opzionale, disattivato) | no |
+
+Ogni sub-mod richiede il core. Non esistono dipendenze tra sub-mod.
+
+## Installare
+
+1. Installa Fabric Loader per Minecraft 26.3.
+2. Copia Fabric API, il core e i sub-mod scelti nella cartella `mods`.
+3. Rimuovi l'eventuale JAR 1.1.0: il core non si avvia insieme ad esso. Vedi [Migrazione](Migrazione.md).
+4. Avvia il gioco con il profilo Fabric.
 
 ## Server e client
 
-Per usare gli ascensori e vedere gli oggetti personalizzati, installa la mod sul server e su ogni client che vi accede. In singleplayer, installala nel profilo locale: il server integrato usa la stessa installazione. Fabric API deve essere presente nello stesso ambiente.
-
-I comandi e le modifiche al villager vengono eseguiti lato server. Le particelle di attività degli ascensori sono un effetto client e vengono visualizzate da chi ha la mod installata.
+Installa sul server e su ogni client che vi si connette lo stesso insieme di sub-mod. Un blocco di un modulo mancante
+viene mostrato come blocco sconosciuto. I comandi e le impostazioni del server sono eseguiti lato server; le particelle
+degli ascensori sono un effetto del client che ha il modulo elevators.
 
 ## Build del progetto
 
-Con JDK 25 installato, esegui `gradlew.bat build` su Windows. Il JAR di sviluppo viene creato in `build/libs/`; le versioni distribuite sono nella cartella `jar/`.
+Con JDK 25 esegui `./gradlew build` (su Windows `gradlew.bat build`). I JAR di tutti i moduli si trovano in `*/build/libs/`.

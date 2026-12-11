@@ -109,6 +109,13 @@ public final class BetterVanillaConfig {
         return fallback;
     }
 
+    /** Stores a boolean value and persists the file. Ignored when the existing file could not be parsed. */
+    public static synchronized void setBoolean(String key, boolean value) {
+        ensureLoaded();
+        values.addProperty(key, value);
+        save();
+    }
+
     /** Stores a string value and persists the file. Ignored when the existing file could not be parsed. */
     public static synchronized void setString(String key, String value) {
         ensureLoaded();

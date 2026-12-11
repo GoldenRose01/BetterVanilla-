@@ -1,0 +1,9 @@
+{
+	"parent": "block/block",
+	"textures": {
+		"particle": "elevators:block/glistering_melon",
+		"out": "elevators:block/glistering_melon",
+		"in": "elevators:block/glistering_melon_in",
+		"top": "elevators:block/glistering_melon_top"
+	}
+}

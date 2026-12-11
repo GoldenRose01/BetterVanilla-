@@ -1,0 +1,84 @@
+# Release workflow. Pushing a tag such as v2.0.0 builds from scratch, verifies every JAR,
+# and attaches the core and sub-mod JARs to a GitHub Release.
+#
+# Manual runs (workflow_dispatch) build and verify exactly the same way but never create a release
+# unless dry_run is set to false.
+
+name: release
+
+on:
+  push:
+    tags:
+      - 'v*.*.*'
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: 'Build and verify only, do not create a GitHub Release'
+        type: boolean
+        default: true
+
+permissions:
+  contents: write
+
+jobs:
+  release:
+    runs-on: ubuntu-24.04
+    steps:
+      - name: checkout repository
+        uses: actions/checkout@v6
+        with:
+          fetch-depth: 0
+
+      - name: validate gradle wrapper
+        uses: gradle/actions/wrapper-validation@v6
+
+      - name: setup jdk
+        uses: actions/setup-java@v5
+        with:
+          java-version: '25'
+          distribution: 'microsoft'
+
+      - name: make gradle wrapper executable
+        run: chmod +x ./gradlew
+
+      - name: clean build from scratch with tests
+        run: ./gradlew --no-daemon clean build
+
+      - name: verify packaged mod metadata against the release version
+        env:
+          RELEASE_REF: ${{ github.ref_name }}
+        run: |
+          if [[ "$GITHUB_REF" == refs/tags/* ]]; then
+            EXPECTED="${RELEASE_REF#v}"
+            python3 scripts/verify-jars.py --expect-version "$EXPECTED"
+          else
+            python3 scripts/verify-jars.py
+          fi
+
+      - name: collect release jars
+        run: |
+          mkdir -p dist
+          find . -path '*/build/libs/*.jar' ! -name '*-sources.jar' -exec cp {} dist/ \;
+          ls -la dist
+
+      - name: upload jars artifact
+        uses: actions/upload-artifact@v7
+        with:
+          name: BetterVanillaPlus-release-${{ github.sha }}-26.3-jars
+          path: dist/*.jar
+          if-no-files-found: error
+
+      - name: create github release
+        if: startsWith(github.ref, 'refs/tags/v') || (github.event_name == 'workflow_dispatch' && inputs.dry_run == false)
+        env:
+          GH_TOKEN: ${{ github.token }}
+          TAG: ${{ github.ref_name }}
+        run: |
+          if [[ "$GITHUB_REF" != refs/tags/* ]]; then
+            echo "Manual release requires a tag; refusing to create one here." >&2
+            exit 1
+          fi
+          PRE=""
+          if [[ "$TAG" == *-* ]]; then PRE="--prerelease"; fi
+          gh release create "$TAG" dist/*.jar --title "BetterVanilla+ $TAG (Minecraft 26.3)" \
+            --notes "Core and sub-mod JARs for Minecraft 26.3 (Fabric, Java 25). See the README for installation and migration notes." $PRE
