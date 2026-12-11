@@ -59,6 +59,16 @@ Quando ativo, o Sniffer que escava em desertos ou biomas frios encontra o saque 
 ```
 
 Desbloqueiam as receitas dos quatro corantes (âmbar, água, índigo, marrom-avermelhado) e da foice de madeira. Padrão `off`. Depois de alterar, execute `/reload`.
+
+## Receitas de corantes vanilla (`recipes`)
+
+```text
+/gameset disable_cyan_pitcher_dye [on|off]
+/gameset disable_orange_torchflower_dye [on|off]
+```
+
+Oculta as receitas vanilla do corante ciano (de Pitcher Plant) e laranja (de Torchflower) para que não concorram com os corantes extra. Padrão `off`. Execute `/reload` após alterá-los.
+
 ---
 
 ## Conteúdo

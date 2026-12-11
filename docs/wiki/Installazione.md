@@ -29,6 +29,7 @@ Installa sempre il **core**, poi aggiungi solo i sub-mod che ti servono.
 | `BetterVanilla+-sniffer-<versione>-26.3.jar` | bottino dello Sniffer (opzionale, disattivato) | no |
 | `BetterVanilla+-dyes-<versione>-26.3.jar` | colori aggiuntivi (opzionale, disattivato) | no |
 | `BetterVanilla+-farmtools-<versione>-26.3.jar` | falce di legno (opzionale, disattivato) | no |
+| `BetterVanilla+-recipes-<versione>-26.3.jar` | ricette vanilla dei colori ciano/arancione (opzionale, disattivato) | no |
 
 Ogni sub-mod richiede il core. Non esistono dipendenze tra sub-mod.
 

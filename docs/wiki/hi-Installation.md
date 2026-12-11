@@ -28,6 +28,7 @@
 | `BetterVanilla+-sniffer-<संस्करण>-26.3.jar` | Sniffer लूट (वैकल्पिक, बंद) | नहीं |
 | `BetterVanilla+-dyes-<संस्करण>-26.3.jar` | अतिरिक्त रंग (वैकल्पिक, बंद) | नहीं |
 | `BetterVanilla+-farmtools-<संस्करण>-26.3.jar` | लकड़ी की दरांती (वैकल्पिक, बंद) | नहीं |
+| `BetterVanilla+-recipes-<संस्करण>-26.3.jar` | वेनिला सियान/नारंगी रंग की रेसिपी (वैकल्पिक, बंद) | नहीं |
 
 हर sub-mod को core चाहिए।
 

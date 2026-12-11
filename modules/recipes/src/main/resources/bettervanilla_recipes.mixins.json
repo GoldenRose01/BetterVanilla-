@@ -1,0 +1,12 @@
+{
+	"required": true,
+	"minVersion": "0.8",
+	"package": "it.bettervanilla.recipes.mixin",
+	"compatibilityLevel": "JAVA_25",
+	"mixins": [
+		"RecipeMapMixin"
+	],
+	"injectors": {
+		"defaultRequire": 1
+	}
+}

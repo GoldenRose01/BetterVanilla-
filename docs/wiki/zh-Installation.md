@@ -28,6 +28,7 @@
 | `BetterVanilla+-sniffer-<版本>-26.3.jar` | Sniffer 挖掘战利品（可选，默认关闭） | 否 |
 | `BetterVanilla+-dyes-<版本>-26.3.jar` | 额外染料（可选，默认关闭） | 否 |
 | `BetterVanilla+-farmtools-<版本>-26.3.jar` | 木镰刀（可选，默认关闭） | 否 |
+| `BetterVanilla+-recipes-<版本>-26.3.jar` | 原版青色/橙色染料配方（可选，默认关闭） | 否 |
 
 每个子模组都需要核心。
 

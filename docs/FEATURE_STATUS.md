@@ -36,6 +36,7 @@ dopo `/gameset <funzione> on|off` serve `/reload` per aggiornare le ricette.
 | `bettervanilla_sniffer` | Bottino dello Sniffer: deserto (14C), zone fredde (14D), tabella generale (14A), Badlands (14B) | `/gameset sniffer_loot on\|off` | off | Parziale | Tabelle caricate e lanciate sul server (`loot spawn`). 14A richiede `dyes`, 14B richiede `dyes` e `farmtools`. Scelta per bioma e scavo reale non provati. |
 | `bettervanilla_dyes` | Colori ambra, acqua, indaco, marrone rossiccio (N61) | `/gameset dyes on\|off` | off | Parziale | Oggetti e ricette (condizionate) dal JAR. Crafting non provato sul server: nessun giocatore nei test. |
 | `bettervanilla_farmtools` | Falce di legno (N41, solo legno) | `/gameset farmtools on\|off` | off | Parziale | Solo oggetto e ricetta. La meccanica della falce nel JAR (scambio di mano, velocità) non è implementata. |
+| `bettervanilla_recipes` | Disattivazione delle ricette vanilla del ciano da Pitcher Plant (17B) e dell'arancione da Torchflower (17C) | `/gameset disable_cyan_pitcher_dye on\|off`, `/gameset disable_orange_torchflower_dye on\|off` | off | Parziale | Verificato sul server con `/bvcraft`: ON → la ricetta vanilla non c'è più; OFF → torna identica. Con `dyes` attivo, da Pitcher Plant ora si ottiene l'indaco. Crafting da giocatore non provato. |
 
 ## Funzioni approvate ancora assenti
 

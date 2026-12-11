@@ -28,6 +28,7 @@ Always install the **core**, then add only the sub-mods you need. Sub-mods do no
 | `BetterVanilla+-sniffer-<version>-26.3.jar` | Sniffer digging loot (optional, off) | no |
 | `BetterVanilla+-dyes-<version>-26.3.jar` | extra dyes (optional, off) | no |
 | `BetterVanilla+-farmtools-<version>-26.3.jar` | wooden sickle (optional, off) | no |
+| `BetterVanilla+-recipes-<version>-26.3.jar` | vanilla cyan/orange dye recipes, replaceable (optional, off) | no |
 
 Every sub-mod requires the core.
 

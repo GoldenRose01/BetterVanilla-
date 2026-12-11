@@ -28,6 +28,7 @@ Instala siempre el **núcleo** y luego añade solo los sub-mods que necesites. L
 | `BetterVanilla+-sniffer-<versión>-26.3.jar` | botín del Sniffer (opcional, desactivado) | no |
 | `BetterVanilla+-dyes-<versión>-26.3.jar` | colorantes extra (opcional, desactivado) | no |
 | `BetterVanilla+-farmtools-<versión>-26.3.jar` | hoz de madera (opcional, desactivado) | no |
+| `BetterVanilla+-recipes-<versión>-26.3.jar` | recetas vanilla de tinte cian/naranja (opcional, desactivado) | no |
 
 Cada sub-mod requiere el núcleo.
 

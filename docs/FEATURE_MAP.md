@@ -48,8 +48,8 @@ Legenda stato: **Da implementare** = nessun codice in BetterVanilla+ · **Parzia
 | 16E | Illuminazione di etichette e numeri di danno | Fonte da identificare | Da implementare | Dipende da 15A |
 | 16F | Ritocchi ai modelli delle armature | `mixin/TrimPatternMixin` (da confermare) | Da implementare | — |
 | 17A | Torta vanilla sostituita con torta impilabile | `registry/block/StackedCakeBlock`, `StackedCakeBlockEntity` | Da implementare | Richiede blocco e ricetta |
-| 17B | Disattivazione della ricetta del ciano da Pitcher Plant | Fonte da identificare (ricetta segnaposto) | Da implementare | Override di ricetta vanilla con condizione di feature |
-| 17C | Disattivazione della ricetta dell'arancione da Torchflower | Fonte da identificare (ricetta segnaposto) | Da implementare | Come 17B, interruttore separato |
+| 17B | Disattivazione della ricetta del ciano da Pitcher Plant | `recipes/cyan_dye_from_pitcher_plant` (JAR: ricetta segnaposto con `barrier`) | Parziale (`recipes`) | Ricetta vanilla nascosta dalla mappa con un mixin su `RecipeMap.create`, non sostituendo il file. Verificato sul server: ON → indaco da Pitcher Plant; OFF → ciano vanilla. Crafting reale non provato |
+| 17C | Disattivazione della ricetta dell'arancione da Torchflower | `recipes/orange_dye_from_torchflower` (JAR: segnaposto con `barrier`) | Parziale (`recipes`) | Come 17B, interruttore separato. Verificato sul server: ON → ricetta vanilla assente; OFF → vanilla ripristinata |
 | 17D | Ricette di tintura della lana | `util/ModDyeItems`, `mixin/DyeItemMixin` | Da implementare | Vanilla e maculata gestibili a parte |
 | 17E | Bottino del blocco di magma con Tocco di velluto | Fonte da identificare (tabella del blocco) | Da implementare | Hook di rottura da verificare |
 | 17F | Raccolta del melone in base alle sezioni rimaste | `registry/block/MelonBlock` | Da implementare | Richiede lo stato aggiuntivo del melone |
