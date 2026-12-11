@@ -27,6 +27,8 @@ Installa sempre il **core**, poi aggiungi solo i sub-mod che ti servono.
 | `BetterVanilla+-glisteringmelon-<versione>-26.3.jar` | melone luccicante (opzionale, disattivato) | no |
 | `BetterVanilla+-trainingdummy-<versione>-26.3.jar` | manichino (opzionale, disattivato) | no |
 | `BetterVanilla+-sniffer-<versione>-26.3.jar` | bottino dello Sniffer (opzionale, disattivato) | no |
+| `BetterVanilla+-dyes-<versione>-26.3.jar` | colori aggiuntivi (opzionale, disattivato) | no |
+| `BetterVanilla+-farmtools-<versione>-26.3.jar` | falce di legno (opzionale, disattivato) | no |
 
 Ogni sub-mod richiede il core. Non esistono dipendenze tra sub-mod.
 

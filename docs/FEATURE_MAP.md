@@ -36,8 +36,8 @@ Legenda stato: **Da implementare** = nessun codice in BetterVanilla+ · **Parzia
 | 11E | Timer con conto alla rovescia | Fonte da identificare nel `ClockBlockEntity` | Da implementare | — |
 | 11F | Allarme con campana applicata | Fonte da identificare | Da implementare | — |
 | 11G | Uscita redstone e comparatore | Fonte da identificare | Da implementare | — |
-| 14A | Tabella di bottino standard dello Sniffer | `mixin/SnifferEntityMixin`, `mixin/accessor/SnifferAccessor` | Rimandata | La tabella generale del JAR contiene `nekomasfixed:amber_dye` (N61) |
-| 14B | Bottino nelle Badlands | `mixin/SnifferEntityMixin` (ramo per bioma) | Rimandata | La tabella del JAR contiene `nekomasfixed:wooden_sickle` (falce di legno, N41) |
+| 14A | Tabella di bottino standard dello Sniffer | `mixin/SnifferEntityMixin`, `mixin/accessor/SnifferAccessor` | Implementata (`sniffer`), richiede `dyes` | Tabella copiata dal JAR. Attiva solo con `dyes` on, così l'ambra non esce con lo switch spento |
+| 14B | Bottino nelle Badlands | `mixin/SnifferEntityMixin` (ramo per bioma) | Implementata (`sniffer`), richiede `dyes` e `farmtools` | Tabella copiata dal JAR. Attiva solo con entrambi gli switch |
 | 14C | Bottino nel deserto | `mixin/SnifferEntityMixin` (ramo per bioma) | Implementata (`sniffer`) | Tabella copiata dal JAR, solo oggetti vanilla. Selezione per bioma non provata in gioco |
 | 14D | Bottino nei biomi freddi (controllo temperatura) | `mixin/SnifferEntityMixin` (ramo per bioma) | Implementata (`sniffer`) | Soglia di temperatura 0.15 come nel JAR. Non provata in gioco |
 | 15A | Numeri di danno fluttuanti | Fonte da identificare (renderer dedicato) | Da implementare | Richiede lato client |

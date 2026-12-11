@@ -27,6 +27,8 @@ EXPECTED_MODS = {
     "glisteringmelon": "bettervanilla_glisteringmelon",
     "trainingdummy": "bettervanilla_trainingdummy",
     "sniffer": "bettervanilla_sniffer",
+    "dyes": "bettervanilla_dyes",
+    "farmtools": "bettervanilla_farmtools",
 }
 
 def project_version(root):

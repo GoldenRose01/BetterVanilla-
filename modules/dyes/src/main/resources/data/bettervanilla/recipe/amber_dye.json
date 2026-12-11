@@ -1,0 +1,19 @@
+{
+  "fabric:load_conditions": [
+    {
+      "condition": "bettervanilla:feature_enabled",
+      "feature": "dyes"
+    }
+  ],
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "group": "amber_dye",
+  "ingredients": [
+    "bettervanilla:maroon_dye",
+    "minecraft:white_dye"
+  ],
+  "result": {
+    "id": "bettervanilla:amber_dye",
+    "count": 2
+  }
+}

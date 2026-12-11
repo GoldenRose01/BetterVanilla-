@@ -57,3 +57,11 @@ Tutte le funzioni opzionali sono disattivate per default.
 
 Quando attivo, lo Sniffer che scava nel deserto o nei biomi freddi trova il bottino specifico del bioma. Il default è `off`. Dopo la modifica esegui `/reload`.
 
+## Colori aggiuntivi (`dyes`) e falce di legno (`farmtools`)
+
+```text
+/gameset dyes [on|off]
+/gameset farmtools [on|off]
+```
+
+Sbloccano la ricetta dei quattro colori (ambra, acqua, indaco, marrone rossiccio) e della falce di legno. Default `off`. Dopo la modifica esegui `/reload`.

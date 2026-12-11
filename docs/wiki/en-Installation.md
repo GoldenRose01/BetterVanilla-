@@ -26,6 +26,8 @@ Always install the **core**, then add only the sub-mods you need. Sub-mods do no
 | `BetterVanilla+-glisteringmelon-<version>-26.3.jar` | glistering melon block (optional, off) | no |
 | `BetterVanilla+-trainingdummy-<version>-26.3.jar` | training dummy (optional, off) | no |
 | `BetterVanilla+-sniffer-<version>-26.3.jar` | Sniffer digging loot (optional, off) | no |
+| `BetterVanilla+-dyes-<version>-26.3.jar` | extra dyes (optional, off) | no |
+| `BetterVanilla+-farmtools-<version>-26.3.jar` | wooden sickle (optional, off) | no |
 
 Every sub-mod requires the core.
 

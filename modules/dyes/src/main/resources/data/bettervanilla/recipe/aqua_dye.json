@@ -1,0 +1,19 @@
+{
+  "fabric:load_conditions": [
+    {
+      "condition": "bettervanilla:feature_enabled",
+      "feature": "dyes"
+    }
+  ],
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "group": "aqua_dye",
+  "ingredients": [
+    "bettervanilla:indigo_dye",
+    "minecraft:white_dye"
+  ],
+  "result": {
+    "id": "bettervanilla:aqua_dye",
+    "count": 2
+  }
+}

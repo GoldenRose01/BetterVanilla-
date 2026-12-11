@@ -50,6 +50,15 @@ Sem argumento, mostra o estado atual. Com `on` ou `off`, altera a chave. As rece
 
 Quando ativo, o Sniffer que escava em desertos ou biomas frios encontra o saque daquele bioma. Padrão `off`. Depois de alterar, execute `/reload`.
 
+
+## Corantes extras (`dyes`) e foice de madeira (`farmtools`)
+
+```text
+/gameset dyes [on|off]
+/gameset farmtools [on|off]
+```
+
+Desbloqueiam as receitas dos quatro corantes (âmbar, água, índigo, marrom-avermelhado) e da foice de madeira. Padrão `off`. Depois de alterar, execute `/reload`.
 ---
 
 ## Conteúdo
