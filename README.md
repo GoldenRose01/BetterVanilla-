@@ -1,51 +1,51 @@
 # BetterVanilla+ Fabric 26.3
 
-A Fabric mod for Minecraft Java 26.3, organized around separate vanilla-style features.
+BetterVanilla+ is a modular Fabric project for Minecraft Java 26.3 and Java 25. Install the core plus only the feature JARs you want. One Gradle build creates every JAR.
 
-📚 **[Wiki del progetto](docs/wiki/Home.md)** — installazione, ascensori, ricette, calderoni, beacon e comandi.
+## Modules
 
-**[Wiki multilingue / Multilingual wiki](docs/wiki/Languages.md)** — [Italiano](docs/wiki/Home.md) · [English](docs/wiki/en-Home.md) · [Español](docs/wiki/es-Home.md) · [简体中文](docs/wiki/zh-Home.md) · [हिन्दी](docs/wiki/hi-Home.md) · [العربية](docs/wiki/ar-Home.md) · [Português](docs/wiki/pt-Home.md) · [বাংলা](docs/wiki/bn-Home.md) · [Русский](docs/wiki/ru-Home.md) · [اردو](docs/wiki/ur-Home.md)
+| JAR / mod ID | Includes | Depends on |
+|---|---|---|
+| `bettervanilla` | Shared configuration and `/gameset` root | Fabric API |
+| `elevators` | Elevator blocks and client particles | Core |
+| `bettervanilla_beacon` | Golden Apple beacon bonus | Core |
+| `bettervanilla_cauldrons` | Water cauldron item conversions | Core |
+| `bettervanilla_treecut` | TreeCut and its Mod Menu settings | Core |
+| `bettervanilla_keepinventory` | Per-player inventory and XP persistence | Core |
+| `bettervanilla_villagertrades` | Villager trade editor | Core |
 
-## Elevators
+Every module declares its own entrypoint, mixin configuration (where needed), resources, and explicit core dependency. The core starts by itself. Elevator registry IDs retain the published `elevators:*` namespace.
 
-Adds elevator blocks based on the existing vanilla wool colors and selected chiseled blocks. Each elevator can connect vertically to any elevator variant. Elevator textures and cube models use the mod's own `elevators` namespace, so resource packs that change vanilla blocks do not alter elevator appearance. Resource packs can still override elevator assets explicitly.
+## Install and update
 
-The **Elevators** creative tab contains all elevator variants and uses the Copper Elevator as its icon.
+Install Fabric Loader, Fabric API, Java 25, `bettervanilla-1.1.0-mc26.3.jar`, and the selected module JARs in `mods/`. Install the elevator module on both client and server when the world uses elevators; server-only features can run on a dedicated server. Client-side elevator particles and TreeCut settings are registered only by their relevant modules.
 
-## Use
+When replacing the former monolithic `elevators` JAR, stop the game and back up the world and `config/bettervanilla/` first. Remove the old JAR; do not load it beside the new `elevators` module because both use Fabric mod ID `elevators`. For worlds containing elevator blocks, install the core and elevator module before opening the world. Install `bettervanilla_keepinventory` to keep the player-data key `BetterVanillaKeepInventory` active. The config file remains `config/bettervanilla/config.json`.
 
-- Right-click an elevator to travel to the nearest elevator above it.
-- Sneak and right-click to travel to the nearest elevator below it.
-- Elevators must share the same X/Z coordinates and be within 128 blocks.
-- The destination needs two clear blocks above it.
-- A successful teleport plays both the Enderman and Shulker teleport sounds.
-- Elevators emit matching block particles while a player is within 15 blocks.
-- No item frame or marker block is required.
+Registry and persisted-data IDs have been preserved in source, but a real old-world upgrade has not yet been run. Keep the backup until that upgrade has been verified in game.
 
-## Beacon bonus
+## `/gameset`
 
-Drop a Golden Apple directly on top of a fully built level 4 beacon with Regeneration selected as either its primary or secondary power. The beacon consumes one apple and grants Saturation V to players within 50 blocks.
+The core registers `/gameset` once; installed modules contribute their subcommands:
 
-## Cauldron interactions
+- TreeCut: `/gameset treecut <off|fell|chop>`
+- Personal keep-inventory: `/gameset player keepinventory <on|off> <player>`
+- Villager trade editor: `/gameset villagertrade`
 
-Drop dirt, coarse dirt, or rooted dirt into a water-filled cauldron to convert it to mud. Drop any concrete powder color into a water-filled cauldron to convert it to the matching concrete block. The entire dropped stack converts at once, matching the supplied Vanilla Tweaks datapacks.
+Commands require the existing gamemaster permission. Module options remain in `config/bettervanilla/config.json`; review `docs/wiki/Comandi.md` and `docs/wiki/Compatibilita.md` before changing a world.
 
-## Commands
+## Build and verification
 
-These commands require operator permissions.
+Use the Gradle Wrapper with JDK 25:
 
-- `/gameset player keepinventory on <player>` enables personal keep-inventory for that player.
-- `/gameset player keepinventory off <player>` disables it.
-- `/gameset villagertrade` opens an editor for the nearest villager within 16 blocks.
+```powershell
+./gradlew clean buildAllMods
+```
 
-Personal keep-inventory is saved with the player and retains their inventory and experience on death, independently of the world's `keepInventory` gamerule. The villager editor can create, edit, and delete offers; select input and result item types from your inventory cursor, adjust quantities and maximum uses, then save. Selecting an item does not consume it.
+JARs are written to `modules/<module>/build/libs/` with module ID, project version, and Minecraft target in the filename. GitHub Actions builds all modules on pushes and pull requests, then uploads the JARs as a workflow artifact. A separate `v*` tag workflow builds from a clean checkout and attaches the modules to a GitHub Release.
 
-## Recipes
+The `horizon-26.3` branch and its Horizon build/release path remain separate from this Fabric Gradle build.
 
-Each variant has its own shapeless recipe: one matching vanilla base block, one Ender Pearl, and one Redstone produce one matching elevator. For example, White Wool + Ender Pearl + Redstone produces one White Wool Elevator.
+## Feature status
 
-## Build and run
-
-Requires JDK 25. On Windows, run `gradlew.bat build` to build the project or `gradlew.bat runClient` to start a development client. The distributable mod jar is written to `build/libs/`.
-
-The project bundles the elevator texture assets in `src/main/resources/assets/elevators/textures/block/` so they stay independent of vanilla texture overrides.
+See [the migration inventory](docs/MIGRATION-26.3.md) for what is present, what was split into modules, requested features that are still absent, and the checks that remain before world-upgrade claims can be made.

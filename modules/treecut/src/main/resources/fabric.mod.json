@@ -1,0 +1,31 @@
+{
+  "schemaVersion": 1,
+  "name": "BetterVanilla+ treecut",
+  "suggests": {
+    "cloth-config": "*",
+    "modmenu": "*"
+  },
+  "version": "${version}",
+  "id": "bettervanilla_treecut",
+  "authors": [
+    "BetterVanilla+ contributors"
+  ],
+  "depends": {
+    "fabricloader": ">=${loader_version}",
+    "java": ">=25",
+    "minecraft": "~${minecraft_version}",
+    "fabric-api": "*",
+    "bettervanilla": ">=${core_version}"
+  },
+  "description": "Independent treecut module for BetterVanilla+.",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "it.elevators.treecut.TreeCutMod"
+    ],
+    "modmenu": [
+      "it.elevators.client.BetterVanillaModMenuIntegration"
+    ]
+  },
+  "license": "CC0-1.0"
+}

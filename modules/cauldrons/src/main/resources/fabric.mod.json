@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 1,
+  "name": "BetterVanilla+ cauldrons",
+  "version": "${version}",
+  "id": "bettervanilla_cauldrons",
+  "authors": [
+    "BetterVanilla+ contributors"
+  ],
+  "depends": {
+    "fabricloader": ">=${loader_version}",
+    "java": ">=25",
+    "minecraft": "~${minecraft_version}",
+    "fabric-api": "*",
+    "bettervanilla": ">=${core_version}"
+  },
+  "mixins": [
+    "bettervanilla_cauldrons.mixins.json"
+  ],
+  "description": "Independent cauldrons module for BetterVanilla+.",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "it.elevators.cauldrons.CauldronsMod"
+    ]
+  },
+  "license": "CC0-1.0"
+}

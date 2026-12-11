@@ -10,4 +10,6 @@ pluginManagement {
 }
 
 // Should match your modid
-rootProject.name = 'BetterVanilla+-Fabric-26.3'
+rootProject.name = 'BetterVanillaPlus'
+include 'core', 'elevators', 'beacon', 'cauldrons', 'treecut', 'keepinventory', 'villagertrades'
+rootProject.children.each { project -> project.projectDir = file("modules/${project.name}") }

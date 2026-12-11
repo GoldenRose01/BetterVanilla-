@@ -1,0 +1,47 @@
+plugins {
+    id 'net.fabricmc.fabric-loom'
+    id 'maven-publish'
+}
+
+ext.modId = 'bettervanilla_cauldrons'
+
+def modVersion = project.version.toString()
+def minecraftVersion = rootProject.minecraft_version.toString()
+def loaderVersion = rootProject.loader_version.toString()
+def coreVersion = rootProject.version.toString()
+
+def moduleId = project.ext.modId.toString()
+def targetVersion = rootProject.minecraft_version.toString()
+def projectVersion = project.version.toString()
+def licenseFile = rootProject.file('LICENSE')
+
+dependencies {
+    minecraft "com.mojang:minecraft:${minecraftVersion}"
+    implementation "net.fabricmc:fabric-loader:${loaderVersion}"
+    implementation "net.fabricmc.fabric-api:fabric-api:${rootProject.fabric_api_version}"
+    compileOnly fileTree(dir: rootProject.file('external_mod'), include: ['*.jar'])
+    implementation project(':core')
+}
+
+processResources {
+    inputs.properties(version: modVersion, minecraft_version: minecraftVersion,
+            loader_version: loaderVersion, core_version: coreVersion)
+    filesMatching('fabric.mod.json') {
+        expand(version: modVersion, minecraft_version: minecraftVersion,
+                loader_version: loaderVersion, core_version: coreVersion)
+    }
+}
+
+tasks.withType(JavaCompile).configureEach { options.release = 25 }
+java {
+    withSourcesJar()
+    sourceCompatibility = JavaVersion.VERSION_25
+    targetCompatibility = JavaVersion.VERSION_25
+}
+loom {
+    mods { "${project.ext.modId}" { sourceSet sourceSets.main } }
+}
+tasks.named('jar') {
+    archiveFileName = "${moduleId}-${projectVersion}-mc${targetVersion}.jar"
+    from(licenseFile) { rename { "LICENSE_${moduleId}" } }
+}
