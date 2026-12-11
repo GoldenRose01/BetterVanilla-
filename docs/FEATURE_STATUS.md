@@ -33,7 +33,9 @@ dopo `/gameset <funzione> on|off` serve `/reload` per aggiornare le ricette.
 
 | Modulo | Funzione | Comandi | Default | Stato | Note |
 |---|---|---|---|---|---|
-| `bettervanilla_sniffer` | Bottino dello Sniffer nel deserto (14C) e nei biomi freddi (14D) | `/gameset sniffer_loot on\|off` | off | Parziale | Tabelle caricate e lanciate sul server (`loot spawn`). Scelta per bioma e scavo reale non provati. 14A e 14B rimandate (N61, N41). |
+| `bettervanilla_sniffer` | Bottino dello Sniffer: deserto (14C), zone fredde (14D), tabella generale (14A), Badlands (14B) | `/gameset sniffer_loot on\|off` | off | Parziale | Tabelle caricate e lanciate sul server (`loot spawn`). 14A richiede `dyes`, 14B richiede `dyes` e `farmtools`. Scelta per bioma e scavo reale non provati. |
+| `bettervanilla_dyes` | Colori ambra, acqua, indaco, marrone rossiccio (N61) | `/gameset dyes on\|off` | off | Parziale | Oggetti e ricette (condizionate) dal JAR. Crafting non provato sul server: nessun giocatore nei test. |
+| `bettervanilla_farmtools` | Falce di legno (N41, solo legno) | `/gameset farmtools on\|off` | off | Parziale | Solo oggetto e ricetta. La meccanica della falce nel JAR (scambio di mano, velocità) non è implementata. |
 
 ## Funzioni approvate ancora assenti
 

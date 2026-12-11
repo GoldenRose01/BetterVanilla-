@@ -50,6 +50,15 @@ Sin argumento muestra el estado actual. Con `on` u `off` cambia el interruptor. 
 
 Cuando está activo, el Sniffer que excava en desiertos o biomas fríos encuentra el botín de ese bioma. Por defecto `off`. Tras cambiarlo, ejecuta `/reload`.
 
+
+## Colorantes extra (`dyes`) y hoz de madera (`farmtools`)
+
+```text
+/gameset dyes [on|off]
+/gameset farmtools [on|off]
+```
+
+Desbloquean las recetas de los cuatro colorantes (ámbar, agua, índigo, granate) y de la hoz de madera. Por defecto `off`. Tras cambiarlos, ejecuta `/reload`.
 ---
 
 ## Contenido

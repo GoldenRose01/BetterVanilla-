@@ -50,6 +50,15 @@ Without an argument, shows the current state. With `on` or `off`, changes the sw
 
 When on, a Sniffer digging in deserts or cold biomes finds the loot of that biome. Default `off`. Run `/reload` after changing it.
 
+
+## Extra dyes (`dyes`) and wooden sickle (`farmtools`)
+
+```text
+/gameset dyes [on|off]
+/gameset farmtools [on|off]
+```
+
+Unlock the recipes of the four dyes (amber, aqua, indigo, maroon) and of the wooden sickle. Default `off`. Run `/reload` after changing them.
 ---
 
 ## Contents

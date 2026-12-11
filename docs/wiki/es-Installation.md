@@ -26,6 +26,8 @@ Instala siempre el **núcleo** y luego añade solo los sub-mods que necesites. L
 | `BetterVanilla+-glisteringmelon-<versión>-26.3.jar` | bloque de melón brillante (opcional, desactivado) | no |
 | `BetterVanilla+-trainingdummy-<versión>-26.3.jar` | maniquí de entrenamiento (opcional, desactivado) | no |
 | `BetterVanilla+-sniffer-<versión>-26.3.jar` | botín del Sniffer (opcional, desactivado) | no |
+| `BetterVanilla+-dyes-<versión>-26.3.jar` | colorantes extra (opcional, desactivado) | no |
+| `BetterVanilla+-farmtools-<versión>-26.3.jar` | hoz de madera (opcional, desactivado) | no |
 
 Cada sub-mod requiere el núcleo.
 

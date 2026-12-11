@@ -1,0 +1,22 @@
+{
+	"schemaVersion": 1,
+	"id": "bettervanilla_dyes",
+	"version": "${version}",
+	"name": "BetterVanilla+ Extra Dyes",
+	"description": "Amber, aqua, indigo and maroon dyes. Optional; switch with /gameset dyes on|off.",
+	"authors": [
+		"Elevators Fabric contributors"
+	],
+	"license": "CC0-1.0",
+	"environment": "*",
+	"entrypoints": {
+		"main": ["it.bettervanilla.dyes.DyesMod"]
+	},
+	"depends": {
+		"fabricloader": ">=${loader_version}",
+		"minecraft": "~${minecraft_version}",
+		"java": ">=25",
+		"fabric-api": "*",
+		"bettervanilla": ">=${version}"
+	}
+}

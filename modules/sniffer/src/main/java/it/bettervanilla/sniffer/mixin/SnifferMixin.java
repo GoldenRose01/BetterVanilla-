@@ -19,7 +19,8 @@ import org.spongepowered.asm.mixin.injection.Redirect;
 /**
  * Replaces the digging loot table chosen by vanilla {@code dropSeed} with a biome table, as Nekoma's Fixed does:
  * cold biomes (temperature at most 0.15) use the snowy table, biomes whose id contains "des" use the desert table.
- * The badlands table (14B) is not included yet: it needs the wooden sickle, a later feature.
+ * The general table (14A) needs the amber dye and the badlands table (14B) needs the wooden sickle: both are used
+ * only when their switches are on, otherwise vanilla applies.
  * Vanilla guards and the drop consumer are kept; only the table key changes.
  */
 @Mixin(Sniffer.class)
@@ -43,16 +44,22 @@ public abstract class SnifferMixin {
     private static ResourceKey<LootTable> tableFor(Sniffer self, ServerLevel level, ResourceKey<LootTable> fallback) {
         Holder<Biome> biome = level.getBiome(self.blockPosition());
         if (biome.value().getBaseTemperature() <= 0.15f) {
-            return table("sniffer_digging_snowy", fallback);
+            return table("sniffer_digging_snowy");
         }
         String id = biome.unwrapKey().map(k -> k.identifier().toString()).orElse("unknown");
         if (id.contains("des")) {
-            return table("sniffer_digging_desert", fallback);
+            return table("sniffer_digging_desert");
         }
-        return fallback;
+        // Tables with amber dye (14A) and wooden sickle (14B) are used only when their modules are enabled,
+        // so that the loot never contains items whose switch is off.
+        if (id.contains("badlands")) {
+            return BetterVanillaConfig.enabled("dyes") && BetterVanillaConfig.enabled("farmtools")
+                    ? table("sniffer_digging_badlands") : fallback;
+        }
+        return BetterVanillaConfig.enabled("dyes") ? table("sniffer_digging") : fallback;
     }
 
-    private static ResourceKey<LootTable> table(String name, ResourceKey<LootTable> fallback) {
+    private static ResourceKey<LootTable> table(String name) {
         Identifier id = Identifier.fromNamespaceAndPath("bettervanilla", "gameplay/" + name);
         return ResourceKey.create(Registries.LOOT_TABLE, id);
     }

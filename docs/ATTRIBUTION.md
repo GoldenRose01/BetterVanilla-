@@ -15,6 +15,12 @@ autore dichiarato: **Green_Jab**, licenza dichiarata: **MIT**, sorgente: <https:
 Sono inclusi solo gli asset referenziati dalle funzioni implementate. Le texture delle entità del manichino
   (`textures/entity/target_dummy/*`) non sono incluse, perché nessun renderer le usa.
 
+Il modulo `bettervanilla_dyes` include texture e modelli dei colori ambra, acqua, indaco e marrone rossiccio
+(`textures/item/*_dye.png`, `models/item/*_dye.json`), e il modulo `bettervanilla_farmtools` la texture e il modello
+della falce di legno, copiati da Nekoma's Fixed 0.5.5-26.3 (MIT, Green_Jab), con il namespace cambiato in `bettervanilla`.
+Le tabelle `gameplay/sniffer_digging` e `gameplay/sniffer_digging_badlands` del modulo `bettervanilla_sniffer` provengono
+dallo stesso JAR.
+
 ## Ectoluminescence (funzioni E, ispirazione)
 
 Le funzioni E01–E12 sono ispirate a Ectoluminescence. Nessun asset di quel progetto è incluso in questo repository.

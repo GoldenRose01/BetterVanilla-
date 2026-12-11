@@ -26,6 +26,8 @@
 | `BetterVanilla+-glisteringmelon-<版本>-26.3.jar` | 闪光西瓜方块（可选，默认关闭） | 否 |
 | `BetterVanilla+-trainingdummy-<版本>-26.3.jar` | 训练假人（可选，默认关闭） | 否 |
 | `BetterVanilla+-sniffer-<版本>-26.3.jar` | Sniffer 挖掘战利品（可选，默认关闭） | 否 |
+| `BetterVanilla+-dyes-<版本>-26.3.jar` | 额外染料（可选，默认关闭） | 否 |
+| `BetterVanilla+-farmtools-<版本>-26.3.jar` | 木镰刀（可选，默认关闭） | 否 |
 
 每个子模组都需要核心。
 

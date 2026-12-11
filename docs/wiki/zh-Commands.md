@@ -50,6 +50,15 @@
 
 开启后，在沙漠或寒冷群系挖掘的 Sniffer 会找到该群系的战利品。默认 `off`。修改后执行 `/reload`。
 
+
+## 额外染料（`dyes`）和木镰刀（`farmtools`）
+
+```text
+/gameset dyes [on|off]
+/gameset farmtools [on|off]
+```
+
+解锁四种染料（琥珀、水、靛蓝、栗红）和木镰刀的配方。默认 `off`。修改后执行 `/reload`。
 ---
 
 ## 目录

@@ -26,6 +26,8 @@
 | `BetterVanilla+-glisteringmelon-<الإصدار>-26.3.jar` | كتلة بطيخ لامع (اختياري، معطّل) | لا |
 | `BetterVanilla+-trainingdummy-<الإصدار>-26.3.jar` | دمية التدريب (اختياري، معطّلة) | لا |
 | `BetterVanilla+-sniffer-<الإصدار>-26.3.jar` | غنائم السنيفر (اختياري، معطّل) | لا |
+| `BetterVanilla+-dyes-<الإصدار>-26.3.jar` | أصباغ إضافية (اختياري، معطّل) | لا |
+| `BetterVanilla+-farmtools-<الإصدار>-26.3.jar` | منجل خشبي (اختياري، معطّل) | لا |
 
 كل إضافة فرعية تتطلب core.
 

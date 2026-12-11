@@ -26,6 +26,8 @@
 | `BetterVanilla+-glisteringmelon-<সংস্করণ>-26.3.jar` | glistering melon block (ঐচ্ছিক, বন্ধ) | না |
 | `BetterVanilla+-trainingdummy-<সংস্করণ>-26.3.jar` | training dummy (ঐচ্ছিক, বন্ধ) | না |
 | `BetterVanilla+-sniffer-<সংস্করণ>-26.3.jar` | Sniffer লুট (ঐচ্ছিক, বন্ধ) | না |
+| `BetterVanilla+-dyes-<সংস্করণ>-26.3.jar` | অতিরিক্ত রং (ঐচ্ছিক, বন্ধ) | না |
+| `BetterVanilla+-farmtools-<সংস্করণ>-26.3.jar` | কাঠের কাস্তে (ঐচ্ছিক, বন্ধ) | না |
 
 প্রতিটি sub-mod-এর জন্য core প্রয়োজন।
 
