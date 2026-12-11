@@ -22,12 +22,18 @@ non ancora verificati, oppure solo una parte della funzione · **Assente** = non
 
 | Modulo | Funzione | Comandi | Default | Stato | Note |
 |---|---|---|---|---|---|
-| `bettervanilla_underwatertorch` | Torcia subacquea (`elevators:glow_torch`, `wall_glow_torch`) | `/gameset glow_torch on\|off` | off | Parziale | Codice e asset dallo ZIP, adattati al core. Verifica: vedi PR. |
-| `bettervanilla_glisteringmelon` | Melone luccicante piazzabile (`elevators:glistering_melon_block`) | `/gameset glistering_melon_block on\|off` | off | Parziale | Come sopra. Asset da Nekoma's Fixed (MIT). |
+| `bettervanilla_underwatertorch` | Torcia subacquea (`elevators:glow_torch`, `wall_glow_torch`) | `/gameset glow_torch on\|off` | off | Parziale | Posizionamento a terra e a parete verificato sul server con comandi. Ricetta e luminosità in acqua non provate. |
+| `bettervanilla_glisteringmelon` | Melone luccicante piazzabile (`elevators:glistering_melon_block`) | `/gameset glistering_melon_block on\|off` | off | Parziale | Posizionamento verificato sul server con comandi. Ricetta non provata. Asset da Nekoma's Fixed (MIT). |
 | `bettervanilla_trainingdummy` | Manichino (`elevators:training_dummy`) | `/gameset training_dummy on\|off` | off | Parziale | Come sopra. Texture delle entità non incluse: nessun renderer le usa. |
 
 Le ricette e le tabelle di bottino di queste funzioni dipendono dalla condizione `bettervanilla:feature_enabled` del core:
 dopo `/gameset <funzione> on|off` serve `/reload` per aggiornare le ricette.
+
+## Funzioni del primo batch implementate
+
+| Modulo | Funzione | Comandi | Default | Stato | Note |
+|---|---|---|---|---|---|
+| `bettervanilla_sniffer` | Bottino dello Sniffer nel deserto (14C) e nei biomi freddi (14D) | `/gameset sniffer_loot on\|off` | off | Parziale | Tabelle caricate e lanciate sul server (`loot spawn`). Scelta per bioma e scavo reale non provati. 14A e 14B rimandate (N61, N41). |
 
 ## Funzioni approvate ancora assenti
 

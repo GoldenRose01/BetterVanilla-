@@ -36,10 +36,10 @@ Legenda stato: **Da implementare** = nessun codice in BetterVanilla+ · **Parzia
 | 11E | Timer con conto alla rovescia | Fonte da identificare nel `ClockBlockEntity` | Da implementare | — |
 | 11F | Allarme con campana applicata | Fonte da identificare | Da implementare | — |
 | 11G | Uscita redstone e comparatore | Fonte da identificare | Da implementare | — |
-| 14A | Tabella di bottino standard dello Sniffer | `mixin/SnifferEntityMixin`, `mixin/accessor/SnifferAccessor` | Da implementare | Modifica la tabella generale di scavo |
-| 14B | Bottino nelle Badlands | `mixin/SnifferEntityMixin` (ramo per bioma) | Da implementare | Dipende dal filtro per bioma |
-| 14C | Bottino nel deserto | `mixin/SnifferEntityMixin` (ramo per bioma) | Da implementare | — |
-| 14D | Bottino nei biomi freddi (controllo temperatura) | `mixin/SnifferEntityMixin` (ramo per bioma) | Da implementare | — |
+| 14A | Tabella di bottino standard dello Sniffer | `mixin/SnifferEntityMixin`, `mixin/accessor/SnifferAccessor` | Rimandata | La tabella generale del JAR contiene `nekomasfixed:amber_dye` (N61) |
+| 14B | Bottino nelle Badlands | `mixin/SnifferEntityMixin` (ramo per bioma) | Rimandata | La tabella del JAR contiene `nekomasfixed:wooden_sickle` (falce di legno, N41) |
+| 14C | Bottino nel deserto | `mixin/SnifferEntityMixin` (ramo per bioma) | Implementata (`sniffer`) | Tabella copiata dal JAR, solo oggetti vanilla. Selezione per bioma non provata in gioco |
+| 14D | Bottino nei biomi freddi (controllo temperatura) | `mixin/SnifferEntityMixin` (ramo per bioma) | Implementata (`sniffer`) | Soglia di temperatura 0.15 come nel JAR. Non provata in gioco |
 | 15A | Numeri di danno fluttuanti | Fonte da identificare (renderer dedicato) | Da implementare | Richiede lato client |
 | 16A | Modello alternativo dei carrelli | `mixin/client/MinecartModelMixin` | Da implementare | Asset MIT da verificare |
 | 16B | Texture alternativa dei carrelli | `textures/entity/minecart/new_minecart.png`, `AbstractMinecartEntityRendererMixin` | Da implementare | Indipendente da 16A |
@@ -64,7 +64,7 @@ Legenda stato: **Da implementare** = nessun codice in BetterVanilla+ · **Parzia
 | 18I | Mescolare la zuppa con un bastone | `SoupCauldronBlock`, `util/SoupCauldronAnimator` | Da implementare | — |
 | 18J | Servire la zuppa con una ciotola | `SoupCauldronBlock` | Da implementare | — |
 | 18K | Segnale comparatore dei calderoni | `AbstractCauldronBlockMixin`, `LayeredCauldronBlockMixin` | Da implementare | — |
-| E01 | Torcia subacquea (Glow Ink Sac + bastone) | Ricetta nel JAR; già implementata come `underwatertorch` | Parziale | Verifica in gioco mancante |
+| E01 | Torcia subacquea (Glow Ink Sac + bastone) | Ricetta nel JAR; già implementata come `underwatertorch` | Parziale | Posizionamento a terra e a parete verificato sul server con comandi. Ricetta e luminosità in acqua non provate |
 | E02–E12 | Rifiniture luminose e animate, stendardi e vasi emissivi, trasparenze, scudi, cornici | Fonte da identificare: Ectoluminescence (licenza da verificare) | Da implementare | Asset di terzi: provenienza separata |
 
 ## Dipendenze che cambiano il lavoro
@@ -81,7 +81,7 @@ Legenda stato: **Da implementare** = nessun codice in BetterVanilla+ · **Parzia
 |---|---|---|---|---|
 | N01 | Frecce a effetto che creano una nube di pozione | Fonte da identificare (percorso dedicato della freccia) | Da implementare | — |
 | N02 | Interazione tra frecce a effetto e Perforazione | Fonte da identificare | Da implementare | Dipende da N01 |
-| N19 | Melone luccicante piazzabile, fabbricabile con nove fette | `registry/block/MelonBlock`, `assets/nekomasfixed/blockstates/glistering_melon.json` | Parziale | Già presente il modulo `glisteringmelon` (blocco piazzabile). Ricetta a nove fette da verificare |
+| N19 | Melone luccicante piazzabile, fabbricabile con nove fette | `registry/block/MelonBlock`, `assets/nekomasfixed/blockstates/glistering_melon.json` | Parziale (posizionamento verificato sul server; ricetta non provata) | Già presente il modulo `glisteringmelon` (blocco piazzabile). Ricetta a nove fette da verificare |
 | N27 | Manichino da allenamento | `mixin/target_dummy/*` | Parziale | Già presente il modulo `trainingdummy`. Verifica in gioco mancante |
 | N37 | Corda posizionabile | Fonte da identificare | Da implementare | Separata da N38 (ancora) |
 | N57 | Torte impilabili | `registry/block/StackedCakeBlock`, `StackedCakeBlockEntity` | Da implementare | Stessa meccanica di 17A |

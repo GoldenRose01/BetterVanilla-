@@ -26,6 +26,7 @@ EXPECTED_MODS = {
     "underwatertorch": "bettervanilla_underwatertorch",
     "glisteringmelon": "bettervanilla_glisteringmelon",
     "trainingdummy": "bettervanilla_trainingdummy",
+    "sniffer": "bettervanilla_sniffer",
 }
 
 def project_version(root):

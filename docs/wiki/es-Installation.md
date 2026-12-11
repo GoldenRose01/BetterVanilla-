@@ -25,6 +25,7 @@ Instala siempre el **núcleo** y luego añade solo los sub-mods que necesites. L
 | `BetterVanilla+-underwatertorch-<versión>-26.3.jar` | antorcha subacuática (opcional, desactivada) | no |
 | `BetterVanilla+-glisteringmelon-<versión>-26.3.jar` | bloque de melón brillante (opcional, desactivado) | no |
 | `BetterVanilla+-trainingdummy-<versión>-26.3.jar` | maniquí de entrenamiento (opcional, desactivado) | no |
+| `BetterVanilla+-sniffer-<versión>-26.3.jar` | botín del Sniffer (opcional, desactivado) | no |
 
 Cada sub-mod requiere el núcleo.
 

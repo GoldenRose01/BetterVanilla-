@@ -48,3 +48,12 @@ La modalità viene salvata in `config/bettervanilla/config.json`.
 Senza argomento mostra lo stato. Con `on` o `off` cambia l'interruttore. Il comando modifica anche le ricette:
 dopo la modifica esegui `/reload` (o riavvia il server) perché le ricette si aggiornino.
 Tutte le funzioni opzionali sono disattivate per default.
+
+## Bottino dello Sniffer (`sniffer`)
+
+```text
+/gameset sniffer_loot [on|off]
+```
+
+Quando attivo, lo Sniffer che scava nel deserto o nei biomi freddi trova il bottino specifico del bioma. Il default è `off`. Dopo la modifica esegui `/reload`.
+

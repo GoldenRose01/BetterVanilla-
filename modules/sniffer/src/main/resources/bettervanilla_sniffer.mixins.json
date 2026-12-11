@@ -1,0 +1,9 @@
+{
+	"required": true,
+	"package": "it.bettervanilla.sniffer.mixin",
+	"compatibilityLevel": "JAVA_25",
+	"mixins": ["SnifferMixin"],
+	"injectors": {
+		"defaultRequire": 1
+	}
+}

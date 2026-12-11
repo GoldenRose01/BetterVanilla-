@@ -26,6 +26,7 @@ Installa sempre il **core**, poi aggiungi solo i sub-mod che ti servono.
 | `BetterVanilla+-underwatertorch-<versione>-26.3.jar` | torcia subacquea (opzionale, disattivata) | no |
 | `BetterVanilla+-glisteringmelon-<versione>-26.3.jar` | melone luccicante (opzionale, disattivato) | no |
 | `BetterVanilla+-trainingdummy-<versione>-26.3.jar` | manichino (opzionale, disattivato) | no |
+| `BetterVanilla+-sniffer-<versione>-26.3.jar` | bottino dello Sniffer (opzionale, disattivato) | no |
 
 Ogni sub-mod richiede il core. Non esistono dipendenze tra sub-mod.
 

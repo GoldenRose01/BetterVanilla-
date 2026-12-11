@@ -41,6 +41,15 @@ Sets the mode for sneaking with an axe: `off` (vanilla breaking), `fell` (one lo
 
 Without an argument, shows the current state. With `on` or `off`, changes the switch. Recipes change too: run `/reload` (or restart the server) afterwards. All optional features are off by default.
 
+
+## Sniffer digging loot (`sniffer`)
+
+```text
+/gameset sniffer_loot [on|off]
+```
+
+When on, a Sniffer digging in deserts or cold biomes finds the loot of that biome. Default `off`. Run `/reload` after changing it.
+
 ---
 
 ## Contents
