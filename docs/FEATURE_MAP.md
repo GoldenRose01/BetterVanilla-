@@ -74,3 +74,30 @@ Legenda stato: **Da implementare** = nessun codice in BetterVanilla+ · **Parzia
 - **16E** dipende da **15A**.
 - **14B** e **14C** richiedono le tabelle di bottino dei singoli biomi (vedi nota su ambra e falce di legno nel report precedente).
 - **17A** richiede il blocco torta impilabile.
+
+## Codici N aggiunti dalla richiesta successiva
+
+| Codice | Feature | Sorgente nel JAR | Stato in BetterVanilla+ | Note |
+|---|---|---|---|---|
+| N01 | Frecce a effetto che creano una nube di pozione | Fonte da identificare (percorso dedicato della freccia) | Da implementare | — |
+| N02 | Interazione tra frecce a effetto e Perforazione | Fonte da identificare | Da implementare | Dipende da N01 |
+| N19 | Melone luccicante piazzabile, fabbricabile con nove fette | `registry/block/MelonBlock`, `assets/nekomasfixed/blockstates/glistering_melon.json` | Parziale | Già presente il modulo `glisteringmelon` (blocco piazzabile). Ricetta a nove fette da verificare |
+| N27 | Manichino da allenamento | `mixin/target_dummy/*` | Parziale | Già presente il modulo `trainingdummy`. Verifica in gioco mancante |
+| N37 | Corda posizionabile | Fonte da identificare | Da implementare | Separata da N38 (ancora) |
+| N57 | Torte impilabili | `registry/block/StackedCakeBlock`, `StackedCakeBlockEntity` | Da implementare | Stessa meccanica di 17A |
+| N58 | Nuove ricette delle torte (mela, barbabietola, cioccolato, biscotto, bacche dolci, bacche luminose, pan cake) | `assets/nekomasfixed/blockstates/*_cake.json` | Da implementare | Ogni variante ha il proprio interruttore |
+| N61 | Quattro coloranti aggiuntivi (ambra, acqua, indaco, marrone rossiccio) | `util/ModDyeItems`, `util/AllDyes`, `items/amber_dye.json` | Da implementare | — |
+| N63 | Mattoni colorati con lastre, scale e muretti | `assets/nekomasfixed/blockstates/*_bricks*` | Da implementare | Indipendente da N61 |
+| N64 | Froglight aggiuntive (20 varianti complessive) | Fonte da identificare (asset) | Da implementare | Asset da verificare |
+| N65 | Varianti nei nuovi colori per tessuti, blocchi, contenitori | `assets/nekomasfixed/blockstates/*_wool*.json`, `mixin/client/SheepWoolLayerMixin` | Da implementare | Famiglie attivabili separatamente |
+| N76 | Wildfire con combattimento a fasi | `registry/entity/WildFire/*`, `mixin/wildfire/*` | Da implementare | Entità con asset da verificare |
+| N77 | Stanza del Wildfire nelle fortezze | Fonte da identificare (worldgen) | Da implementare | Dipende da N76 |
+| N78 | Heart of the Nether | Fonte da identificare | Da implementare | Dipende da N76 |
+| N80 | Tridente Wildfire | Fonte da identificare | Da implementare | Dipende da N76 |
+| N81 | Baobab con generazione, famiglia di legno, frutti e semi | `registry/worldgen/tree/*`, `registry/worldgen/feature/*` | Da implementare | Famiglia di blocchi del legno da definire |
+| N82 | Termiti | `registry/entity/*` (da identificare) | Da implementare | Esclusa la generazione naturale dei termitai (N83) |
+| N84 | Tronchi cavi | Fonte da identificare | Da implementare | — |
+| N85 | Funghi a mensola | Fonte da identificare | Da implementare | Dipende da N84 |
+| N86 | Generazione degli alberi caduti | `registry/worldgen/tree/*` (da confermare) | Da implementare | — |
+
+Nota: N19 e N27 sono già presenti come moduli opzionali (`glisteringmelon`, `trainingdummy`), ma restano **Parziali** fino alla prova in gioco.
