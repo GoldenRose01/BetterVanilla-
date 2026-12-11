@@ -1,0 +1,25 @@
+{
+	"schemaVersion": 1,
+	"id": "bettervanilla_recipes",
+	"version": "${version}",
+	"name": "BetterVanilla+ Dye Recipes",
+	"description": "Hides the vanilla cyan (pitcher plant) and orange (torchflower) dye recipes while their switches are on. Switch with /gameset disable_cyan_pitcher_dye on|off and /gameset disable_orange_torchflower_dye on|off, then /reload.",
+	"authors": [
+		"Elevators Fabric contributors"
+	],
+	"license": "CC0-1.0",
+	"environment": "*",
+	"mixins": [
+		"bettervanilla_recipes.mixins.json"
+	],
+	"entrypoints": {
+		"main": ["it.bettervanilla.recipes.RecipesMod"]
+	},
+	"depends": {
+		"fabricloader": ">=${loader_version}",
+		"minecraft": "~${minecraft_version}",
+		"java": ">=25",
+		"fabric-api": "*",
+		"bettervanilla": ">=${version}"
+	}
+}

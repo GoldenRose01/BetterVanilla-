@@ -59,6 +59,16 @@ When on, a Sniffer digging in deserts or cold biomes finds the loot of that biom
 ```
 
 Unlock the recipes of the four dyes (amber, aqua, indigo, maroon) and of the wooden sickle. Default `off`. Run `/reload` after changing them.
+
+## Vanilla dye recipes (`recipes`)
+
+```text
+/gameset disable_cyan_pitcher_dye [on|off]
+/gameset disable_orange_torchflower_dye [on|off]
+```
+
+Hides the vanilla recipes for cyan dye (from pitcher plant) and orange dye (from torchflower) so they do not compete with the extra dyes. Default `off`. Run `/reload` after changing them.
+
 ---
 
 ## Contents

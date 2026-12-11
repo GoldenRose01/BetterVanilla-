@@ -28,6 +28,7 @@
 | `BetterVanilla+-sniffer-<ورژن>-26.3.jar` | Sniffer لوٹ (اختیاری، بند) | نہیں |
 | `BetterVanilla+-dyes-<ورژن>-26.3.jar` | اضافی رنگ (اختیاری، بند) | نہیں |
 | `BetterVanilla+-farmtools-<ورژن>-26.3.jar` | لکڑی کی درانتی (اختیاری، بند) | نہیں |
+| `BetterVanilla+-recipes-<ورژن>-26.3.jar` | ونیلا سیان/نارنجی رنگ کی ترکیبیں (اختیاری، بند) | نہیں |
 
 ہر sub-mod کو core درکار ہے۔
 

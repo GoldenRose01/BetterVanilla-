@@ -29,6 +29,7 @@ EXPECTED_MODS = {
     "sniffer": "bettervanilla_sniffer",
     "dyes": "bettervanilla_dyes",
     "farmtools": "bettervanilla_farmtools",
+    "recipes": "bettervanilla_recipes",
 }
 
 def project_version(root):

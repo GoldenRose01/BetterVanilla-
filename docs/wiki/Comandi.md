@@ -65,3 +65,12 @@ Quando attivo, lo Sniffer che scava nel deserto o nei biomi freddi trova il bott
 ```
 
 Sbloccano la ricetta dei quattro colori (ambra, acqua, indaco, marrone rossiccio) e della falce di legno. Default `off`. Dopo la modifica esegui `/reload`.
+
+## Ricette dei colori vanilla (`recipes`)
+
+```text
+/gameset disable_cyan_pitcher_dye [on|off]
+/gameset disable_orange_torchflower_dye [on|off]
+```
+
+Nasconde le ricette vanilla del ciano (da Pitcher Plant) e dell'arancione (da Torchflower), perché non competano con i colori aggiunti. Predefinito `off`. Dopo la modifica esegui `/reload`.

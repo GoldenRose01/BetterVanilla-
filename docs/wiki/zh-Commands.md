@@ -59,6 +59,16 @@
 ```
 
 解锁四种染料（琥珀、水、靛蓝、栗红）和木镰刀的配方。默认 `off`。修改后执行 `/reload`。
+
+## 原版染料配方（`recipes`）
+
+```text
+/gameset disable_cyan_pitcher_dye [on|off]
+/gameset disable_orange_torchflower_dye [on|off]
+```
+
+隐藏原版的青色染料（来自 Pitcher Plant）和橙色染料（来自 Torchflower）配方，避免与额外染料冲突。默认 `off`。更改后运行 `/reload`。
+
 ---
 
 ## 目录

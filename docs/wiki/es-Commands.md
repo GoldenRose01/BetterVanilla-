@@ -59,6 +59,16 @@ Cuando está activo, el Sniffer que excava en desiertos o biomas fríos encuentr
 ```
 
 Desbloquean las recetas de los cuatro colorantes (ámbar, agua, índigo, granate) y de la hoz de madera. Por defecto `off`. Tras cambiarlos, ejecuta `/reload`.
+
+## Recetas de tintes vanilla (`recipes`)
+
+```text
+/gameset disable_cyan_pitcher_dye [on|off]
+/gameset disable_orange_torchflower_dye [on|off]
+```
+
+Oculta las recetas vanilla del tinte cian (de Pitcher Plant) y del naranja (de Torchflower) para que no compitan con los tintes extra. Por defecto `off`. Ejecuta `/reload` tras cambiarlos.
+
 ---
 
 ## Contenido

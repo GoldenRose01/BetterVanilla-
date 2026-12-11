@@ -59,6 +59,16 @@
 ```
 
 चार रंगों (अंबर, एक्वा, इंडिगो, मैरून) और लकड़ी की दरांती की रेसिपी खोलते हैं। डिफ़ॉल्ट `off`। बदलने के बाद `/reload` चलाएँ।
+
+## वेनिला रंगों की रेसिपी (`recipes`)
+
+```text
+/gameset disable_cyan_pitcher_dye [on|off]
+/gameset disable_orange_torchflower_dye [on|off]
+```
+
+अतिरिक्त रंगों के साथ टकराव से बचने के लिए Pitcher Plant से सियान और Torchflower से नारंगी रंग की वेनिला रेसिपी छिपाता है। डिफ़ॉल्ट `off`। बदलने के बाद `/reload` चलाएँ।
+
 ---
 
 ## सूची
