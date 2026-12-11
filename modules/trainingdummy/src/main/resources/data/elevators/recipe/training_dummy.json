@@ -1,0 +1,17 @@
+{
+  "fabric:load_conditions": [
+    {
+      "condition": "bettervanilla:feature_enabled",
+      "feature": "training_dummy"
+    }
+  ],
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "minecraft:armor_stand",
+    "minecraft:hay_block",
+    "minecraft:carved_pumpkin"
+  ],
+  "result": {
+    "id": "elevators:training_dummy"
+  }
+}

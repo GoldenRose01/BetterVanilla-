@@ -1,0 +1,22 @@
+{
+	"schemaVersion": 1,
+	"id": "bettervanilla_glisteringmelon",
+	"version": "${version}",
+	"name": "BetterVanilla+ Glistering Melon Block",
+	"description": "Placeable glistering melon block. Optional; switch with /gameset glistering_melon_block on|off.",
+	"authors": [
+		"Elevators Fabric contributors"
+	],
+	"license": "CC0-1.0",
+	"environment": "*",
+	"entrypoints": {
+		"main": ["it.bettervanilla.glisteringmelon.GlisteringMelonMod"]
+	},
+	"depends": {
+		"fabricloader": ">=${loader_version}",
+		"minecraft": "~${minecraft_version}",
+		"java": ">=25",
+		"fabric-api": "*",
+		"bettervanilla": ">=${version}"
+	}
+}

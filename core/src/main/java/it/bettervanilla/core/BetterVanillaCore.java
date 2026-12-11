@@ -16,6 +16,7 @@ public final class BetterVanillaCore implements ModInitializer {
     @Override
     public void onInitialize() {
         BetterVanillaConfig.load();
+        FeatureConditions.register();
         GameSetCommands.register();
         LOGGER.info("BetterVanilla+ core initialized");
     }

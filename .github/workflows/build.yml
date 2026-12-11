@@ -1,10 +1,15 @@
-# Automatically build the project and run any configured tests for every push
-# and submitted pull request. This can help catch issues that only occur on
-# certain platforms or Java versions, and provides a first line of defence
-# against bad commits.
+# Builds every BetterVanilla+ JAR (core and all sub-mods) on push and pull request,
+# verifies the packaged metadata and uploads the JARs as one CI artifact.
 
 name: build
-on: [pull_request, push]
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
 
 jobs:
   build:
@@ -12,19 +17,34 @@ jobs:
     steps:
       - name: checkout repository
         uses: actions/checkout@v6
+
       - name: validate gradle wrapper
         uses: gradle/actions/wrapper-validation@v6
+
       - name: setup jdk
         uses: actions/setup-java@v5
         with:
           java-version: '25'
           distribution: 'microsoft'
+
       - name: make gradle wrapper executable
         run: chmod +x ./gradlew
-      - name: build
-        run: ./gradlew build
-      - name: capture build artifacts
+
+      - name: build all modules and run tests
+        run: ./gradlew --no-daemon clean build
+
+      - name: verify packaged mod metadata
+        run: python3 scripts/verify-jars.py
+
+      - name: collect jars
+        run: |
+          mkdir -p dist
+          find . -path '*/build/libs/*.jar' ! -name '*-sources.jar' -exec cp {} dist/ \;
+          ls -la dist
+
+      - name: upload jars artifact
         uses: actions/upload-artifact@v7
         with:
-          name: Artifacts
-          path: build/libs/
+          name: BetterVanillaPlus-${{ github.sha }}-26.3-jars
+          path: dist/*.jar
+          if-no-files-found: error

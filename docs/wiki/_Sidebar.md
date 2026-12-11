@@ -7,6 +7,7 @@
 - [🪣 Calderoni](Calderoni.md)
 - [🔆 Beacon](Beacon.md)
 - [⌨️ Comandi](Comandi.md)
+- [🔀 Migrazione 2.0](Migrazione.md)
 - [🆕 Versione 1.1.0](Versione-1.1.0.md)
 - [⚖️ Compatibilità](Compatibilita.md)
 - [💬 Problemi frequenti](FAQ.md)

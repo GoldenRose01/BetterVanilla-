@@ -3,6 +3,10 @@
 > Questo documento è la **fonte unica di verità e comprensione** del progetto **BetterVanilla+** (precedentemente *Elevators Mod*).
 > È collocato nella cartella `project_context/` (completamente disaccoppiata dal sistema di build Gradle) per consentire a qualunque assistente o sviluppatore di comprendere immediatamente l'architettura della mod, tutte le feature in stile Vanilla-plus, la configurazione, i comandi, le convenzioni di codice e le istruzioni di build e rilascio.
 
+> **Aggiornamento architettura (2.0.0-alpha.1):** il progetto è un monorepo Gradle. Il core (`core/`) avvia da solo e
+> contiene configurazione e `/gameset`; ogni funzione è un sub-mod in `modules/`. Fonte aggiornata: `README.md` e
+> `docs/FEATURE_STATUS.md`. Le sezioni che seguono descrivono il monolite 1.1.0 e restano come riferimento storico.
+
 ---
 
 ## 1. Panoramica del Progetto (Project Overview)
@@ -89,8 +93,9 @@ Il codice della mod è strutturato in:
 
 1. **Compilazione JAR di Rilascio:**
    ```powershell
-   ./gradlew.bat jar
+   ./gradlew.bat build
    ```
+   (Dalla 2.0.0-alpha.1 `build` produce un JAR per ogni modulo in `*/build/libs/`.)
    Produce l'archivio nella directory `build/libs/` e/o `jar/`:
    `BetterVanilla+-1.1.0-26.3.jar`
 
