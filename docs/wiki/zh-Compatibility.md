@@ -4,13 +4,13 @@
 
 | 组件 | 要求 |
 |---|---|
-| Minecraft Java | 26.3 |
-| Mod loader | Fabric Loader 0.19.5 或更高版本 |
-| API | Fabric API 0.169.0+26.3 |
+| Minecraft Java | 26.4 |
+| Mod loader | Fabric Loader 0.20.1 或更高版本 |
+| API | Fabric API 0.169.3+26.4 |
 | Java | 25 |
 | 多人游戏 | 服务器和客户端安装相同的子模组 |
 
-2.0 版本仅为 Minecraft 26.3 构建。1.1.0 针对 26.3 和 26.4 Snapshot 7 的版本不会为 2.0 重新构建。
+2.0 版本仅为 Minecraft 26.4 构建。1.1.0 针对 26.4 和 26.4 Snapshot 7 的版本不会为 2.0 重新构建。
 
 核心声明了 `breaks: elevators`：如果单体的 1.1.0 JAR 与核心一同安装，Fabric 会拒绝启动并显示不兼容提示。
 

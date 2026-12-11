@@ -64,7 +64,7 @@ jobs:
       - name: upload jars artifact
         uses: actions/upload-artifact@v7
         with:
-          name: BetterVanillaPlus-release-${{ github.sha }}-26.3-jars
+          name: BetterVanillaPlus-release-${{ github.sha }}-26.4-jars
           path: dist/*.jar
           if-no-files-found: error
 
@@ -80,5 +80,5 @@ jobs:
           fi
           PRE=""
           if [[ "$TAG" == *-* ]]; then PRE="--prerelease"; fi
-          gh release create "$TAG" dist/*.jar --title "BetterVanilla+ $TAG (Minecraft 26.3)" \
-            --notes "Core and sub-mod JARs for Minecraft 26.3 (Fabric, Java 25). See the README for installation and migration notes." $PRE
+          gh release create "$TAG" dist/*.jar --title "BetterVanilla+ $TAG (Minecraft 26.4)" \
+            --notes "Core and sub-mod JARs for Minecraft 26.4 (Fabric, Java 25). See the README for installation and migration notes." $PRE

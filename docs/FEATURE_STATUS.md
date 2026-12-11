@@ -1,7 +1,7 @@
 # Stato delle funzionalità approvate
 
 Questo file è la fonte unica dello stato delle funzioni. Il README e le release descrivono come funzionante solo ciò che
-è marcato **Verificata** qui sotto. "Avvio verificato" significa che il server dedicato 26.3 carica il modulo senza errori;
+è marcato **Verificata** qui sotto. "Avvio verificato" significa che il server dedicato 26.4 carica il modulo senza errori;
 non significa che il comportamento di gioco sia stato provato in partita.
 
 Legenda: **Verificata** = implementata, compilata e avviata sul server di test · **Parziale** = codice o asset presenti ma

@@ -4,9 +4,9 @@
 
 ## ضروریات
 
-- Minecraft Java **26.3**۔
-- Fabric Loader **0.19.5** یا اس کے بعد کا۔
-- Fabric API **0.169.0+26.3**۔
+- Minecraft Java **26.4**۔
+- Fabric Loader **0.20.1** یا اس کے بعد کا۔
+- Fabric API **0.169.3+26.4**۔
 - Java **25**۔
 
 ## کون سے JAR انسٹال کریں
@@ -15,26 +15,26 @@
 
 | JAR | مواد | ضروری |
 |---|---|---|
-| `BetterVanilla+-core-<ورژن>-26.3.jar` | کنفیگریشن اور `/gameset` | ہاں |
-| `BetterVanilla+-elevators-<ورژن>-26.3.jar` | elevators | نہیں |
-| `BetterVanilla+-beacon-<ورژن>-26.3.jar` | beacon پر سنہرا سیب | نہیں |
-| `BetterVanilla+-cauldrons-<ورژن>-26.3.jar` | cauldrons | نہیں |
-| `BetterVanilla+-treecut-<ورژن>-26.3.jar` | درخت کاٹنا | نہیں |
-| `BetterVanilla+-keepinventory-<ورژن>-26.3.jar` | ذاتی keep-inventory | نہیں |
-| `BetterVanilla+-villagertrade-<ورژن>-26.3.jar` | villager ٹریڈ ایڈیٹر | نہیں |
-| `BetterVanilla+-underwatertorch-<ورژن>-26.3.jar` | پانی کے اندر glow torch (اختیاری، بند) | نہیں |
-| `BetterVanilla+-glisteringmelon-<ورژن>-26.3.jar` | glistering melon block (اختیاری، بند) | نہیں |
-| `BetterVanilla+-trainingdummy-<ورژن>-26.3.jar` | training dummy (اختیاری، بند) | نہیں |
-| `BetterVanilla+-sniffer-<ورژن>-26.3.jar` | Sniffer لوٹ (اختیاری، بند) | نہیں |
-| `BetterVanilla+-dyes-<ورژن>-26.3.jar` | اضافی رنگ (اختیاری، بند) | نہیں |
-| `BetterVanilla+-farmtools-<ورژن>-26.3.jar` | لکڑی کی درانتی (اختیاری، بند) | نہیں |
-| `BetterVanilla+-recipes-<ورژن>-26.3.jar` | ونیلا سیان/نارنجی رنگ کی ترکیبیں (اختیاری، بند) | نہیں |
+| `BetterVanilla+-core-<ورژن>-26.4.jar` | کنفیگریشن اور `/gameset` | ہاں |
+| `BetterVanilla+-elevators-<ورژن>-26.4.jar` | elevators | نہیں |
+| `BetterVanilla+-beacon-<ورژن>-26.4.jar` | beacon پر سنہرا سیب | نہیں |
+| `BetterVanilla+-cauldrons-<ورژن>-26.4.jar` | cauldrons | نہیں |
+| `BetterVanilla+-treecut-<ورژن>-26.4.jar` | درخت کاٹنا | نہیں |
+| `BetterVanilla+-keepinventory-<ورژن>-26.4.jar` | ذاتی keep-inventory | نہیں |
+| `BetterVanilla+-villagertrade-<ورژن>-26.4.jar` | villager ٹریڈ ایڈیٹر | نہیں |
+| `BetterVanilla+-underwatertorch-<ورژن>-26.4.jar` | پانی کے اندر glow torch (اختیاری، بند) | نہیں |
+| `BetterVanilla+-glisteringmelon-<ورژن>-26.4.jar` | glistering melon block (اختیاری، بند) | نہیں |
+| `BetterVanilla+-trainingdummy-<ورژن>-26.4.jar` | training dummy (اختیاری، بند) | نہیں |
+| `BetterVanilla+-sniffer-<ورژن>-26.4.jar` | Sniffer لوٹ (اختیاری، بند) | نہیں |
+| `BetterVanilla+-dyes-<ورژن>-26.4.jar` | اضافی رنگ (اختیاری، بند) | نہیں |
+| `BetterVanilla+-farmtools-<ورژن>-26.4.jar` | لکڑی کی درانتی (اختیاری، بند) | نہیں |
+| `BetterVanilla+-recipes-<ورژن>-26.4.jar` | ونیلا سیان/نارنجی رنگ کی ترکیبیں (اختیاری، بند) | نہیں |
 
 ہر sub-mod کو core درکار ہے۔
 
 ## انسٹال کریں
 
-1. Minecraft 26.3 کے لیے Fabric Loader انسٹال کریں۔
+1. Minecraft 26.4 کے لیے Fabric Loader انسٹال کریں۔
 2. Fabric API، core اور منتخب sub-mods کو `mods` فولڈر میں کاپی کریں۔
 3. کوئی بھی 1.1.0 JAR ہٹا دیں۔ core اس کے ساتھ شروع نہیں ہوتا۔ دیکھیں [Migration](ur-Migration.md)۔
 4. Fabric پروفائل کے ساتھ Minecraft شروع کریں۔

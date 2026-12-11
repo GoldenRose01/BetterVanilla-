@@ -5,7 +5,7 @@ import net.fabricmc.fabric.api.resource.conditions.v1.ResourceCondition;
 import net.fabricmc.fabric.api.resource.conditions.v1.ResourceConditionType;
 import net.fabricmc.fabric.api.resource.conditions.v1.ResourceConditions;
 import net.minecraft.resources.Identifier;
-import net.minecraft.resources.RegistryOps;
+import net.minecraft.core.HolderGetter;
 
 /**
  * Shared resource condition {@code bettervanilla:feature_enabled}. Recipes and loot tables of optional features
@@ -30,7 +30,7 @@ public final class FeatureConditions {
         }
 
         @Override
-        public boolean test(RegistryOps.RegistryInfoLookup registries) {
+        public boolean test(HolderGetter.Provider registries) {
             return BetterVanillaConfig.enabled(feature);
         }
     }

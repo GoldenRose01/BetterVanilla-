@@ -45,6 +45,6 @@ jobs:
       - name: upload jars artifact
         uses: actions/upload-artifact@v7
         with:
-          name: BetterVanillaPlus-${{ github.sha }}-26.3-jars
+          name: BetterVanillaPlus-${{ github.sha }}-26.4-jars
           path: dist/*.jar
           if-no-files-found: error

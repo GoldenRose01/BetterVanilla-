@@ -2,13 +2,13 @@
 
 Idiomas: [Italiano](Home.md) | [English](en-Home.md) | [Español](es-Home.md) | [简体中文](zh-Home.md) | [हिन्दी](hi-Home.md) | [العربية](ar-Home.md) | [Português](pt-Home.md) | [বাংলা](bn-Home.md) | [Русский](ru-Home.md) | [اردو](ur-Home.md)
 
-**BetterVanilla+ 2.0.0-alpha.1 | Minecraft 26.3 | Fabric | Java 25**
+**BetterVanilla+ 2.0.0-alpha.1 | Minecraft 26.4 | Fabric | Java 25**
 
 BetterVanilla+ se divide en un **núcleo** (core) y en sub-mods independientes. El núcleo aporta la configuración compartida y el comando `/gameset`. Cada función es un sub-mod: instala solo los que quieras.
 
 ## Empieza en tres pasos
 
-1. Instala Fabric Loader 0.19.5 o posterior, Fabric API 0.169.0+26.3 y el JAR del **núcleo**.
+1. Instala Fabric Loader 0.20.1 o posterior, Fabric API 0.169.3+26.4 y el JAR del **núcleo**.
 2. Añade los sub-mods que quieras, por ejemplo `elevators`, `beacon` o `cauldrons`.
 3. Instala el mismo conjunto en el servidor y en cada cliente que se conecte.
 

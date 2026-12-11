@@ -24,7 +24,7 @@
 
 ## JAR не запускается
 
-Minecraft 26.3, Fabric Loader 0.19.5 или новее, Fabric API 0.169.0+26.3 и Java 25 должны соответствовать сборке 2.0. Проверьте также, что в `mods` не осталось JAR 1.1.0. См. [Установку](ru-Installation.md) и [Совместимость](ru-Compatibility.md).
+Minecraft 26.4, Fabric Loader 0.20.1 или новее, Fabric API 0.169.3+26.4 и Java 25 должны соответствовать сборке 2.0. Проверьте также, что в `mods` не осталось JAR 1.1.0. См. [Установку](ru-Installation.md) и [Совместимость](ru-Compatibility.md).
 
 ---
 

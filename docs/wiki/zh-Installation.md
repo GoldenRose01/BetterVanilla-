@@ -4,9 +4,9 @@
 
 ## 要求
 
-- Minecraft Java **26.3**。
-- Fabric Loader **0.19.5** 或更高版本。
-- Fabric API **0.169.0+26.3**。
+- Minecraft Java **26.4**。
+- Fabric Loader **0.20.1** 或更高版本。
+- Fabric API **0.169.3+26.4**。
 - Java **25**。
 
 ## 需要安装哪些 JAR
@@ -15,26 +15,26 @@
 
 | JAR | 内容 | 是否必需 |
 |---|---|---|
-| `BetterVanilla+-core-<版本>-26.3.jar` | 配置和 `/gameset` | 是 |
-| `BetterVanilla+-elevators-<版本>-26.3.jar` | 电梯 | 否 |
-| `BetterVanilla+-beacon-<版本>-26.3.jar` | 信标上的金苹果 | 否 |
-| `BetterVanilla+-cauldrons-<版本>-26.3.jar` | 炼药锅 | 否 |
-| `BetterVanilla+-treecut-<版本>-26.3.jar` | 砍伐树木 | 否 |
-| `BetterVanilla+-keepinventory-<版本>-26.3.jar` | 个人保留物品栏 | 否 |
-| `BetterVanilla+-villagertrade-<版本>-26.3.jar` | 村民交易编辑器 | 否 |
-| `BetterVanilla+-underwatertorch-<版本>-26.3.jar` | 水下发光火把（可选，默认关闭） | 否 |
-| `BetterVanilla+-glisteringmelon-<版本>-26.3.jar` | 闪光西瓜方块（可选，默认关闭） | 否 |
-| `BetterVanilla+-trainingdummy-<版本>-26.3.jar` | 训练假人（可选，默认关闭） | 否 |
-| `BetterVanilla+-sniffer-<版本>-26.3.jar` | Sniffer 挖掘战利品（可选，默认关闭） | 否 |
-| `BetterVanilla+-dyes-<版本>-26.3.jar` | 额外染料（可选，默认关闭） | 否 |
-| `BetterVanilla+-farmtools-<版本>-26.3.jar` | 木镰刀（可选，默认关闭） | 否 |
-| `BetterVanilla+-recipes-<版本>-26.3.jar` | 原版青色/橙色染料配方（可选，默认关闭） | 否 |
+| `BetterVanilla+-core-<版本>-26.4.jar` | 配置和 `/gameset` | 是 |
+| `BetterVanilla+-elevators-<版本>-26.4.jar` | 电梯 | 否 |
+| `BetterVanilla+-beacon-<版本>-26.4.jar` | 信标上的金苹果 | 否 |
+| `BetterVanilla+-cauldrons-<版本>-26.4.jar` | 炼药锅 | 否 |
+| `BetterVanilla+-treecut-<版本>-26.4.jar` | 砍伐树木 | 否 |
+| `BetterVanilla+-keepinventory-<版本>-26.4.jar` | 个人保留物品栏 | 否 |
+| `BetterVanilla+-villagertrade-<版本>-26.4.jar` | 村民交易编辑器 | 否 |
+| `BetterVanilla+-underwatertorch-<版本>-26.4.jar` | 水下发光火把（可选，默认关闭） | 否 |
+| `BetterVanilla+-glisteringmelon-<版本>-26.4.jar` | 闪光西瓜方块（可选，默认关闭） | 否 |
+| `BetterVanilla+-trainingdummy-<版本>-26.4.jar` | 训练假人（可选，默认关闭） | 否 |
+| `BetterVanilla+-sniffer-<版本>-26.4.jar` | Sniffer 挖掘战利品（可选，默认关闭） | 否 |
+| `BetterVanilla+-dyes-<版本>-26.4.jar` | 额外染料（可选，默认关闭） | 否 |
+| `BetterVanilla+-farmtools-<版本>-26.4.jar` | 木镰刀（可选，默认关闭） | 否 |
+| `BetterVanilla+-recipes-<版本>-26.4.jar` | 原版青色/橙色染料配方（可选，默认关闭） | 否 |
 
 每个子模组都需要核心。
 
 ## 安装步骤
 
-1. 为 Minecraft 26.3 安装 Fabric Loader。
+1. 为 Minecraft 26.4 安装 Fabric Loader。
 2. 将 Fabric API、核心和你选择的子模组复制到 `mods` 文件夹。
 3. 删除任何 1.1.0 的 JAR。核心无法与它同时启动。请参阅[迁移指南](zh-Migration.md)。
 4. 使用 Fabric 配置文件启动 Minecraft。

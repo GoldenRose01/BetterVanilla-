@@ -24,7 +24,7 @@ Debe contener agua. Admite tierra, tierra estéril, tierra enraizada y polvo de 
 
 ## El JAR no arranca
 
-Minecraft 26.3, Fabric Loader 0.19.5 o posterior, Fabric API 0.169.0+26.3 y Java 25 deben corresponder a la versión 2.0. Comprueba también que no quede ningún JAR 1.1.0 en `mods`. Consulta [Instalación](es-Installation.md) y [Compatibilidad](es-Compatibility.md).
+Minecraft 26.4, Fabric Loader 0.20.1 o posterior, Fabric API 0.169.3+26.4 y Java 25 deben corresponder a la versión 2.0. Comprueba también que no quede ningún JAR 1.1.0 en `mods`. Consulta [Instalación](es-Installation.md) y [Compatibilidad](es-Compatibility.md).
 
 ---
 

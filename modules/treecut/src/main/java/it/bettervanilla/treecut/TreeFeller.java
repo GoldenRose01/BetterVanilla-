@@ -164,7 +164,7 @@ public final class TreeFeller {
             level.setBlock(highest, Blocks.AIR.defaultBlockState(), Block.UPDATE_ALL);
         }
 
-        level.playSound(null, pos, SoundEvents.WOOD_PLACE, SoundSource.BLOCKS, 1.0f, 0.85f);
+        playWoodSound(level, pos, true, 0.85f);
         return false;
     }
 
@@ -204,7 +204,7 @@ public final class TreeFeller {
             level.levelEvent(2001, leafPos, Block.getId(leafState));
         }
 
-        level.playSound(null, pos, SoundEvents.WOOD_BREAK, SoundSource.BLOCKS, 1.0f, 0.9f);
+        playWoodSound(level, pos, false, 0.9f);
         return false;
     }
 
@@ -271,5 +271,19 @@ public final class TreeFeller {
         }
 
         return new TreeScanResult(logs, leaves);
+    }
+
+    /** Wood place/break sound from the wood block sound set (26.4 no longer has SoundEvents.WOOD_*). */
+    private static void playWoodSound(net.minecraft.world.level.Level level, net.minecraft.core.BlockPos pos, boolean place, float pitch) {
+        net.minecraft.core.Registry<net.minecraft.world.level.block.sounds.BlockSoundSet> sets =
+                level.registryAccess().lookupOrThrow(net.minecraft.core.registries.Registries.BLOCK_SOUND_SET);
+        net.minecraft.world.level.block.sounds.BlockSoundSet set =
+                sets.getValue(net.minecraft.world.level.block.sounds.BlockSoundSets.WOOD);
+        if (set == null) {
+            return;
+        }
+        java.util.Optional<net.minecraft.core.Holder<net.minecraft.sounds.SoundEvent>> sound =
+                place ? set.placeSound() : set.breakSound();
+        sound.ifPresent(holder -> level.playSound(null, pos, holder.value(), SoundSource.BLOCKS, 1.0f, pitch));
     }
 }

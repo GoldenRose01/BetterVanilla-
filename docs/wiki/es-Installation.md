@@ -4,9 +4,9 @@ Idiomas: [Italiano](Installazione.md) | [English](en-Installation.md) | [Españo
 
 ## Requisitos
 
-- Minecraft Java **26.3**.
-- Fabric Loader **0.19.5** o posterior.
-- Fabric API **0.169.0+26.3**.
+- Minecraft Java **26.4**.
+- Fabric Loader **0.20.1** o posterior.
+- Fabric API **0.169.3+26.4**.
 - Java **25**.
 
 ## Qué JAR instalar
@@ -15,26 +15,26 @@ Instala siempre el **núcleo** y luego añade solo los sub-mods que necesites. L
 
 | JAR | Contenido | Obligatorio |
 |---|---|---|
-| `BetterVanilla+-core-<versión>-26.3.jar` | configuración y `/gameset` | sí |
-| `BetterVanilla+-elevators-<versión>-26.3.jar` | ascensores | no |
-| `BetterVanilla+-beacon-<versión>-26.3.jar` | manzana dorada en beacons | no |
-| `BetterVanilla+-cauldrons-<versión>-26.3.jar` | calderos | no |
-| `BetterVanilla+-treecut-<versión>-26.3.jar` | tala de árboles | no |
-| `BetterVanilla+-keepinventory-<versión>-26.3.jar` | conservación personal del inventario | no |
-| `BetterVanilla+-villagertrade-<versión>-26.3.jar` | editor de intercambios de aldeanos | no |
-| `BetterVanilla+-underwatertorch-<versión>-26.3.jar` | antorcha subacuática (opcional, desactivada) | no |
-| `BetterVanilla+-glisteringmelon-<versión>-26.3.jar` | bloque de melón brillante (opcional, desactivado) | no |
-| `BetterVanilla+-trainingdummy-<versión>-26.3.jar` | maniquí de entrenamiento (opcional, desactivado) | no |
-| `BetterVanilla+-sniffer-<versión>-26.3.jar` | botín del Sniffer (opcional, desactivado) | no |
-| `BetterVanilla+-dyes-<versión>-26.3.jar` | colorantes extra (opcional, desactivado) | no |
-| `BetterVanilla+-farmtools-<versión>-26.3.jar` | hoz de madera (opcional, desactivado) | no |
-| `BetterVanilla+-recipes-<versión>-26.3.jar` | recetas vanilla de tinte cian/naranja (opcional, desactivado) | no |
+| `BetterVanilla+-core-<versión>-26.4.jar` | configuración y `/gameset` | sí |
+| `BetterVanilla+-elevators-<versión>-26.4.jar` | ascensores | no |
+| `BetterVanilla+-beacon-<versión>-26.4.jar` | manzana dorada en beacons | no |
+| `BetterVanilla+-cauldrons-<versión>-26.4.jar` | calderos | no |
+| `BetterVanilla+-treecut-<versión>-26.4.jar` | tala de árboles | no |
+| `BetterVanilla+-keepinventory-<versión>-26.4.jar` | conservación personal del inventario | no |
+| `BetterVanilla+-villagertrade-<versión>-26.4.jar` | editor de intercambios de aldeanos | no |
+| `BetterVanilla+-underwatertorch-<versión>-26.4.jar` | antorcha subacuática (opcional, desactivada) | no |
+| `BetterVanilla+-glisteringmelon-<versión>-26.4.jar` | bloque de melón brillante (opcional, desactivado) | no |
+| `BetterVanilla+-trainingdummy-<versión>-26.4.jar` | maniquí de entrenamiento (opcional, desactivado) | no |
+| `BetterVanilla+-sniffer-<versión>-26.4.jar` | botín del Sniffer (opcional, desactivado) | no |
+| `BetterVanilla+-dyes-<versión>-26.4.jar` | colorantes extra (opcional, desactivado) | no |
+| `BetterVanilla+-farmtools-<versión>-26.4.jar` | hoz de madera (opcional, desactivado) | no |
+| `BetterVanilla+-recipes-<versión>-26.4.jar` | recetas vanilla de tinte cian/naranja (opcional, desactivado) | no |
 
 Cada sub-mod requiere el núcleo.
 
 ## Instalar
 
-1. Instala Fabric Loader para Minecraft 26.3.
+1. Instala Fabric Loader para Minecraft 26.4.
 2. Copia Fabric API, el núcleo y los sub-mods elegidos en `mods`.
 3. Elimina cualquier JAR 1.1.0. El núcleo no arranca junto a él. Consulta [Migración](es-Migration.md).
 4. Inicia Minecraft con el perfil de Fabric.

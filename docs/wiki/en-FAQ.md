@@ -24,7 +24,7 @@ A water cauldron is required. Supported items are dirt, coarse dirt, rooted dirt
 
 ## The JAR does not start
 
-Minecraft 26.3, Fabric Loader 0.19.5 or later, Fabric API 0.169.0+26.3 and Java 25 must all match the 2.0 build. Also check that no 1.1.0 JAR is still in `mods`. See [Installation](en-Installation.md) and [Compatibility](en-Compatibility.md).
+Minecraft 26.4, Fabric Loader 0.20.1 or later, Fabric API 0.169.3+26.4 and Java 25 must all match the 2.0 build. Also check that no 1.1.0 JAR is still in `mods`. See [Installation](en-Installation.md) and [Compatibility](en-Compatibility.md).
 
 ---
 

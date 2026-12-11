@@ -4,9 +4,9 @@
 
 ## প্রয়োজনীয়তা
 
-- Minecraft Java **26.3**।
-- Fabric Loader **0.19.5** বা নতুন।
-- Fabric API **0.169.0+26.3**।
+- Minecraft Java **26.4**।
+- Fabric Loader **0.20.1** বা নতুন।
+- Fabric API **0.169.3+26.4**।
 - Java **25**।
 
 ## কোন JAR ইনস্টল করবেন
@@ -15,26 +15,26 @@
 
 | JAR | বিষয়বস্তু | আবশ্যক |
 |---|---|---|
-| `BetterVanilla+-core-<সংস্করণ>-26.3.jar` | কনফিগারেশন ও `/gameset` | হ্যাঁ |
-| `BetterVanilla+-elevators-<সংস্করণ>-26.3.jar` | elevators | না |
-| `BetterVanilla+-beacon-<সংস্করণ>-26.3.jar` | beacon-এ সোনার আপেল | না |
-| `BetterVanilla+-cauldrons-<সংস্করণ>-26.3.jar` | cauldrons | না |
-| `BetterVanilla+-treecut-<সংস্করণ>-26.3.jar` | গাছ কাটা | না |
-| `BetterVanilla+-keepinventory-<সংস্করণ>-26.3.jar` | ব্যক্তিগত keep-inventory | না |
-| `BetterVanilla+-villagertrade-<সংস্করণ>-26.3.jar` | villager ট্রেড সম্পাদক | না |
-| `BetterVanilla+-underwatertorch-<সংস্করণ>-26.3.jar` | পানির নিচের glow torch (ঐচ্ছিক, বন্ধ) | না |
-| `BetterVanilla+-glisteringmelon-<সংস্করণ>-26.3.jar` | glistering melon block (ঐচ্ছিক, বন্ধ) | না |
-| `BetterVanilla+-trainingdummy-<সংস্করণ>-26.3.jar` | training dummy (ঐচ্ছিক, বন্ধ) | না |
-| `BetterVanilla+-sniffer-<সংস্করণ>-26.3.jar` | Sniffer লুট (ঐচ্ছিক, বন্ধ) | না |
-| `BetterVanilla+-dyes-<সংস্করণ>-26.3.jar` | অতিরিক্ত রং (ঐচ্ছিক, বন্ধ) | না |
-| `BetterVanilla+-farmtools-<সংস্করণ>-26.3.jar` | কাঠের কাস্তে (ঐচ্ছিক, বন্ধ) | না |
-| `BetterVanilla+-recipes-<সংস্করণ>-26.3.jar` | ভ্যানিলা সায়ান/কমলা রঞ্জকের রেসিপি (ঐচ্ছিক, বন্ধ) | না |
+| `BetterVanilla+-core-<সংস্করণ>-26.4.jar` | কনফিগারেশন ও `/gameset` | হ্যাঁ |
+| `BetterVanilla+-elevators-<সংস্করণ>-26.4.jar` | elevators | না |
+| `BetterVanilla+-beacon-<সংস্করণ>-26.4.jar` | beacon-এ সোনার আপেল | না |
+| `BetterVanilla+-cauldrons-<সংস্করণ>-26.4.jar` | cauldrons | না |
+| `BetterVanilla+-treecut-<সংস্করণ>-26.4.jar` | গাছ কাটা | না |
+| `BetterVanilla+-keepinventory-<সংস্করণ>-26.4.jar` | ব্যক্তিগত keep-inventory | না |
+| `BetterVanilla+-villagertrade-<সংস্করণ>-26.4.jar` | villager ট্রেড সম্পাদক | না |
+| `BetterVanilla+-underwatertorch-<সংস্করণ>-26.4.jar` | পানির নিচের glow torch (ঐচ্ছিক, বন্ধ) | না |
+| `BetterVanilla+-glisteringmelon-<সংস্করণ>-26.4.jar` | glistering melon block (ঐচ্ছিক, বন্ধ) | না |
+| `BetterVanilla+-trainingdummy-<সংস্করণ>-26.4.jar` | training dummy (ঐচ্ছিক, বন্ধ) | না |
+| `BetterVanilla+-sniffer-<সংস্করণ>-26.4.jar` | Sniffer লুট (ঐচ্ছিক, বন্ধ) | না |
+| `BetterVanilla+-dyes-<সংস্করণ>-26.4.jar` | অতিরিক্ত রং (ঐচ্ছিক, বন্ধ) | না |
+| `BetterVanilla+-farmtools-<সংস্করণ>-26.4.jar` | কাঠের কাস্তে (ঐচ্ছিক, বন্ধ) | না |
+| `BetterVanilla+-recipes-<সংস্করণ>-26.4.jar` | ভ্যানিলা সায়ান/কমলা রঞ্জকের রেসিপি (ঐচ্ছিক, বন্ধ) | না |
 
 প্রতিটি sub-mod-এর জন্য core প্রয়োজন।
 
 ## ইনস্টল করুন
 
-1. Minecraft 26.3-এর জন্য Fabric Loader ইনস্টল করুন।
+1. Minecraft 26.4-এর জন্য Fabric Loader ইনস্টল করুন।
 2. Fabric API, core এবং পছন্দের sub-mod-গুলো `mods` ফোল্ডারে কপি করুন।
 3. কোনো 1.1.0 JAR সরিয়ে ফেলুন। core এর সাথে তা চলে না। দেখুন [Migration](bn-Migration.md)।
 4. Fabric প্রোফাইল দিয়ে Minecraft চালু করুন।

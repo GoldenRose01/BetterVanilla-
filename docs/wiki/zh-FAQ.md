@@ -24,7 +24,7 @@
 
 ## JAR 无法启动
 
-Minecraft 26.3、Fabric Loader 0.19.5 或更高版本、Fabric API 0.169.0+26.3 和 Java 25 必须与 2.0 版本匹配。还要确认 `mods` 中没有残留的 1.1.0 JAR。参见[安装](zh-Installation.md)和[兼容性](zh-Compatibility.md)页面。
+Minecraft 26.4、Fabric Loader 0.20.1 或更高版本、Fabric API 0.169.3+26.4 和 Java 25 必须与 2.0 版本匹配。还要确认 `mods` 中没有残留的 1.1.0 JAR。参见[安装](zh-Installation.md)和[兼容性](zh-Compatibility.md)页面。
 
 ---
 

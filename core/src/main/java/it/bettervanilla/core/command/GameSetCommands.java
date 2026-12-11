@@ -6,6 +6,7 @@ import it.bettervanilla.core.BetterVanillaConfig;
 import net.fabricmc.fabric.api.command.v2.CommandRegistrationCallback;
 import net.minecraft.commands.CommandSourceStack;
 import net.minecraft.commands.Commands;
+import net.minecraft.server.permissions.PermissionCheck;
 import net.minecraft.server.permissions.Permissions;
 
 import java.util.LinkedHashMap;
@@ -40,7 +41,7 @@ public final class GameSetCommands {
 
     private static synchronized void register(CommandDispatcher<CommandSourceStack> dispatcher) {
         LiteralArgumentBuilder<CommandSourceStack> root = Commands.literal("gameset")
-                .requires(source -> source.permissions().hasPermission(Permissions.COMMANDS_GAMEMASTER));
+                .requires(Commands.hasPermission(new PermissionCheck.Require(Permissions.COMMANDS_GAMEMASTER)));
         for (Supplier<LiteralArgumentBuilder<CommandSourceStack>> branch : BRANCHES.values()) {
             root.then(branch.get());
         }
