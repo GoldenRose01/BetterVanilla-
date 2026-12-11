@@ -1,15 +1,11 @@
-# Compatibilità
+# Modular compatibility
 
-Lingue: [Italiano](Compatibilita.md) | [English](en-Compatibility.md) | [Español](es-Compatibility.md) | [简体中文](zh-Compatibility.md) | [हिन्दी](hi-Compatibility.md) | [العربية](ar-Compatibility.md) | [Português](pt-Compatibility.md) | [বাংলা](bn-Compatibility.md) | [Русский](ru-Compatibility.md) | [اردو](ur-Compatibility.md)
+This Fabric build targets Minecraft Java **26.3**, Fabric Loader **0.19.5**, Fabric API **0.164.0+26.3**, and Java **25**. Install only artifacts built for this exact target.
 
-| Componente | Requisito |
-|---|---|
-| Minecraft Java | 26.3 oppure 26.4 Snapshot 7 |
-| Mod loader | Fabric Loader compatibile con il JAR scelto |
-| API | Fabric API per la stessa versione di Minecraft |
-| Java | 25 o successivo |
-| Installazione multiplayer | Mod presente sia sul server sia sui client |
+All feature modules depend on the BetterVanilla+ core. The core itself starts without feature modules. Install elevator JARs on both server and clients using elevators; client particles are provided by the elevator module. Beacon, cauldron, TreeCut, personal keep-inventory, and villager editor logic are separate modules and can be selected independently.
 
-Sono disponibili due build distinte: [BetterVanilla+ 1.1.0 per 26.3](../../jar/BetterVanilla+-1.1.0-26.3.jar) e [BetterVanilla+ 1.1.0 per 26.4 Snapshot 7](../../jar/BetterVanilla+-1.1.0-26.4-snapshot-7.jar). Usa solo quella corrispondente alla tua versione di Minecraft e aggiungi Fabric API della stessa versione. Non mischiare snapshot, API e JAR destinati a versioni diverse.
+The new elevator module retains the `elevators` Fabric ID and all elevator block/item registry IDs. Do not load it beside the old monolithic JAR: they share that mod ID. Back up worlds before replacing the old JAR. A copy of an existing world has not yet been opened with the new module layout.
 
-Le texture e i modelli degli ascensori usano risorse dedicate della mod: i resource pack che sostituiscono le texture Vanilla non alterano automaticamente gli ascensori. È possibile crearne override espliciti sotto `assets/elevators/`.
+The Horizon build and releases stay on the separate `horizon-26.3` branch.
+
+See [modular migration](Migrazione-Modulare.md) and the [full migration inventory](../MIGRATION-26.3.md) for registry details and unchecked requirements.

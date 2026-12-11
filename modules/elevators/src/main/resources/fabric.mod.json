@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "name": "BetterVanilla+ elevators",
+  "version": "${version}",
+  "id": "elevators",
+  "authors": [
+    "BetterVanilla+ contributors"
+  ],
+  "depends": {
+    "fabricloader": ">=${loader_version}",
+    "java": ">=25",
+    "minecraft": "~${minecraft_version}",
+    "fabric-api": "*",
+    "bettervanilla": ">=${core_version}"
+  },
+  "mixins": [
+    "elevators.mixins.json"
+  ],
+  "description": "Independent elevators module for BetterVanilla+.",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "it.elevators.ElevatorsMod"
+    ],
+    "client": [
+      "it.elevators.ElevatorsClient"
+    ]
+  },
+  "license": "CC0-1.0"
+}

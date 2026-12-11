@@ -4,10 +4,16 @@ pluginManagement {
 			name = 'Fabric'
 			url = 'https://maven.fabricmc.net/'
 		}
+			maven {
+				name = 'GoogleMavenCentralMirror'
+				url = 'https://maven-central.storage-download.googleapis.com/maven2/'
+			}
 		mavenCentral()
 		gradlePluginPortal()
 	}
 }
 
 // Should match your modid
-rootProject.name = 'BetterVanilla+-Fabric-26.3'
+rootProject.name = 'BetterVanillaPlus'
+include 'core', 'elevators', 'beacon', 'cauldrons', 'treecut', 'keepinventory', 'villagertrades'
+rootProject.children.each { project -> project.projectDir = file("modules/${project.name}") }

@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "name": "BetterVanilla+ villagertrades",
+  "version": "${version}",
+  "id": "bettervanilla_villagertrades",
+  "authors": [
+    "BetterVanilla+ contributors"
+  ],
+  "depends": {
+    "fabricloader": ">=${loader_version}",
+    "java": ">=25",
+    "minecraft": "~${minecraft_version}",
+    "fabric-api": "*",
+    "bettervanilla": ">=${core_version}"
+  },
+  "description": "Independent villagertrades module for BetterVanilla+.",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "it.elevators.villagertrades.VillagerTradesMod"
+    ]
+  },
+  "license": "CC0-1.0"
+}
