@@ -60,6 +60,8 @@ When on, a Sniffer digging in deserts or cold biomes finds the loot of that biom
 
 Unlock the recipes of the four dyes (amber, aqua, indigo, maroon) and of the wooden sickle. Default `off`. Run `/reload` after changing them.
 
+With the switch on, a sickle in the main hand lets the sickle in the off hand attack a target (right-click an entity, 12-tick cooldown). The wooden sickle has attack damage +1 and attack speed -2.4.
+
 ## Vanilla dye recipes (`recipes`)
 
 ```text

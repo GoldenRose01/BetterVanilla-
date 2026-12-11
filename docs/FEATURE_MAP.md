@@ -99,5 +99,7 @@ Legenda stato: **Da implementare** = nessun codice in BetterVanilla+ · **Parzia
 | N84 | Tronchi cavi | Fonte da identificare | Da implementare | — |
 | N85 | Funghi a mensola | Fonte da identificare | Da implementare | Dipende da N84 |
 | N86 | Generazione degli alberi caduti | `registry/worldgen/tree/*` (da confermare) | Da implementare | — |
+| N41 | Falce di legno | `registry/item/SickleItem`, `registry/registries/ItemRegistry` (WOODEN_SICKLE), `util/ModItemSettings.sickle` | Parziale (`farmtools`) | Oggetto e ricetta. Attributi come nel JAR: danno +1, velocità −2.4. Materiali diversi dal legno non inclusi |
+| N07 | Attacco con la falce nella mano secondaria (click destro su entità, cooldown 12 tick) | `registry/item/SickleItem` (`interactLivingEntity`, `use`, `swapHands`) | Implementata (`farmtools`), non provata in gioco | Approvata dall'utente in aggiunta alla lista. Il click con l'interruttore spento non attacca |
 
 Nota: N19 e N27 sono già presenti come moduli opzionali (`glisteringmelon`, `trainingdummy`), ma restano **Parziali** fino alla prova in gioco.

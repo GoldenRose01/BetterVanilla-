@@ -9,6 +9,9 @@
 	],
 	"license": "CC0-1.0",
 	"environment": "*",
+	"mixins": [
+		"bettervanilla_farmtools.mixins.json"
+	],
 	"entrypoints": {
 		"main": ["it.bettervanilla.farmtools.FarmToolsMod"]
 	},

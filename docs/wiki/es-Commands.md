@@ -60,6 +60,8 @@ Cuando está activo, el Sniffer que excava en desiertos o biomas fríos encuentr
 
 Desbloquean las recetas de los cuatro colorantes (ámbar, agua, índigo, granate) y de la hoz de madera. Por defecto `off`. Tras cambiarlos, ejecuta `/reload`.
 
+Con el interruptor activado, una hoz en la mano principal permite que la hoz de la mano secundaria ataque a un objetivo (clic derecho sobre una entidad, enfriamiento de 12 ticks). La hoz de madera tiene daño +1 y velocidad de ataque -2.4.
+
 ## Recetas de tintes vanilla (`recipes`)
 
 ```text
