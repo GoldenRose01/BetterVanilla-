@@ -2,13 +2,13 @@
 
 اللغات: [Italiano](Home.md) | [English](en-Home.md) | [Español](es-Home.md) | [简体中文](zh-Home.md) | [हिन्दी](hi-Home.md) | [العربية](ar-Home.md) | [Português](pt-Home.md) | [বাংলা](bn-Home.md) | [Русский](ru-Home.md) | [اردو](ur-Home.md)
 
-**BetterVanilla+ 2.0.0-alpha.1 | Minecraft 26.3 | Fabric | Java 25**
+**BetterVanilla+ 2.0.0-alpha.1 | Minecraft 26.4 | Fabric | Java 25**
 
 أصبح BetterVanilla+ مقسّمًا إلى **core** وإضافات فرعية (sub-mods) منفصلة. يوفّر core الإعدادات المشتركة وأمر `/gameset`. كل ميزة إضافة فرعية مستقلة: ثبّت ما تحتاجه فقط.
 
 ## ابدأ في ثلاث خطوات
 
-1. ثبّت Fabric Loader 0.19.5 أو أحدث، وFabric API 0.169.0+26.3، وملف **core** JAR.
+1. ثبّت Fabric Loader 0.20.1 أو أحدث، وFabric API 0.169.3+26.4، وملف **core** JAR.
 2. أضف الإضافات الفرعية التي تريدها، مثل `elevators` أو `beacon` أو `cauldrons`.
 3. ثبّت المجموعة نفسها على الخادم وعلى كل عميل يتصل به.
 

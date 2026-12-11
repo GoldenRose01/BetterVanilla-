@@ -2,13 +2,13 @@
 
 زبانیں: [Italiano](Home.md) | [English](en-Home.md) | [Español](es-Home.md) | [简体中文](zh-Home.md) | [हिन्दी](hi-Home.md) | [العربية](ar-Home.md) | [Português](pt-Home.md) | [বাংলা](bn-Home.md) | [Русский](ru-Home.md) | [اردو](ur-Home.md)
 
-**BetterVanilla+ 2.0.0-alpha.1 | Minecraft 26.3 | Fabric | Java 25**
+**BetterVanilla+ 2.0.0-alpha.1 | Minecraft 26.4 | Fabric | Java 25**
 
 BetterVanilla+ اب ایک **core** اور الگ الگ sub-mods میں تقسیم ہے۔ core مشترکہ کنفیگریشن اور `/gameset` کمانڈ فراہم کرتا ہے۔ ہر فیچر ایک sub-mod ہے: صرف وہی انسٹال کریں جو چاہئیں۔
 
 ## تین مراحل میں شروع کریں
 
-1. Fabric Loader 0.19.5 یا اس کے بعد کا، Fabric API 0.169.0+26.3 اور **core** JAR انسٹال کریں۔
+1. Fabric Loader 0.20.1 یا اس کے بعد کا، Fabric API 0.169.3+26.4 اور **core** JAR انسٹال کریں۔
 2. جو sub-mods چاہئیں شامل کریں، مثلاً `elevators`، `beacon` یا `cauldrons`۔
 3. سرور اور ہر جڑنے والے client پر وہی سیٹ انسٹال کریں۔
 

@@ -4,9 +4,9 @@
 
 ## Требования
 
-- Minecraft Java **26.3**.
-- Fabric Loader **0.19.5** или новее.
-- Fabric API **0.169.0+26.3**.
+- Minecraft Java **26.4**.
+- Fabric Loader **0.20.1** или новее.
+- Fabric API **0.169.3+26.4**.
 - Java **25**.
 
 ## Какие JAR устанавливать
@@ -15,26 +15,26 @@
 
 | JAR | Содержимое | Обязательно |
 |---|---|---|
-| `BetterVanilla+-core-<версия>-26.3.jar` | конфигурация и `/gameset` | да |
-| `BetterVanilla+-elevators-<версия>-26.3.jar` | лифты | нет |
-| `BetterVanilla+-beacon-<версия>-26.3.jar` | золотое яблоко на маяках | нет |
-| `BetterVanilla+-cauldrons-<версия>-26.3.jar` | котлы | нет |
-| `BetterVanilla+-treecut-<версия>-26.3.jar` | рубка деревьев | нет |
-| `BetterVanilla+-keepinventory-<версия>-26.3.jar` | личное сохранение инвентаря | нет |
-| `BetterVanilla+-villagertrade-<версия>-26.3.jar` | редактор торговли жителей | нет |
-| `BetterVanilla+-underwatertorch-<версия>-26.3.jar` | подводный светящийся факел (необязательный, выключен) | нет |
-| `BetterVanilla+-glisteringmelon-<версия>-26.3.jar` | блок сверкающей дыни (необязательный, выключен) | нет |
-| `BetterVanilla+-trainingdummy-<версия>-26.3.jar` | тренировочный манекен (необязательный, выключен) | нет |
-| `BetterVanilla+-sniffer-<версия>-26.3.jar` | добыча Sniffer (необязательный, выключен) | нет |
-| `BetterVanilla+-dyes-<версия>-26.3.jar` | дополнительные красители (необязательный, выключен) | нет |
-| `BetterVanilla+-farmtools-<версия>-26.3.jar` | деревянный серп (необязательный, выключен) | нет |
-| `BetterVanilla+-recipes-<версия>-26.3.jar` | ванильные рецепты голубого/оранжевого красителя (необязательный, выключен) | нет |
+| `BetterVanilla+-core-<версия>-26.4.jar` | конфигурация и `/gameset` | да |
+| `BetterVanilla+-elevators-<версия>-26.4.jar` | лифты | нет |
+| `BetterVanilla+-beacon-<версия>-26.4.jar` | золотое яблоко на маяках | нет |
+| `BetterVanilla+-cauldrons-<версия>-26.4.jar` | котлы | нет |
+| `BetterVanilla+-treecut-<версия>-26.4.jar` | рубка деревьев | нет |
+| `BetterVanilla+-keepinventory-<версия>-26.4.jar` | личное сохранение инвентаря | нет |
+| `BetterVanilla+-villagertrade-<версия>-26.4.jar` | редактор торговли жителей | нет |
+| `BetterVanilla+-underwatertorch-<версия>-26.4.jar` | подводный светящийся факел (необязательный, выключен) | нет |
+| `BetterVanilla+-glisteringmelon-<версия>-26.4.jar` | блок сверкающей дыни (необязательный, выключен) | нет |
+| `BetterVanilla+-trainingdummy-<версия>-26.4.jar` | тренировочный манекен (необязательный, выключен) | нет |
+| `BetterVanilla+-sniffer-<версия>-26.4.jar` | добыча Sniffer (необязательный, выключен) | нет |
+| `BetterVanilla+-dyes-<версия>-26.4.jar` | дополнительные красители (необязательный, выключен) | нет |
+| `BetterVanilla+-farmtools-<версия>-26.4.jar` | деревянный серп (необязательный, выключен) | нет |
+| `BetterVanilla+-recipes-<версия>-26.4.jar` | ванильные рецепты голубого/оранжевого красителя (необязательный, выключен) | нет |
 
 Каждому sub-mod'у нужен core.
 
 ## Установка
 
-1. Установите Fabric Loader для Minecraft 26.3.
+1. Установите Fabric Loader для Minecraft 26.4.
 2. Скопируйте Fabric API, core и выбранные sub-mod'ы в папку `mods`.
 3. Удалите JAR версии 1.1.0. Core не запускается вместе с ним. См. [Миграцию](ru-Migration.md).
 4. Запустите Minecraft с профилем Fabric.

@@ -1,6 +1,6 @@
 # Mappa delle feature approvate → sorgente nel JAR Nekoma's Fixed
 
-Fonte analizzata: `nekomasfixed-0.5.5-26.3.jar` (licenza dichiarata MIT, nessun file LICENSE nel JAR).
+Fonte analizzata: `nekomasfixed-0.5.5-26.4.jar` (licenza dichiarata MIT, nessun file LICENSE nel JAR).
 Analisi statica: classi, mixin e asset elencati dal file JAR. Nessun comportamento è stato provato in gioco.
 
 Legenda stato: **Da implementare** = nessun codice in BetterVanilla+ · **Parziale** = presente in parte nel repository ·

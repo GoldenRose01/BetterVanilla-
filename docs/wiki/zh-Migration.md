@@ -19,7 +19,7 @@ BetterVanilla+ 2.0 不再是单个 JAR。**核心**可独立启动，包含配�
 
 1. 关闭游戏或服务器，备份存档文件夹和 `config/`。
 2. 从 `mods/` 中删除 `BetterVanilla+-1.1.0-26.3.jar`（或 26.4 快照版 JAR）。
-3. 安装 Fabric API 和**核心**（`BetterVanilla+-core-2.0.0-alpha.1-26.3.jar`）。
+3. 安装 Fabric API 和**核心**（`BetterVanilla+-core-2.0.0-alpha.1-26.4.jar`）。
 4. 安装存档需要的子模组。**要打开包含电梯方块的存档，请安装 `elevators` 子模组**；否则这些方块会缺失。
 5. 同样地，包含火把、闪光西瓜或训练假人的存档（启用后）需要对应的子模组。
 6. 启动游戏，并检查日志中是否有注册表错误。

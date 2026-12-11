@@ -4,13 +4,13 @@
 
 | घटक | आवश्यकता |
 |---|---|
-| Minecraft Java | 26.3 |
-| Mod loader | Fabric Loader 0.19.5 या बाद का |
-| API | Fabric API 0.169.0+26.3 |
+| Minecraft Java | 26.4 |
+| Mod loader | Fabric Loader 0.20.1 या बाद का |
+| API | Fabric API 0.169.3+26.4 |
 | Java | 25 |
 | मल्टीप्लेयर | सर्वर और client पर एक ही sub-mods |
 
-संस्करण 2.0 केवल Minecraft 26.3 के लिए बना है। 26.3 और 26.4 Snapshot 7 के 1.1.0 संस्करण 2.0 के लिए दोबारा नहीं बनाए गए हैं।
+संस्करण 2.0 केवल Minecraft 26.4 के लिए बना है। 26.4 और 26.4 Snapshot 7 के 1.1.0 संस्करण 2.0 के लिए दोबारा नहीं बनाए गए हैं।
 
 core `breaks: elevators` घोषित करता है: यदि एकल 1.1.0 JAR core के साथ इंस्टॉल है, तो Fabric शुरू होने से इनकार करता है और असंगति संदेश दिखाता है।
 

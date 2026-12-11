@@ -1,6 +1,6 @@
-# BetterVanilla+ — Fabric, Minecraft 26.3
+# BetterVanilla+ — Fabric, Minecraft 26.4
 
-BetterVanilla+ is a set of vanilla-style features for Minecraft Java **26.3** on **Fabric** with **JDK 25**.
+BetterVanilla+ is a set of vanilla-style features for Minecraft Java **26.4** on **Fabric** with **JDK 25**.
 It is a monorepo: one shared **core** mod plus separately installable **sub-mods**. Install the core and only the sub-mods you want.
 
 📚 Wiki: [Italiano](docs/wiki/Home.md) · [Multilingual](docs/wiki/Languages.md) · Feature status: [docs/FEATURE_STATUS.md](docs/FEATURE_STATUS.md) · Migration: [docs/wiki/Migrazione.md](docs/wiki/Migrazione.md)
@@ -32,16 +32,16 @@ A sub-mod JAR contains only its own classes. Shared code lives only in the core.
 
 | JAR | Fabric mod id | Requires |
 |---|---|---|
-| `BetterVanilla+-core-<version>-26.3.jar` | `bettervanilla` | Fabric Loader, Fabric API |
-| `BetterVanilla+-elevators-<version>-26.3.jar` | `bettervanilla_elevators` | core |
-| `BetterVanilla+-beacon-<version>-26.3.jar` | `bettervanilla_beacon` | core |
-| `BetterVanilla+-cauldrons-<version>-26.3.jar` | `bettervanilla_cauldrons` | core |
-| `BetterVanilla+-treecut-<version>-26.3.jar` | `bettervanilla_treecut` | core (ModMenu and Cloth Config optional, for the settings screen) |
-| `BetterVanilla+-keepinventory-<version>-26.3.jar` | `bettervanilla_keepinventory` | core |
-| `BetterVanilla+-villagertrade-<version>-26.3.jar` | `bettervanilla_villagertrade` | core |
-| `BetterVanilla+-underwatertorch-<version>-26.3.jar` | `bettervanilla_underwatertorch` | core |
-| `BetterVanilla+-glisteringmelon-<version>-26.3.jar` | `bettervanilla_glisteringmelon` | core |
-| `BetterVanilla+-trainingdummy-<version>-26.3.jar` | `bettervanilla_trainingdummy` | core |
+| `BetterVanilla+-core-<version>-26.4.jar` | `bettervanilla` | Fabric Loader, Fabric API |
+| `BetterVanilla+-elevators-<version>-26.4.jar` | `bettervanilla_elevators` | core |
+| `BetterVanilla+-beacon-<version>-26.4.jar` | `bettervanilla_beacon` | core |
+| `BetterVanilla+-cauldrons-<version>-26.4.jar` | `bettervanilla_cauldrons` | core |
+| `BetterVanilla+-treecut-<version>-26.4.jar` | `bettervanilla_treecut` | core (ModMenu and Cloth Config optional, for the settings screen) |
+| `BetterVanilla+-keepinventory-<version>-26.4.jar` | `bettervanilla_keepinventory` | core |
+| `BetterVanilla+-villagertrade-<version>-26.4.jar` | `bettervanilla_villagertrade` | core |
+| `BetterVanilla+-underwatertorch-<version>-26.4.jar` | `bettervanilla_underwatertorch` | core |
+| `BetterVanilla+-glisteringmelon-<version>-26.4.jar` | `bettervanilla_glisteringmelon` | core |
+| `BetterVanilla+-trainingdummy-<version>-26.4.jar` | `bettervanilla_trainingdummy` | core |
 
 `<version>` is the Gradle `version` in `gradle.properties`. The sub-mods declare no dependency on each other.
 
@@ -88,7 +88,7 @@ On Windows use `gradlew.bat` instead of `./gradlew`.
 
 ## Continuous integration
 
-`.github/workflows/build.yml` runs on every push and pull request: wrapper validation, `clean build` on JDK 25, `scripts/verify-jars.py`, and uploads all JARs as one artifact named `BetterVanillaPlus-<sha>-26.3-jars`.
+`.github/workflows/build.yml` runs on every push and pull request: wrapper validation, `clean build` on JDK 25, `scripts/verify-jars.py`, and uploads all JARs as one artifact named `BetterVanillaPlus-<sha>-26.4-jars`.
 
 ## Release
 

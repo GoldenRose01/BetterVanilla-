@@ -19,7 +19,7 @@ El núcleo declara `breaks: elevators`. Si `mods` contiene el JAR 1.1.0 y el nú
 
 1. Cierra el juego o el servidor y haz una copia de seguridad de la carpeta del mundo y de `config/`.
 2. Elimina `BetterVanilla+-1.1.0-26.3.jar` (o el JAR de la snapshot 26.4) de `mods/`.
-3. Instala Fabric API y el **núcleo** (`BetterVanilla+-core-2.0.0-alpha.1-26.3.jar`).
+3. Instala Fabric API y el **núcleo** (`BetterVanilla+-core-2.0.0-alpha.1-26.4.jar`).
 4. Instala los sub-mods que necesite el mundo. **Para abrir un mundo con bloques de ascensores, instala el sub-mod `elevators`**; sin él esos bloques faltarían.
 5. Del mismo modo, un mundo con antorchas, melones brillantes o maniquíes necesita el sub-mod correspondiente, una vez activado.
 6. Inicia el juego y revisa el registro por si aparecen errores de registro.

@@ -4,13 +4,13 @@ Lingue: [Italiano](Compatibilita.md) | [English](en-Compatibility.md) | [Españo
 
 | Componente | Requisito |
 |---|---|
-| Minecraft Java | 26.3 |
-| Mod loader | Fabric Loader 0.19.5 o successivo |
-| API | Fabric API 0.169.0+26.3 |
+| Minecraft Java | 26.4 |
+| Mod loader | Fabric Loader 0.20.1 o successivo |
+| API | Fabric API 0.169.3+26.4 |
 | Java | 25 |
 | Multigiocatore | gli stessi sub-mod su server e client |
 
-La versione 2.0 è costruita solo per Minecraft 26.3. Le build 1.1.0 per 26.3 e 26.4 Snapshot 7 non vengono ricostruite per la 2.0.
+La versione 2.0 è costruita solo per Minecraft 26.4. Le build 1.1.0 per 26.4 e 26.4 Snapshot 7 non vengono ricostruite per la 2.0.
 
 Il core dichiara `breaks: elevators`: se il JAR monolitico 1.1.0 è installato accanto al core, Fabric rifiuta di avviare il gioco e mostra un messaggio di incompatibilità.
 

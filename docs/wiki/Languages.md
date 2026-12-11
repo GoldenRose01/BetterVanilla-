@@ -1,6 +1,6 @@
 # Lingue / Languages
 
-BetterVanilla+ 2.0.0-alpha.1 — Minecraft 26.3 — Fabric — Java 25
+BetterVanilla+ 2.0.0-alpha.1 — Minecraft 26.4 — Fabric — Java 25
 
 | Lingua / Language | Wiki |
 |---|---|
