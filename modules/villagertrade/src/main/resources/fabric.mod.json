@@ -1,0 +1,22 @@
+{
+	"schemaVersion": 1,
+	"id": "bettervanilla_villagertrade",
+	"version": "${version}",
+	"name": "BetterVanilla+ Villager Trade",
+	"description": "Villager trade editor, opened with /gameset villagertrade. Requires the BetterVanilla+ core.",
+	"authors": [
+		"Elevators Fabric contributors"
+	],
+	"license": "CC0-1.0",
+	"environment": "*",
+	"entrypoints": {
+		"main": ["it.bettervanilla.villagertrade.VillagerTradeMod"]
+	},
+	"depends": {
+		"fabricloader": ">=${loader_version}",
+		"minecraft": "~${minecraft_version}",
+		"java": ">=25",
+		"fabric-api": "*",
+		"bettervanilla": ">=${version}"
+	}
+}

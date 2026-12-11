@@ -1,0 +1,26 @@
+
+plugins {
+	id 'net.fabricmc.fabric-loom'
+}
+
+dependencies {
+	minecraft "com.mojang:minecraft:${project.minecraft_version}"
+	implementation "net.fabricmc:fabric-loader:${project.loader_version}"
+	implementation "net.fabricmc.fabric-api:fabric-api:${project.fabric_api_version}"
+	// The core is needed to compile and to run this module in a development client.
+	// It is not bundled into this module JAR.
+	implementation project(":core")
+}
+
+dependencies {
+	// ModMenu and Cloth Config are optional at runtime; they are only needed to compile the config screens.
+	compileOnly fileTree(dir: rootProject.file('external_mod'), include: ['modmenu-*.jar', 'cloth-config-*.jar'])
+}
+
+loom {
+	mods {
+		"bettervanilla_treecut" {
+			sourceSet sourceSets.main
+		}
+	}
+}

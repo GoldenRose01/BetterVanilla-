@@ -1,0 +1,23 @@
+{
+	"schemaVersion": 1,
+	"id": "bettervanilla_treecut",
+	"version": "${version}",
+	"name": "BetterVanilla+ Tree Cut",
+	"description": "Sneak-chop tree cutting with off, fell and chop modes, managed with /gameset treecut. Requires the BetterVanilla+ core.",
+	"authors": [
+		"Elevators Fabric contributors"
+	],
+	"license": "CC0-1.0",
+	"environment": "*",
+	"entrypoints": {
+		"main": ["it.bettervanilla.treecut.TreeCutMod"]
+		,"modmenu": ["it.bettervanilla.treecut.client.BetterVanillaModMenuIntegration"]
+	},
+	"depends": {
+		"fabricloader": ">=${loader_version}",
+		"minecraft": "~${minecraft_version}",
+		"java": ">=25",
+		"fabric-api": "*",
+		"bettervanilla": ">=${version}"
+	}
+}

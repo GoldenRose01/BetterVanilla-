@@ -1,0 +1,27 @@
+{
+	"schemaVersion": 1,
+	"id": "bettervanilla",
+	"version": "${version}",
+	"name": "BetterVanilla+ Core",
+	"description": "Shared core for BetterVanilla+: configuration, the /gameset command root and the module API. Install sub-mods separately.",
+	"authors": [
+		"Elevators Fabric contributors"
+	],
+	"license": "CC0-1.0",
+	"icon": "assets/bettervanilla/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"it.bettervanilla.core.BetterVanillaCore"
+		]
+	},
+	"breaks": {
+		"elevators": "*"
+	},
+	"depends": {
+		"fabricloader": ">=${loader_version}",
+		"minecraft": "~${minecraft_version}",
+		"java": ">=25",
+		"fabric-api": "*"
+	}
+}

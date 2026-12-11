@@ -1,0 +1,9 @@
+{
+  "required": true,
+  "package": "it.bettervanilla.keepinventory.mixin",
+  "compatibilityLevel": "JAVA_25",
+  "mixins": ["PlayerKeepInventoryMixin", "ServerPlayerKeepInventoryMixin"],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}
