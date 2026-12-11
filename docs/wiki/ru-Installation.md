@@ -25,6 +25,7 @@
 | `BetterVanilla+-underwatertorch-<версия>-26.3.jar` | подводный светящийся факел (необязательный, выключен) | нет |
 | `BetterVanilla+-glisteringmelon-<версия>-26.3.jar` | блок сверкающей дыни (необязательный, выключен) | нет |
 | `BetterVanilla+-trainingdummy-<версия>-26.3.jar` | тренировочный манекен (необязательный, выключен) | нет |
+| `BetterVanilla+-sniffer-<версия>-26.3.jar` | добыча Sniffer (необязательный, выключен) | нет |
 
 Каждому sub-mod'у нужен core.
 

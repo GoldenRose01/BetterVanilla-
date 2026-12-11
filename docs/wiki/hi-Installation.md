@@ -25,6 +25,7 @@
 | `BetterVanilla+-underwatertorch-<संस्करण>-26.3.jar` | पानी के अंदर glow torch (वैकल्पिक, बंद) | नहीं |
 | `BetterVanilla+-glisteringmelon-<संस्करण>-26.3.jar` | glistering melon block (वैकल्पिक, बंद) | नहीं |
 | `BetterVanilla+-trainingdummy-<संस्करण>-26.3.jar` | training dummy (वैकल्पिक, बंद) | नहीं |
+| `BetterVanilla+-sniffer-<संस्करण>-26.3.jar` | Sniffer लूट (वैकल्पिक, बंद) | नहीं |
 
 हर sub-mod को core चाहिए।
 

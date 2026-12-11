@@ -25,6 +25,7 @@ Always install the **core**, then add only the sub-mods you need. Sub-mods do no
 | `BetterVanilla+-underwatertorch-<version>-26.3.jar` | underwater glow torch (optional, off) | no |
 | `BetterVanilla+-glisteringmelon-<version>-26.3.jar` | glistering melon block (optional, off) | no |
 | `BetterVanilla+-trainingdummy-<version>-26.3.jar` | training dummy (optional, off) | no |
+| `BetterVanilla+-sniffer-<version>-26.3.jar` | Sniffer digging loot (optional, off) | no |
 
 Every sub-mod requires the core.
 

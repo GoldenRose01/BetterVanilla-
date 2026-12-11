@@ -41,6 +41,15 @@
 
 不带参数时显示当前状态。使用 `on` 或 `off` 时切换开关。配方也会随之变化：之后执行 `/reload`（或重启服务器）。所有可选功能默认关闭。
 
+
+## Sniffer 挖掘战利品（`sniffer`）
+
+```text
+/gameset sniffer_loot [on|off]
+```
+
+开启后，在沙漠或寒冷群系挖掘的 Sniffer 会找到该群系的战利品。默认 `off`。修改后执行 `/reload`。
+
 ---
 
 ## 目录

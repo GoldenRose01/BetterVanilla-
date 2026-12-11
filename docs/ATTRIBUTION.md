@@ -10,7 +10,9 @@ autore dichiarato: **Green_Jab**, licenza dichiarata: **MIT**, sorgente: <https:
   risulta solo da `fabric.mod.json` (`"license": "MIT"`). **Da fare:** copiare il testo completo della licenza MIT
   dal repository upstream in questo file prima della prima release pubblica.
 - Il file `NEKOMAS-FIXED-ASSET-SOURCE.txt` del materiale ricevuto riporta la stessa provenienza.
-- Sono inclusi solo gli asset referenziati dalle funzioni implementate. Le texture delle entità del manichino
+- Il modulo `bettervanilla_sniffer` include le tabelle di bottino `gameplay/sniffer_digging_desert` e
+`gameplay/sniffer_digging_snowy`, copiate dal JAR di Nekoma's Fixed con il namespace cambiato in `bettervanilla`.
+Sono inclusi solo gli asset referenziati dalle funzioni implementate. Le texture delle entità del manichino
   (`textures/entity/target_dummy/*`) non sono incluse, perché nessun renderer le usa.
 
 ## Ectoluminescence (funzioni E, ispirazione)

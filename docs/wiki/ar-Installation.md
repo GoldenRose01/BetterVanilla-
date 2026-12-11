@@ -25,6 +25,7 @@
 | `BetterVanilla+-underwatertorch-<الإصدار>-26.3.jar` | مشعل مضيء تحت الماء (اختياري، معطّل) | لا |
 | `BetterVanilla+-glisteringmelon-<الإصدار>-26.3.jar` | كتلة بطيخ لامع (اختياري، معطّل) | لا |
 | `BetterVanilla+-trainingdummy-<الإصدار>-26.3.jar` | دمية التدريب (اختياري، معطّلة) | لا |
+| `BetterVanilla+-sniffer-<الإصدار>-26.3.jar` | غنائم السنيفر (اختياري، معطّل) | لا |
 
 كل إضافة فرعية تتطلب core.
 

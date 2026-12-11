@@ -41,6 +41,15 @@ Define o modo de corte com machado ao agachar: `off` (quebra vanilla), `fell` (u
 
 Sem argumento, mostra o estado atual. Com `on` ou `off`, altera a chave. As receitas também mudam: depois execute `/reload` (ou reinicie o servidor). Todas as funções opcionais vêm desativadas por padrão.
 
+
+## Saque de escavação do Sniffer (`sniffer`)
+
+```text
+/gameset sniffer_loot [on|off]
+```
+
+Quando ativo, o Sniffer que escava em desertos ou biomas frios encontra o saque daquele bioma. Padrão `off`. Depois de alterar, execute `/reload`.
+
 ---
 
 ## Conteúdo

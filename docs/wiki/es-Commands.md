@@ -41,6 +41,15 @@ Define el modo de talar con hacha agachado: `off` (rotura vanilla), `fell` (un t
 
 Sin argumento muestra el estado actual. Con `on` u `off` cambia el interruptor. Las recetas también cambian: después ejecuta `/reload` (o reinicia el servidor). Todas las funciones opcionales están desactivadas por defecto.
 
+
+## Botín de excavación del Sniffer (`sniffer`)
+
+```text
+/gameset sniffer_loot [on|off]
+```
+
+Cuando está activo, el Sniffer que excava en desiertos o biomas fríos encuentra el botín de ese bioma. Por defecto `off`. Tras cambiarlo, ejecuta `/reload`.
+
 ---
 
 ## Contenido

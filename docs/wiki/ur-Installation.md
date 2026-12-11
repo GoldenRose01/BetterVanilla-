@@ -25,6 +25,7 @@
 | `BetterVanilla+-underwatertorch-<ورژن>-26.3.jar` | پانی کے اندر glow torch (اختیاری، بند) | نہیں |
 | `BetterVanilla+-glisteringmelon-<ورژن>-26.3.jar` | glistering melon block (اختیاری، بند) | نہیں |
 | `BetterVanilla+-trainingdummy-<ورژن>-26.3.jar` | training dummy (اختیاری، بند) | نہیں |
+| `BetterVanilla+-sniffer-<ورژن>-26.3.jar` | Sniffer لوٹ (اختیاری، بند) | نہیں |
 
 ہر sub-mod کو core درکار ہے۔
 
