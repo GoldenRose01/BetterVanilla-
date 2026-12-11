@@ -1,39 +1,35 @@
-<div dir="rtl" lang="ur">
-
 # مطابقت
 
 زبانیں: [Italiano](Compatibilita.md) | [English](en-Compatibility.md) | [Español](es-Compatibility.md) | [简体中文](zh-Compatibility.md) | [हिन्दी](hi-Compatibility.md) | [العربية](ar-Compatibility.md) | [Português](pt-Compatibility.md) | [বাংলা](bn-Compatibility.md) | [Русский](ru-Compatibility.md) | [اردو](ur-Compatibility.md)
 
 | جزو | ضرورت |
 |---|---|
-| Minecraft Java | 26.3 یا 26.4 Snapshot 7 |
-| موڈ لوڈر | منتخب JAR سے ہم آہنگ Fabric Loader |
-| API | اسی Minecraft نسخے کا Fabric API |
-| Java | 25 یا نیا |
-| ملٹی پلیئر | سرور اور کلائنٹس پر موڈ |
+| Minecraft Java | 26.3 |
+| Mod loader | Fabric Loader 0.19.5 یا اس کے بعد کا |
+| API | Fabric API 0.169.0+26.3 |
+| Java | 25 |
+| ملٹی پلیئر | سرور اور clients پر وہی sub-mods |
 
-نیچے دو الگ بلڈ ہیں۔ صرف اپنے Minecraft نسخے کا بلڈ اور متعلقہ Fabric API استعمال کریں۔ مختلف نسخوں کے اسنیپ شاٹ، API یا JAR نہ ملائیں۔
+ورژن 2.0 صرف Minecraft 26.3 کے لیے بنایا گیا ہے۔ 26.3 اور 26.4 Snapshot 7 کے 1.1.0 ورژن 2.0 کے لیے دوبارہ نہیں بنائے گئے۔
 
-لفٹوں کے ٹیکسچر اور ماڈل اپنے وسائل استعمال کرتے ہیں۔ Vanilla ریسورس پیک خودکار طور پر اثر نہیں ڈالتے؛ واضح متبادل `assets/elevators/` کے تحت رکھے جا سکتے ہیں۔
+core `breaks: elevators` کا اعلان کرتا ہے: اگر واحد 1.1.0 JAR core کے ساتھ انسٹال ہو تو Fabric شروع ہونے سے انکار کرتا ہے اور عدم مطابقت کا پیغام دکھاتا ہے۔
 
-- [Minecraft 26.3 — JAR](../../jar/BetterVanilla+-1.1.0-26.3.jar)
-- [Minecraft 26.4 Snapshot 7 — JAR](../../jar/BetterVanilla+-1.1.0-26.4-snapshot-7.jar)
+elevators کے ٹیکسچرز اور ماڈلز مخصوص وسائل استعمال کرتے ہیں: vanilla resource pack کی تبدیلیاں خودکار طور پر ان پر اثر نہیں ڈالتیں۔ واضح اوور رائیڈز `assets/elevators/` میں رکھے جا سکتے ہیں۔
 
 ---
 
 ## فہرست
 
 - [مرکزی صفحہ](ur-Home.md)
-- [تنصیب](ur-Installation.md)
-- [لفٹیں](ur-Elevators.md)
-- [بنانے کی ترکیبیں](ur-Recipes.md)
-- [کڑاہے](ur-Cauldrons.md)
-- [بیکن بونس](ur-Beacon.md)
+- [انسٹالیشن](ur-Installation.md)
+- [Elevators](ur-Elevators.md)
+- [ترکیبیں](ur-Recipes.md)
+- [Cauldrons](ur-Cauldrons.md)
+- [Beacon](ur-Beacon.md)
 - [کمانڈز](ur-Commands.md)
-- [نسخہ 1.1.0](ur-Release-1.1.0.md)
+- [Migration](ur-Migration.md)
+- [ورژن 1.1.0](ur-Release-1.1.0.md)
 - [مطابقت](ur-Compatibility.md)
 - [عام سوالات](ur-FAQ.md)
 
-[ریپوزٹری](https://github.com/GoldenRose01/BetterVanilla-) | [مسئلے کی اطلاع دیں](https://github.com/GoldenRose01/BetterVanilla-/issues)
-
-</div>
+[ریپوزٹری](https://github.com/GoldenRose01/BetterVanilla-) | [مسئلہ رپورٹ کریں](https://github.com/GoldenRose01/BetterVanilla-/issues)

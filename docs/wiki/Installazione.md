@@ -2,7 +2,6 @@
 
 Lingue: [Italiano](Installazione.md) | [English](en-Installation.md) | [Español](es-Installation.md) | [简体中文](zh-Installation.md) | [हिन्दी](hi-Installation.md) | [العربية](ar-Installation.md) | [Português](pt-Installation.md) | [বাংলা](bn-Installation.md) | [Русский](ru-Installation.md) | [اردو](ur-Installation.md)
 
-> Questa pagina descrive la versione 2.0 (core e sub-mod). Le altre lingue descrivono ancora il JAR 1.1.0 monolitico e vanno aggiornate.
 
 ## Requisiti
 

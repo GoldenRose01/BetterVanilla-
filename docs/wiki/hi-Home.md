@@ -2,38 +2,42 @@
 
 भाषाएँ: [Italiano](Home.md) | [English](en-Home.md) | [Español](es-Home.md) | [简体中文](zh-Home.md) | [हिन्दी](hi-Home.md) | [العربية](ar-Home.md) | [Português](pt-Home.md) | [বাংলা](bn-Home.md) | [Русский](ru-Home.md) | [اردو](ur-Home.md)
 
-**BetterVanilla+ 1.1.0 | Minecraft 26.3 / 26.4 Snapshot 7 | Fabric**
+**BetterVanilla+ 2.0.0-alpha.1 | Minecraft 26.3 | Fabric | Java 25**
 
-Vanilla से प्रेरित सुविधाएँ: बनाने योग्य लिफ्ट, कड़ाहों और बीकन के साथ क्रियाएँ, तथा खिलाड़ियों और ग्रामीणों के लिए प्रशासनिक उपकरण।
+BetterVanilla+ अब एक **core** और अलग-अलग sub-mods में बँटा है। core साझा कॉन्फ़िगरेशन और `/gameset` कमांड देता है। हर सुविधा एक sub-mod है: केवल वही इंस्टॉल करें जो चाहिए।
 
-## तीन चरणों में शुरुआत
+## तीन चरणों में शुरू करें
 
-1. अपने JAR के Minecraft संस्करण से मेल खाते Fabric Loader और Fabric API स्थापित करें।
-2. सर्वर और हर जुड़ने वाले क्लाइंट के `mods` फ़ोल्डर में BetterVanilla+ रखें। एकल खिलाड़ी में गेम प्रोफ़ाइल में स्थापित करना पर्याप्त है।
-3. दुनिया में प्रवेश करके लिफ्ट बनाएँ या आवश्यक अनुमति होने पर `/gameset` चलाएँ।
+1. Fabric Loader 0.19.5 या बाद का, Fabric API 0.169.0+26.3 और **core** JAR इंस्टॉल करें।
+2. जो sub-mods चाहिए जोड़ें, जैसे `elevators`, `beacon` या `cauldrons`।
+3. सर्वर और हर जुड़ने वाले client पर एक ही सेट इंस्टॉल करें।
 
-## सुविधाएँ
+## Sub-mods
 
-- **लिफ्ट:** 29 प्रकार, अलग टेक्सचर, अलग निर्माण विधियाँ, क्रिएटिव टैब और ऊर्ध्वाधर टेलीपोर्ट।
-- **कड़ाहे:** पानी वाले कड़ाहे में मिट्टी फेंकने पर कीचड़, और कंक्रीट पाउडर फेंकने पर उसी रंग का कंक्रीट बनता है।
-- **बीकन:** Regeneration चुने हुए पूर्ण बीकन पर सुनहरा सेब डालने से पास के खिलाड़ियों को Saturation V मिलता है।
-- **प्रशासन:** व्यक्तिगत KeepInventory और सबसे पास के ग्रामीण के व्यापार का इंटरैक्टिव संपादक।
+- **Elevators:** 29 वेरिएंट, अपनी बनावट, रेसिपी, creative टैब और ऊर्ध्वाधर टेलीपोर्ट।
+- **Beacon:** पूरी तरह बने beacon पर सुनहरा सेब पास के खिलाड़ियों को Saturation V देता है।
+- **Cauldrons:** पानी वाले cauldron में मिट्टी से कीचड़ और कंक्रीट पाउडर से कंक्रीट।
+- **TreeCut:** स्नीक करते हुए कुल्हाड़ी से पूरा पेड़ काटें।
+- **KeepInventory:** मृत्यु पर व्यक्तिगत रूप से इन्वेंटरी और अनुभव सुरक्षित रखें।
+- **Villager trades:** सबसे नज़दीकी villager के ऑफ़र का इंटरैक्टिव संपादक।
+- **वैकल्पिक, डिफ़ॉल्ट रूप से बंद:** पानी के अंदर glow torch, glistering melon block और training dummy।
 
-विषय पृष्ठों में शर्तें और सीमाएँ दी गई हैं। संस्करण 1.1.0 Minecraft 26.3 और 26.4 Snapshot 7 के लिए उपलब्ध है।
+संस्करण 1.1.0 से आ रहे हैं? अपडेट से पहले [Migration](hi-Migration.md) पढ़ें।
 
 ---
 
-## विषय सूची
+## सूची
 
 - [मुखपृष्ठ](hi-Home.md)
-- [स्थापना](hi-Installation.md)
-- [लिफ्ट](hi-Elevators.md)
-- [निर्माण विधियाँ](hi-Recipes.md)
-- [कड़ाहे](hi-Cauldrons.md)
-- [बीकन बोनस](hi-Beacon.md)
+- [इंस्टॉलेशन](hi-Installation.md)
+- [Elevators](hi-Elevators.md)
+- [रेसिपी](hi-Recipes.md)
+- [Cauldrons](hi-Cauldrons.md)
+- [Beacon](hi-Beacon.md)
 - [कमांड](hi-Commands.md)
+- [Migration](hi-Migration.md)
 - [संस्करण 1.1.0](hi-Release-1.1.0.md)
-- [अनुकूलता](hi-Compatibility.md)
+- [संगतता](hi-Compatibility.md)
 - [अक्सर पूछे जाने वाले प्रश्न](hi-FAQ.md)
 
-[रिपॉज़िटरी](https://github.com/GoldenRose01/BetterVanilla-) | [समस्या बताएँ](https://github.com/GoldenRose01/BetterVanilla-/issues)
+[रिपॉज़िटरी](https://github.com/GoldenRose01/BetterVanilla-) | [समस्या दर्ज करें](https://github.com/GoldenRose01/BetterVanilla-/issues)

@@ -4,44 +4,57 @@
 
 ## প্রয়োজনীয়তা
 
-- নির্বাচিত JAR অনুযায়ী Minecraft Java **26.3** অথবা **26.4 Snapshot 7**।
-- গেমের সঙ্গে সামঞ্জস্যপূর্ণ Fabric Loader।
-- একই Minecraft সংস্করণের Fabric API।
-- Java 25 বা নতুন।
+- Minecraft Java **26.3**।
+- Fabric Loader **0.19.5** বা নতুন।
+- Fabric API **0.169.0+26.3**।
+- Java **25**।
 
-## ইনস্টল করা
+## কোন JAR ইনস্টল করবেন
 
-1. নির্বাচিত Minecraft সংস্করণের Fabric Loader ইনস্টল করুন।
-2. সামঞ্জস্যপূর্ণ Fabric API `mods`-এ যোগ করুন।
-3. BetterVanilla+ 1.1.0-এর **মাত্র একটি** JAR `mods`-এ কপি করুন।
-4. সংশ্লিষ্ট Fabric প্রোফাইল দিয়ে Minecraft চালু করুন।
+সবসময় **core** ইনস্টল করুন, তারপর শুধু প্রয়োজনীয় sub-mod যোগ করুন। sub-mod-গুলো একে অপরের উপর নির্ভরশীল নয়।
 
-নিচের ডাউনলোড থেকে একটি বেছে নিন; একই প্রোফাইলে দুটো ইনস্টল করবেন না।
+| JAR | বিষয়বস্তু | আবশ্যক |
+|---|---|---|
+| `BetterVanilla+-core-<সংস্করণ>-26.3.jar` | কনফিগারেশন ও `/gameset` | হ্যাঁ |
+| `BetterVanilla+-elevators-<সংস্করণ>-26.3.jar` | elevators | না |
+| `BetterVanilla+-beacon-<সংস্করণ>-26.3.jar` | beacon-এ সোনার আপেল | না |
+| `BetterVanilla+-cauldrons-<সংস্করণ>-26.3.jar` | cauldrons | না |
+| `BetterVanilla+-treecut-<সংস্করণ>-26.3.jar` | গাছ কাটা | না |
+| `BetterVanilla+-keepinventory-<সংস্করণ>-26.3.jar` | ব্যক্তিগত keep-inventory | না |
+| `BetterVanilla+-villagertrade-<সংস্করণ>-26.3.jar` | villager ট্রেড সম্পাদক | না |
+| `BetterVanilla+-underwatertorch-<সংস্করণ>-26.3.jar` | পানির নিচের glow torch (ঐচ্ছিক, বন্ধ) | না |
+| `BetterVanilla+-glisteringmelon-<সংস্করণ>-26.3.jar` | glistering melon block (ঐচ্ছিক, বন্ধ) | না |
+| `BetterVanilla+-trainingdummy-<সংস্করণ>-26.3.jar` | training dummy (ঐচ্ছিক, বন্ধ) | না |
 
-## সার্ভার ও ক্লায়েন্ট
+প্রতিটি sub-mod-এর জন্য core প্রয়োজন।
 
-লিফট ব্যবহার ও কাস্টম আইটেম দেখতে সার্ভার এবং প্রতিটি ক্লায়েন্টে মড লাগবে। একক খেলায় অন্তর্নির্মিত সার্ভার স্থানীয় প্রোফাইলের ইনস্টলেশন ব্যবহার করে। একই পরিবেশগুলোতে Fabric API-ও থাকতে হবে।
+## ইনস্টল করুন
 
-কমান্ড এবং গ্রামবাসীর পরিবর্তন সার্ভারে কার্যকর হয়। লিফটের সক্রিয়তার কণা ক্লায়েন্টের প্রভাব; মড ইনস্টল করা খেলোয়াড়রা তা দেখেন।
+1. Minecraft 26.3-এর জন্য Fabric Loader ইনস্টল করুন।
+2. Fabric API, core এবং পছন্দের sub-mod-গুলো `mods` ফোল্ডারে কপি করুন।
+3. কোনো 1.1.0 JAR সরিয়ে ফেলুন। core এর সাথে তা চলে না। দেখুন [Migration](bn-Migration.md)।
+4. Fabric প্রোফাইল দিয়ে Minecraft চালু করুন।
 
-## বিল্ড করা
+## সার্ভার ও client
 
-JDK 25 থাকলে Windows-এ `gradlew.bat build` চালান। উন্নয়নের JAR তৈরি হয় `build/libs/`-এ; বিতরণযোগ্য বিল্ডগুলো `jar/`-এ আছে।
+সার্ভার এবং সংযুক্ত প্রতিটি client-এ একই sub-mod ইনস্টল করুন। অনুপস্থিত sub-mod-এর ব্লক অজানা ব্লক হিসেবে দেখাবে। কমান্ড ও সেটিংস সার্ভারে চলে; elevator-এর কণা হলো elevators sub-mod-এর client-প্রভাব।
 
-- [Minecraft 26.3 — JAR](../../jar/BetterVanilla+-1.1.0-26.3.jar)
-- [Minecraft 26.4 Snapshot 7 — JAR](../../jar/BetterVanilla+-1.1.0-26.4-snapshot-7.jar)
+## সোর্স থেকে বিল্ড
+
+JDK 25 দিয়ে `./gradlew build` চালান (Windows-এ `gradlew.bat build`)। সব মডিউলের JAR `*/build/libs/`-এ থাকে। স্বয়ংক্রিয় বিল্ড রিপোজিটরির **Actions** ট্যাবে পাওয়া যায়।
 
 ---
 
-## সূচিপত্র
+## সূচি
 
 - [প্রচ্ছদ](bn-Home.md)
 - [ইনস্টলেশন](bn-Installation.md)
-- [লিফট](bn-Elevators.md)
-- [তৈরির রেসিপি](bn-Recipes.md)
-- [কড়াই](bn-Cauldrons.md)
-- [বিকন বোনাস](bn-Beacon.md)
+- [Elevators](bn-Elevators.md)
+- [রেসিপি](bn-Recipes.md)
+- [Cauldrons](bn-Cauldrons.md)
+- [Beacon](bn-Beacon.md)
 - [কমান্ড](bn-Commands.md)
+- [Migration](bn-Migration.md)
 - [সংস্করণ 1.1.0](bn-Release-1.1.0.md)
 - [সামঞ্জস্য](bn-Compatibility.md)
 - [সাধারণ প্রশ্ন](bn-FAQ.md)

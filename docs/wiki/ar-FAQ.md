@@ -26,7 +26,7 @@
 
 ## ملف JAR لا يبدأ
 
-يجب أن تتطابق إصدارات Minecraft وFabric Loader وFabric API وJAR: إما 26.3 أو 26.4 Snapshot 7. راجع التثبيت والتوافق.
+يجب أن تتطابق Minecraft 26.3 وFabric Loader 0.19.5 أو أحدث وFabric API 0.169.0+26.3 وJava 25 مع إصدار 2.0. تحقق أيضًا من عدم بقاء أي ملف 1.1.0 JAR في `mods`. راجع [التثبيت](ar-Installation.md) و[التوافق](ar-Compatibility.md).
 
 ---
 

@@ -1,35 +1,47 @@
 # 安装
 
-语言: [Italiano](Installazione.md) | [English](en-Installation.md) | [Español](es-Installation.md) | [简体中文](zh-Installation.md) | [हिन्दी](hi-Installation.md) | [العربية](ar-Installation.md) | [Português](pt-Installation.md) | [বাংলা](bn-Installation.md) | [Русский](ru-Installation.md) | [اردو](ur-Installation.md)
+语言：[Italiano](Installazione.md) | [English](en-Installation.md) | [Español](es-Installation.md) | [简体中文](zh-Installation.md) | [हिन्दी](hi-Installation.md) | [العربية](ar-Installation.md) | [Português](pt-Installation.md) | [বাংলা](bn-Installation.md) | [Русский](ru-Installation.md) | [اردو](ur-Installation.md)
 
 ## 要求
 
-- Minecraft Java **26.3** 或 **26.4 Snapshot 7**，与所选 JAR 一致。
-- 与游戏版本兼容的 Fabric Loader。
-- 相同 Minecraft 版本的 Fabric API。
-- Java 25 或更高版本。
+- Minecraft Java **26.3**。
+- Fabric Loader **0.19.5** 或更高版本。
+- Fabric API **0.169.0+26.3**。
+- Java **25**。
+
+## 需要安装哪些 JAR
+
+始终安装**核心**，然后只添加需要的子模组。子模组之间互不依赖。
+
+| JAR | 内容 | 是否必需 |
+|---|---|---|
+| `BetterVanilla+-core-<版本>-26.3.jar` | 配置和 `/gameset` | 是 |
+| `BetterVanilla+-elevators-<版本>-26.3.jar` | 电梯 | 否 |
+| `BetterVanilla+-beacon-<版本>-26.3.jar` | 信标上的金苹果 | 否 |
+| `BetterVanilla+-cauldrons-<版本>-26.3.jar` | 炼药锅 | 否 |
+| `BetterVanilla+-treecut-<版本>-26.3.jar` | 砍伐树木 | 否 |
+| `BetterVanilla+-keepinventory-<版本>-26.3.jar` | 个人保留物品栏 | 否 |
+| `BetterVanilla+-villagertrade-<版本>-26.3.jar` | 村民交易编辑器 | 否 |
+| `BetterVanilla+-underwatertorch-<版本>-26.3.jar` | 水下发光火把（可选，默认关闭） | 否 |
+| `BetterVanilla+-glisteringmelon-<版本>-26.3.jar` | 闪光西瓜方块（可选，默认关闭） | 否 |
+| `BetterVanilla+-trainingdummy-<版本>-26.3.jar` | 训练假人（可选，默认关闭） | 否 |
+
+每个子模组都需要核心。
 
 ## 安装步骤
 
-1. 安装所选 Minecraft 版本的 Fabric Loader。
-2. 将匹配的 Fabric API 加入 `mods`。
-3. 将**一个** BetterVanilla+ 1.1.0 JAR 放入 `mods`。
-4. 使用对应的 Fabric 游戏配置启动 Minecraft。
-
-选择下方其中一个下载，不要在同一配置中安装两个版本。
+1. 为 Minecraft 26.3 安装 Fabric Loader。
+2. 将 Fabric API、核心和你选择的子模组复制到 `mods` 文件夹。
+3. 删除任何 1.1.0 的 JAR。核心无法与它同时启动。请参阅[迁移指南](zh-Migration.md)。
+4. 使用 Fabric 配置文件启动 Minecraft。
 
 ## 服务器与客户端
 
-要使用电梯和查看自定义物品，服务器及每个客户端都必须安装本模组。单人游戏的内置服务器共用本地配置中的安装。相同环境中也必须安装 Fabric API。
+在服务器和每个连接的客户端上安装相同的子模组。缺少某个子模组时，其方块会显示为未知方块。命令和设置在服务器端执行；电梯粒子是电梯子模组的客户端效果。
 
-命令和村民修改在服务器端执行。电梯活动粒子是客户端效果，仅安装模组的玩家可见。
+## 从源码构建
 
-## 构建
-
-安装 JDK 25 后，在 Windows 上运行 `gradlew.bat build`。开发用 JAR 输出到 `build/libs/`，发行构建位于 `jar/`。
-
-- [Minecraft 26.3 — JAR](../../jar/BetterVanilla+-1.1.0-26.3.jar)
-- [Minecraft 26.4 Snapshot 7 — JAR](../../jar/BetterVanilla+-1.1.0-26.4-snapshot-7.jar)
+使用 JDK 25 运行 `./gradlew build`（Windows 上为 `gradlew.bat build`）。所有模块的 JAR 位于 `*/build/libs/`。自动构建可在仓库的 **Actions** 标签页下载。
 
 ---
 
@@ -38,12 +50,13 @@
 - [首页](zh-Home.md)
 - [安装](zh-Installation.md)
 - [电梯](zh-Elevators.md)
-- [合成配方](zh-Recipes.md)
+- [配方](zh-Recipes.md)
 - [炼药锅](zh-Cauldrons.md)
-- [信标加成](zh-Beacon.md)
+- [信标](zh-Beacon.md)
 - [命令](zh-Commands.md)
+- [迁移](zh-Migration.md)
 - [1.1.0 版本](zh-Release-1.1.0.md)
 - [兼容性](zh-Compatibility.md)
 - [常见问题](zh-FAQ.md)
 
-[代码仓库](https://github.com/GoldenRose01/BetterVanilla-) | [报告问题](https://github.com/GoldenRose01/BetterVanilla-/issues)
+[仓库](https://github.com/GoldenRose01/BetterVanilla-) | [报告问题](https://github.com/GoldenRose01/BetterVanilla-/issues)

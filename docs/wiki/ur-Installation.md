@@ -1,53 +1,62 @@
-<div dir="rtl" lang="ur">
-
-# تنصیب
+# انسٹالیشن
 
 زبانیں: [Italiano](Installazione.md) | [English](en-Installation.md) | [Español](es-Installation.md) | [简体中文](zh-Installation.md) | [हिन्दी](hi-Installation.md) | [العربية](ar-Installation.md) | [Português](pt-Installation.md) | [বাংলা](bn-Installation.md) | [Русский](ru-Installation.md) | [اردو](ur-Installation.md)
 
 ## ضروریات
 
-- منتخب JAR کے مطابق Minecraft Java **26.3** یا **26.4 Snapshot 7**۔
-- گیم سے ہم آہنگ Fabric Loader۔
-- اسی Minecraft نسخے کا Fabric API۔
-- Java 25 یا نیا۔
+- Minecraft Java **26.3**۔
+- Fabric Loader **0.19.5** یا اس کے بعد کا۔
+- Fabric API **0.169.0+26.3**۔
+- Java **25**۔
 
-## تنصیب
+## کون سے JAR انسٹال کریں
 
-1. منتخب Minecraft نسخے کے لیے Fabric Loader نصب کریں۔
-2. موزوں Fabric API کو `mods` میں شامل کریں۔
-3. BetterVanilla+ 1.1.0 کا **صرف ایک** JAR، `mods` میں کاپی کریں۔
-4. متعلقہ Fabric پروفائل سے Minecraft شروع کریں۔
+ہمیشہ **core** انسٹال کریں، پھر صرف ضروری sub-mods شامل کریں۔ sub-mods ایک دوسرے پر انحصار نہیں کرتے۔
 
-نیچے دیے گئے ڈاؤن لوڈ میں سے ایک منتخب کریں؛ دونوں ایک پروفائل میں نصب نہ کریں۔
+| JAR | مواد | ضروری |
+|---|---|---|
+| `BetterVanilla+-core-<ورژن>-26.3.jar` | کنفیگریشن اور `/gameset` | ہاں |
+| `BetterVanilla+-elevators-<ورژن>-26.3.jar` | elevators | نہیں |
+| `BetterVanilla+-beacon-<ورژن>-26.3.jar` | beacon پر سنہرا سیب | نہیں |
+| `BetterVanilla+-cauldrons-<ورژن>-26.3.jar` | cauldrons | نہیں |
+| `BetterVanilla+-treecut-<ورژن>-26.3.jar` | درخت کاٹنا | نہیں |
+| `BetterVanilla+-keepinventory-<ورژن>-26.3.jar` | ذاتی keep-inventory | نہیں |
+| `BetterVanilla+-villagertrade-<ورژن>-26.3.jar` | villager ٹریڈ ایڈیٹر | نہیں |
+| `BetterVanilla+-underwatertorch-<ورژن>-26.3.jar` | پانی کے اندر glow torch (اختیاری، بند) | نہیں |
+| `BetterVanilla+-glisteringmelon-<ورژن>-26.3.jar` | glistering melon block (اختیاری، بند) | نہیں |
+| `BetterVanilla+-trainingdummy-<ورژن>-26.3.jar` | training dummy (اختیاری، بند) | نہیں |
 
-## سرور اور کلائنٹ
+ہر sub-mod کو core درکار ہے۔
 
-لفٹیں استعمال کرنے اور مخصوص اشیا دیکھنے کے لیے سرور اور ہر کلائنٹ پر موڈ نصب ہونا چاہیے۔ اکیلے کھیل میں اندرونی سرور مقامی پروفائل کی تنصیب استعمال کرتا ہے۔ انہی ماحولوں میں Fabric API بھی ضروری ہے۔
+## انسٹال کریں
 
-کمانڈز اور دیہاتیوں کی تبدیلیاں سرور پر چلتی ہیں۔ لفٹ کی سرگرمی کے ذرات کلائنٹ کا اثر ہیں، جو موڈ نصب کرنے والے کھلاڑی دیکھتے ہیں۔
+1. Minecraft 26.3 کے لیے Fabric Loader انسٹال کریں۔
+2. Fabric API، core اور منتخب sub-mods کو `mods` فولڈر میں کاپی کریں۔
+3. کوئی بھی 1.1.0 JAR ہٹا دیں۔ core اس کے ساتھ شروع نہیں ہوتا۔ دیکھیں [Migration](ur-Migration.md)۔
+4. Fabric پروفائل کے ساتھ Minecraft شروع کریں۔
 
-## پروجیکٹ بنانا
+## سرور اور client
 
-JDK 25 کے ساتھ Windows پر `gradlew.bat build` چلائیں۔ ترقیاتی JAR، `build/libs/` میں بنتا ہے؛ تقسیم شدہ بلڈ `jar/` میں ہیں۔
+سرور اور ہر جڑنے والے client پر وہی sub-mods انسٹال کریں۔ غائب sub-mod کے بلاکس نامعلوم بلاکس کے طور پر ظاہر ہوں گے۔ کمانڈز اور ترتیبات سرور پر چلتی ہیں؛ elevator کے ذرات elevators sub-mod کا client اثر ہیں۔
 
-- [Minecraft 26.3 — JAR](../../jar/BetterVanilla+-1.1.0-26.3.jar)
-- [Minecraft 26.4 Snapshot 7 — JAR](../../jar/BetterVanilla+-1.1.0-26.4-snapshot-7.jar)
+## سورس سے بلڈ
+
+JDK 25 کے ساتھ `./gradlew build` چلائیں (Windows پر `gradlew.bat build`)۔ تمام ماڈیولز کے JAR `*/build/libs/` میں ہوں گے۔ خودکار بلڈز ریپوزٹری کے **Actions** ٹیب میں دستیاب ہیں۔
 
 ---
 
 ## فہرست
 
 - [مرکزی صفحہ](ur-Home.md)
-- [تنصیب](ur-Installation.md)
-- [لفٹیں](ur-Elevators.md)
-- [بنانے کی ترکیبیں](ur-Recipes.md)
-- [کڑاہے](ur-Cauldrons.md)
-- [بیکن بونس](ur-Beacon.md)
+- [انسٹالیشن](ur-Installation.md)
+- [Elevators](ur-Elevators.md)
+- [ترکیبیں](ur-Recipes.md)
+- [Cauldrons](ur-Cauldrons.md)
+- [Beacon](ur-Beacon.md)
 - [کمانڈز](ur-Commands.md)
-- [نسخہ 1.1.0](ur-Release-1.1.0.md)
+- [Migration](ur-Migration.md)
+- [ورژن 1.1.0](ur-Release-1.1.0.md)
 - [مطابقت](ur-Compatibility.md)
 - [عام سوالات](ur-FAQ.md)
 
-[ریپوزٹری](https://github.com/GoldenRose01/BetterVanilla-) | [مسئلے کی اطلاع دیں](https://github.com/GoldenRose01/BetterVanilla-/issues)
-
-</div>
+[ریپوزٹری](https://github.com/GoldenRose01/BetterVanilla-) | [مسئلہ رپورٹ کریں](https://github.com/GoldenRose01/BetterVanilla-/issues)

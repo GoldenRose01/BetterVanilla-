@@ -1,34 +1,45 @@
 # 命令
 
-语言: [Italiano](Comandi.md) | [English](en-Commands.md) | [Español](es-Commands.md) | [简体中文](zh-Commands.md) | [हिन्दी](hi-Commands.md) | [العربية](ar-Commands.md) | [Português](pt-Commands.md) | [বাংলা](bn-Commands.md) | [Русский](ru-Commands.md) | [اردو](ur-Commands.md)
+语言：[Italiano](Comandi.md) | [English](en-Commands.md) | [Español](es-Commands.md) | [简体中文](zh-Commands.md) | [हिन्दी](hi-Commands.md) | [العربية](ar-Commands.md) | [Português](pt-Commands.md) | [বাংলা](bn-Commands.md) | [Русский](ru-Commands.md) | [اردو](ur-Commands.md)
 
-`/gameset` 命令需要 Minecraft 的 `COMMANDS_GAMEMASTER` 管理权限。KeepInventory 的目标玩家必须在线。
+所有 `/gameset` 命令都需要 `COMMANDS_GAMEMASTER` 权限。核心只注册一个 `/gameset` 根命令；每个已安装的子模组添加自己的分支，因此只会出现已安装子模组的命令。
 
-## 个人 KeepInventory
+## 个人 KeepInventory（`keepinventory`）
 
 ```text
-/gameset player keepinventory on <player>
-/gameset player keepinventory off <player>
+/gameset player keepinventory on <玩家>
+/gameset player keepinventory off <玩家>
 ```
 
-开启或关闭指定玩家死亡后保留物品栏及经验的功能。此设置独立于全局 `keepInventory` 游戏规则，并随玩家数据保存。
+设置指定玩家死亡时是否保留物品栏和经验。该设置是个人的，独立于 `keepInventory` 游戏规则，并随玩家数据保存。玩家必须在线。
 
-## 村民交易编辑器
+## 村民交易编辑器（`villagertrade`）
 
 ```text
 /gameset villagertrade
 ```
 
-打开水平方向约 16 格内最近村民的编辑器。可以创建、修改、删除交易，并设置：
+打开水平约 16 格范围内最近村民的编辑器。可以创建、编辑和删除交易，设置成本物品及数量、可选的第二成本、结果物品和最大使用次数。拿起一个物品并点击对应的格子：菜单会复制该物品的类型，而不会消耗你手中的物品。
 
-- 主要费用的物品和数量。
-- 可选的第二项费用的物品和数量。
-- 获得的物品和数量。
-- 最大交易次数。
+## 砍伐树木（`treecut`）
 
-在物品栏中拿起物品，再点击编辑器中的对应槽位。菜单只复制物品类型，不消耗光标上的物品。找不到村民时会显示错误。
+```text
+/gameset treecut off
+/gameset treecut fell
+/gameset treecut chop
+```
 
-保存的修改会应用于村民并持久保存在世界中。菜单打开期间，玩家必须保持在村民附近。
+设置潜行时用斧头砍树的模式：`off`（原版破坏）、`fell`（每次砍一根原木，树倒下）或 `chop`（整棵树）。模式保存在 `config/bettervanilla/config.json` 中。
+
+## 可选功能（`underwatertorch`、`glisteringmelon`、`trainingdummy`）
+
+```text
+/gameset glow_torch [on|off]
+/gameset glistering_melon_block [on|off]
+/gameset training_dummy [on|off]
+```
+
+不带参数时显示当前状态。使用 `on` 或 `off` 时切换开关。配方也会随之变化：之后执行 `/reload`（或重启服务器）。所有可选功能默认关闭。
 
 ---
 
@@ -37,12 +48,13 @@
 - [首页](zh-Home.md)
 - [安装](zh-Installation.md)
 - [电梯](zh-Elevators.md)
-- [合成配方](zh-Recipes.md)
+- [配方](zh-Recipes.md)
 - [炼药锅](zh-Cauldrons.md)
-- [信标加成](zh-Beacon.md)
+- [信标](zh-Beacon.md)
 - [命令](zh-Commands.md)
+- [迁移](zh-Migration.md)
 - [1.1.0 版本](zh-Release-1.1.0.md)
 - [兼容性](zh-Compatibility.md)
 - [常见问题](zh-FAQ.md)
 
-[代码仓库](https://github.com/GoldenRose01/BetterVanilla-) | [报告问题](https://github.com/GoldenRose01/BetterVanilla-/issues)
+[仓库](https://github.com/GoldenRose01/BetterVanilla-) | [报告问题](https://github.com/GoldenRose01/BetterVanilla-/issues)

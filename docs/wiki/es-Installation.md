@@ -4,32 +4,44 @@ Idiomas: [Italiano](Installazione.md) | [English](en-Installation.md) | [Españo
 
 ## Requisitos
 
-- Minecraft Java **26.3** o **26.4 Snapshot 7**, según el JAR elegido.
-- Fabric Loader compatible con el juego.
-- Fabric API para la misma versión de Minecraft.
-- Java 25 o posterior.
+- Minecraft Java **26.3**.
+- Fabric Loader **0.19.5** o posterior.
+- Fabric API **0.169.0+26.3**.
+- Java **25**.
 
-## Instalación
+## Qué JAR instalar
 
-1. Instala Fabric Loader para la versión elegida.
-2. Añade Fabric API compatible a `mods`.
-3. Copia **un solo** JAR de BetterVanilla+ 1.1.0 a `mods`.
-4. Inicia Minecraft con el perfil Fabric correspondiente.
+Instala siempre el **núcleo** y luego añade solo los sub-mods que necesites. Los sub-mods no dependen entre sí.
 
-Elige una de las descargas de abajo. No instales ambas en el mismo perfil.
+| JAR | Contenido | Obligatorio |
+|---|---|---|
+| `BetterVanilla+-core-<versión>-26.3.jar` | configuración y `/gameset` | sí |
+| `BetterVanilla+-elevators-<versión>-26.3.jar` | ascensores | no |
+| `BetterVanilla+-beacon-<versión>-26.3.jar` | manzana dorada en beacons | no |
+| `BetterVanilla+-cauldrons-<versión>-26.3.jar` | calderos | no |
+| `BetterVanilla+-treecut-<versión>-26.3.jar` | tala de árboles | no |
+| `BetterVanilla+-keepinventory-<versión>-26.3.jar` | conservación personal del inventario | no |
+| `BetterVanilla+-villagertrade-<versión>-26.3.jar` | editor de intercambios de aldeanos | no |
+| `BetterVanilla+-underwatertorch-<versión>-26.3.jar` | antorcha subacuática (opcional, desactivada) | no |
+| `BetterVanilla+-glisteringmelon-<versión>-26.3.jar` | bloque de melón brillante (opcional, desactivado) | no |
+| `BetterVanilla+-trainingdummy-<versión>-26.3.jar` | maniquí de entrenamiento (opcional, desactivado) | no |
 
-## Servidor y clientes
+Cada sub-mod requiere el núcleo.
 
-Para usar ascensores y ver objetos personalizados, instala la mod en el servidor y todos los clientes. En un jugador, el servidor integrado comparte la instalación del perfil local. Fabric API debe estar en esos mismos entornos.
+## Instalar
 
-Los comandos y cambios de aldeanos se ejecutan en el servidor. Las partículas de actividad son un efecto del cliente, visible para quienes tengan la mod.
+1. Instala Fabric Loader para Minecraft 26.3.
+2. Copia Fabric API, el núcleo y los sub-mods elegidos en `mods`.
+3. Elimina cualquier JAR 1.1.0. El núcleo no arranca junto a él. Consulta [Migración](es-Migration.md).
+4. Inicia Minecraft con el perfil de Fabric.
 
-## Compilación
+## Servidor y cliente
 
-Con JDK 25, ejecuta `gradlew.bat build` en Windows. El JAR de desarrollo se genera en `build/libs/`; las versiones distribuidas están en `jar/`.
+Instala los mismos sub-mods en el servidor y en cada cliente que se conecte. Un bloque de un sub-mod que falte aparece como bloque desconocido. Los comandos y ajustes se ejecutan en el servidor; las partículas de los ascensores son un efecto del cliente del sub-mod elevators.
 
-- [Minecraft 26.3 — JAR](../../jar/BetterVanilla+-1.1.0-26.3.jar)
-- [Minecraft 26.4 Snapshot 7 — JAR](../../jar/BetterVanilla+-1.1.0-26.4-snapshot-7.jar)
+## Compilar desde el código
+
+Con JDK 25, ejecuta `./gradlew build` (en Windows, `gradlew.bat build`). Los JAR de todos los módulos están en `*/build/libs/`. Las compilaciones automáticas están en la pestaña **Actions** del repositorio.
 
 ---
 
@@ -40,10 +52,11 @@ Con JDK 25, ejecuta `gradlew.bat build` en Windows. El JAR de desarrollo se gene
 - [Ascensores](es-Elevators.md)
 - [Recetas](es-Recipes.md)
 - [Calderos](es-Cauldrons.md)
-- [Bonificación del faro](es-Beacon.md)
+- [Beacon](es-Beacon.md)
 - [Comandos](es-Commands.md)
+- [Migración](es-Migration.md)
 - [Versión 1.1.0](es-Release-1.1.0.md)
 - [Compatibilidad](es-Compatibility.md)
 - [Preguntas frecuentes](es-FAQ.md)
 
-[Repositorio](https://github.com/GoldenRose01/BetterVanilla-) | [Informar de un problema](https://github.com/GoldenRose01/BetterVanilla-/issues)
+[Repositorio](https://github.com/GoldenRose01/BetterVanilla-) | [Notificar un problema](https://github.com/GoldenRose01/BetterVanilla-/issues)

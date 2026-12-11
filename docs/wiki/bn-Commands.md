@@ -2,45 +2,57 @@
 
 ভাষা: [Italiano](Comandi.md) | [English](en-Commands.md) | [Español](es-Commands.md) | [简体中文](zh-Commands.md) | [हिन्दी](hi-Commands.md) | [العربية](ar-Commands.md) | [Português](pt-Commands.md) | [বাংলা](bn-Commands.md) | [Русский](ru-Commands.md) | [اردو](ur-Commands.md)
 
-`/gameset` কমান্ডের জন্য Minecraft-এর প্রশাসনিক অনুমতি `COMMANDS_GAMEMASTER` লাগে। KeepInventory-এর লক্ষ্য খেলোয়াড়কে অনলাইনে থাকতে হবে।
+সব `/gameset` কমান্ডের জন্য `COMMANDS_GAMEMASTER` অনুমতি লাগে। core একটিই `/gameset` মূল কমান্ড নিবন্ধন করে; ইনস্টল করা প্রতিটি sub-mod নিজের শাখা যোগ করে, তাই শুধু ইনস্টল করা sub-mod-এর কমান্ডগুলো দেখা যায়।
 
-## ব্যক্তিগত KeepInventory
+## ব্যক্তিগত KeepInventory (`keepinventory`)
 
 ```text
-/gameset player keepinventory on <player>
-/gameset player keepinventory off <player>
+/gameset player keepinventory on <খেলোয়াড়>
+/gameset player keepinventory off <খেলোয়াড়>
 ```
 
-নির্দিষ্ট খেলোয়াড় মারা গেলে ইনভেন্টরি ও অভিজ্ঞতা ধরে রাখা চালু বা বন্ধ করে। এই ব্যক্তিগত সেটিং বিশ্বব্যাপী `keepInventory` নিয়ম থেকে স্বাধীন এবং খেলোয়াড়ের ডেটার সঙ্গে সংরক্ষিত হয়।
+নির্দিষ্ট খেলোয়াড়ের মৃত্যুতে ইনভেন্টরি ও অভিজ্ঞতা রাখা বা না রাখা। এই সেটিং ব্যক্তিগত, `keepInventory` gamerule থেকে স্বতন্ত্র, এবং খেলোয়াড়ের ডেটার সাথে সংরক্ষিত হয়। খেলোয়াড়কে অনলাইনে থাকতে হবে।
 
-## গ্রামবাসীর বাণিজ্য সম্পাদক
+## Villager ট্রেড সম্পাদক (`villagertrade`)
 
 ```text
 /gameset villagertrade
 ```
 
-অনুভূমিকভাবে প্রায় 16 ব্লকের মধ্যে নিকটতম গ্রামবাসীর সম্পাদক খোলে। অফার তৈরি, পরিবর্তন বা মুছে ফেলে নির্ধারণ করা যায়:
+অনুভূমিকভাবে প্রায় ১৬ ব্লকের মধ্যে নিকটতম villager-এর সম্পাদক খোলে। অফার তৈরি, সম্পাদনা বা মুছতে পারবেন: খরচের আইটেম ও পরিমাণ, ঐচ্ছিক দ্বিতীয় খরচ, ফলাফল এবং সর্বোচ্চ ব্যবহার সংখ্যা। কোনো আইটেম হাতে নিয়ে তার স্লটে ক্লিক করুন: মেনু ধরন কপি করে, হাতের আইটেম খরচ হয় না।
 
-- প্রধান খরচের আইটেম ও পরিমাণ।
-- ঐচ্ছিক দ্বিতীয় খরচের আইটেম ও পরিমাণ।
-- পাওয়া আইটেম ও পরিমাণ।
-- সর্বোচ্চ ব্যবহারের সংখ্যা।
+## গাছ কাটা (`treecut`)
 
-ইনভেন্টরিতে আইটেম তুলে সম্পাদকের সংশ্লিষ্ট ঘরে ক্লিক করুন। মেনু ধরনটি কপি করে; কার্সরে থাকা আইটেম খরচ করে না। গ্রামবাসী না পেলে ত্রুটি দেখায়।
+```text
+/gameset treecut off
+/gameset treecut fell
+/gameset treecut chop
+```
 
-সংরক্ষিত পরিবর্তন গ্রামবাসীর ওপর প্রয়োগ হয় এবং জগতে স্থায়ী থাকে। মেনু খোলা অবস্থায় তার কাছাকাছি থাকুন।
+স্নিক করে কুড়াল দিয়ে কাটার মোড ঠিক করে: `off` (vanilla ভাঙন), `fell` (একবারে একটি লগ, গাছ পড়ে যায়) বা `chop` (পুরো গাছ)। মোড `config/bettervanilla/config.json`-এ সংরক্ষিত হয়।
+
+## ঐচ্ছিক ফিচার (`underwatertorch`, `glisteringmelon`, `trainingdummy`)
+
+```text
+/gameset glow_torch [on|off]
+/gameset glistering_melon_block [on|off]
+/gameset training_dummy [on|off]
+```
+
+আর্গুমেন্ট ছাড়া বর্তমান অবস্থা দেখায়। `on` বা `off` দিয়ে সুইচ বদলায়। রেসিপিও বদলায়: এরপর `/reload` চালান (বা সার্ভার রিস্টার্ট করুন)। সব ঐচ্ছিক ফিচার ডিফল্টে বন্ধ থাকে।
 
 ---
 
-## সূচিপত্র
+## সূচি
 
 - [প্রচ্ছদ](bn-Home.md)
 - [ইনস্টলেশন](bn-Installation.md)
-- [লিফট](bn-Elevators.md)
-- [তৈরির রেসিপি](bn-Recipes.md)
-- [কড়াই](bn-Cauldrons.md)
-- [বিকন বোনাস](bn-Beacon.md)
+- [Elevators](bn-Elevators.md)
+- [রেসিপি](bn-Recipes.md)
+- [Cauldrons](bn-Cauldrons.md)
+- [Beacon](bn-Beacon.md)
 - [কমান্ড](bn-Commands.md)
+- [Migration](bn-Migration.md)
 - [সংস্করণ 1.1.0](bn-Release-1.1.0.md)
 - [সামঞ্জস্য](bn-Compatibility.md)
 - [সাধারণ প্রশ্ন](bn-FAQ.md)
