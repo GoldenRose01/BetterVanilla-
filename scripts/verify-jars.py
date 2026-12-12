@@ -58,6 +58,8 @@ def main():
             if "it.bettervanilla.core.BetterVanillaCore" not in meta.get("entrypoints", {}).get("main", []):
                 failures.append(f"{name}: core entrypoint BetterVanillaCore missing")
             for mixin in meta.get("mixins", []):
+                # Fabric also accepts {"config": ..., "environment": ...} entries.
+                mixin = mixin["config"] if isinstance(mixin, dict) else mixin
                 if mixin not in names:
                     failures.append(f"{name}: mixin config {mixin} missing")
             for entries in meta.get("entrypoints", {}).values():
