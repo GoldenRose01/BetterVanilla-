@@ -14,7 +14,7 @@ import net.minecraft.resources.ResourceKey;
 import net.minecraft.world.item.Item;
 
 /**
- * Four additional dyes from Nekoma's Fixed (N61): amber, aqua, indigo and maroon.
+ * Four additional dyes from Nekoma's Fixed (N61): amber, aqua, indigo and crimson.
  * The items are always registered; crafting is gated by the "dyes" switch, so with the switch off
  * the dyes cannot be obtained, while already saved items remain readable.
  */
@@ -31,7 +31,7 @@ public final class DyesMod implements ModInitializer {
 
         Item[] dyes = new Item[4];
         int index = 0;
-        for (String color : new String[] {"amber", "aqua", "indigo", "maroon"}) {
+        for (String color : new String[] {"amber", "aqua", "indigo", "crimson"}) {
             Identifier id = Identifier.fromNamespaceAndPath(NAMESPACE, color + "_dye");
             dyes[index++] = Registry.register(BuiltInRegistries.ITEM, id,
                     new Item(new Item.Properties().setId(ResourceKey.create(Registries.ITEM, id))));

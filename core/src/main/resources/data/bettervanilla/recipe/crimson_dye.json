@@ -7,12 +7,12 @@
   ],
   "type": "minecraft:crafting_shapeless",
   "category": "misc",
-  "group": "maroon_dye",
+  "group": "crimson_dye",
   "ingredients": [
     "minecraft:torchflower"
   ],
   "result": {
-    "id": "bettervanilla:maroon_dye",
+    "id": "bettervanilla:crimson_dye",
     "count": 2
   }
 }
