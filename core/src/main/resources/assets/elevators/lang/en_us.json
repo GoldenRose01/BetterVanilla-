@@ -63,6 +63,10 @@
   "block.elevators.glistering_melon_block": "Glistering Melon Block",
   "item.elevators.training_dummy": "Training Dummy",
   "message.elevators.training_dummy.hit": "Hit: %s damage",
+  "message.elevators.training_dummy.weapon": "Weapon: %s",
+  "message.elevators.training_dummy.crit": "Critical",
+  "message.elevators.training_dummy.armour": "Armour absorbed %s",
+  "message.elevators.training_dummy.smite": "Smite +%s",
   "block.elevators.glow_torch": "Glow Torch",
   "block.elevators.wall_glow_torch": "Glow Torch"
 }

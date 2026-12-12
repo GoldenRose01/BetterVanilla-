@@ -63,6 +63,10 @@
   "block.elevators.glistering_melon_block": "Blocco di melone luccicante",
   "item.elevators.training_dummy": "Manichino da allenamento",
   "message.elevators.training_dummy.hit": "Colpo: %s danni",
+  "message.elevators.training_dummy.weapon": "Arma: %s",
+  "message.elevators.training_dummy.crit": "Critico",
+  "message.elevators.training_dummy.armour": "Armatura assorbita %s",
+  "message.elevators.training_dummy.smite": "Punizione +%s",
   "block.elevators.glow_torch": "Torcia luminosa",
   "block.elevators.wall_glow_torch": "Torcia luminosa"
 }

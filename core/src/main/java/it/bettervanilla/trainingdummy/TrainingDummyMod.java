@@ -6,31 +6,31 @@ import it.bettervanilla.core.CreativeTabItems;
 import it.bettervanilla.core.command.FeatureCommands;
 import it.bettervanilla.core.command.GameSetCommands;
 import net.fabricmc.api.ModInitializer;
-import net.fabricmc.fabric.api.event.player.UseEntityCallback;
+import net.fabricmc.fabric.api.object.builder.v1.entity.FabricDefaultAttributeRegistry;
+import net.minecraft.core.BlockPos;
+import net.minecraft.core.Direction;
 import net.minecraft.core.Registry;
 import net.minecraft.core.registries.BuiltInRegistries;
 import net.minecraft.core.registries.Registries;
-import net.minecraft.network.chat.Component;
 import net.minecraft.resources.Identifier;
 import net.minecraft.resources.ResourceKey;
 import net.minecraft.server.level.ServerLevel;
-import net.minecraft.server.level.ServerPlayer;
-import net.minecraft.world.InteractionResult;
-import net.minecraft.world.entity.decoration.ArmorStand;
+import net.minecraft.world.entity.EntityType;
+import net.minecraft.world.entity.MobCategory;
 import net.minecraft.world.item.Item;
-import net.minecraft.world.item.ItemStack;
-import net.minecraft.world.item.Items;
-
-import java.util.Locale;
+import net.minecraft.world.level.Level;
+import net.minecraft.world.level.block.Blocks;
+import net.minecraft.world.level.block.HorizontalDirectionalBlock;
 
 /**
- * Training dummy (manichino): a tagged armor stand that records the damage it receives and can be picked up with
- * shears. The damage overlay is shown only while the feature is on.
+ * Training dummy feature. A carved pumpkin on a hay bale summons the dummy; the dummy item places it by hand.
+ * The feature switch {@code training_dummy} gates summoning, hits and redstone output.
  */
 public final class TrainingDummyMod implements ModInitializer {
     public static final String FEATURE = "training_dummy";
-    public static final String TAG = "bettervanilla.training_dummy";
+    private static final Identifier ID = Identifier.fromNamespaceAndPath("elevators", FEATURE);
     private static Item item;
+    private static EntityType<TrainingDummyEntity> entityType;
 
     @Override
     public void onInitialize() {
@@ -39,36 +39,53 @@ public final class TrainingDummyMod implements ModInitializer {
         BetterVanillaConfig.register(defaults);
         GameSetCommands.addBranch(FEATURE, () -> FeatureCommands.toggle(FEATURE));
 
-        ResourceKey<Item> key = ResourceKey.create(Registries.ITEM,
-                Identifier.fromNamespaceAndPath("elevators", FEATURE));
+        ResourceKey<EntityType<?>> entityKey = ResourceKey.create(Registries.ENTITY_TYPE, ID);
+        entityType = Registry.register(BuiltInRegistries.ENTITY_TYPE, entityKey,
+                EntityType.Builder.<TrainingDummyEntity>of(TrainingDummyEntity::new, MobCategory.MISC)
+                        .sized(0.6F, 1.8F)
+                        .clientTrackingRange(10)
+                        .build(entityKey));
+        FabricDefaultAttributeRegistry.register(entityType, TrainingDummyEntity.createAttributes());
+
+        ResourceKey<Item> key = ResourceKey.create(Registries.ITEM, ID);
         item = Registry.register(BuiltInRegistries.ITEM, key, new TrainingDummyItem(new Item.Properties().setId(key)));
         CreativeTabItems.addTo("functional_blocks", item);
-
-        UseEntityCallback.EVENT.register((player, level, hand, entity, hit) -> {
-            if (!(entity instanceof ArmorStand stand) || !isDummy(stand) || player.isSpectator()) {
-                return InteractionResult.PASS;
-            }
-            if (!player.getItemInHand(hand).is(Items.SHEARS)) {
-                return InteractionResult.FAIL;
-            }
-            if (level instanceof ServerLevel serverLevel) {
-                stand.discard();
-                if (!player.getAbilities().instabuild && !player.getInventory().add(new ItemStack(item))) {
-                    stand.spawnAtLocation(serverLevel, item);
-                }
-            }
-            return InteractionResult.SUCCESS;
-        });
     }
 
-    public static boolean isDummy(ArmorStand stand) {
-        return stand.entityTags().contains(TAG);
+    /** Whether the feature is switched on. Summoning, hits and the redstone output all check this. */
+    public static boolean enabled() {
+        return BetterVanillaConfig.enabled(FEATURE);
     }
 
-    public static void showDamage(ServerPlayer player, float amount) {
-        if (BetterVanillaConfig.enabled(FEATURE)) {
-            player.sendOverlayMessage(Component.translatable("message.elevators.training_dummy.hit",
-                    String.format(Locale.ROOT, "%.1f", amount)));
+    public static Item item() {
+        return item;
+    }
+
+    public static EntityType<TrainingDummyEntity> entityType() {
+        return entityType;
+    }
+
+    /**
+     * Called when a carved pumpkin is placed: if it sits on a hay bale, the pumpkin and hay are consumed and a
+     * dummy stands in their place, facing the way the pumpkin faced.
+     *
+     * @return true if a dummy was summoned and the vanilla golem check must stop
+     */
+    public static boolean trySummon(Level level, BlockPos pumpkinPos) {
+        if (!(level instanceof ServerLevel serverLevel) || !enabled()) {
+            return false;
         }
+        BlockPos hayPos = pumpkinPos.below();
+        if (!level.getBlockState(pumpkinPos).is(Blocks.CARVED_PUMPKIN)
+                || !level.getBlockState(hayPos).is(Blocks.HAY_BLOCK)) {
+            return false;
+        }
+        Direction facing = level.getBlockState(pumpkinPos).getValue(HorizontalDirectionalBlock.FACING);
+        TrainingDummyEntity dummy = new TrainingDummyEntity(entityType, serverLevel);
+        dummy.snapTo(hayPos.getX() + 0.5, hayPos.getY() + 0.05, hayPos.getZ() + 0.5, facing.toYRot(), 0.0F);
+        level.setBlock(pumpkinPos, Blocks.AIR.defaultBlockState(), 3);
+        level.setBlock(hayPos, Blocks.AIR.defaultBlockState(), 3);
+        serverLevel.addFreshEntity(dummy);
+        return true;
     }
 }
