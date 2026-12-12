@@ -1,27 +1,52 @@
 {
-	"schemaVersion": 1,
-	"id": "bettervanilla",
-	"version": "${version}",
-	"name": "BetterVanilla+ Core",
-	"description": "Shared core for BetterVanilla+: configuration, the /gameset command root and the module API. Install sub-mods separately.",
-	"authors": [
-		"Elevators Fabric contributors"
-	],
-	"license": "CC0-1.0",
-	"icon": "assets/bettervanilla/icon.png",
-	"environment": "*",
-	"entrypoints": {
-		"main": [
-			"it.bettervanilla.core.BetterVanillaCore"
-		]
-	},
-	"breaks": {
-		"elevators": "*"
-	},
-	"depends": {
-		"fabricloader": ">=${loader_version}",
-		"minecraft": "~${minecraft_version}",
-		"java": ">=25",
-		"fabric-api": "*"
-	}
+  "schemaVersion": 1,
+  "id": "bettervanilla",
+  "version": "${version}",
+  "name": "BetterVanilla+",
+  "description": "Vanilla-style gameplay features in one mod. Each feature is switched on or off in config/bettervanilla/config.json or with /gameset.",
+  "authors": [
+    "Elevators Fabric contributors"
+  ],
+  "license": "CC0-1.0",
+  "icon": "assets/bettervanilla/icon.png",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "it.bettervanilla.beacon.BeaconMod",
+      "it.bettervanilla.cauldrons.CauldronMod",
+      "it.bettervanilla.dyes.DyesMod",
+      "it.bettervanilla.elevators.ElevatorsMod",
+      "it.bettervanilla.farmtools.FarmToolsMod",
+      "it.bettervanilla.glisteringmelon.GlisteringMelonMod",
+      "it.bettervanilla.keepinventory.KeepInventoryMod",
+      "it.bettervanilla.recipes.RecipesMod",
+      "it.bettervanilla.sniffer.SnifferMod",
+      "it.bettervanilla.trainingdummy.TrainingDummyMod",
+      "it.bettervanilla.treecut.TreeCutMod",
+      "it.bettervanilla.underwatertorch.UnderwaterTorchMod",
+      "it.bettervanilla.villagertrade.VillagerTradeMod"
+    ],
+    "client": [
+      "it.bettervanilla.elevators.ElevatorsClient"
+    ],
+    "modmenu": [
+      "it.bettervanilla.treecut.client.BetterVanillaModMenuIntegration"
+    ]
+  },
+  "mixins": [
+    "bettervanilla_beacon.mixins.json",
+    "bettervanilla_cauldrons.mixins.json",
+    "bettervanilla_elevators.mixins.json",
+    "bettervanilla_farmtools.mixins.json",
+    "bettervanilla_keepinventory.mixins.json",
+    "bettervanilla_recipes.mixins.json",
+    "bettervanilla_sniffer.mixins.json",
+    "bettervanilla_trainingdummy.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=${loader_version}",
+    "minecraft": "~${minecraft_version}",
+    "java": ">=25",
+    "fabric-api": "*"
+  }
 }

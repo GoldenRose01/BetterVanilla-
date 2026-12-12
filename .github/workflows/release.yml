@@ -1,5 +1,5 @@
 # Release workflow. Pushing a tag such as v2.0.0 builds from scratch, verifies every JAR,
-# and attaches the core and sub-mod JARs to a GitHub Release.
+# and attaches the BetterVanilla+ JAR to a GitHub Release.
 #
 # Manual runs (workflow_dispatch) build and verify exactly the same way but never create a release
 # unless dry_run is set to false.
@@ -81,4 +81,4 @@ jobs:
           PRE=""
           if [[ "$TAG" == *-* ]]; then PRE="--prerelease"; fi
           gh release create "$TAG" dist/*.jar --title "BetterVanilla+ $TAG (Minecraft 26.4)" \
-            --notes "Core and sub-mod JARs for Minecraft 26.4 (Fabric, Java 25). See the README for installation and migration notes." $PRE
+            --notes "BetterVanilla+ JAR for Minecraft 26.4 (Fabric, Java 25). See the README for installation and migration notes." $PRE

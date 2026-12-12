@@ -1,4 +1,4 @@
-# Builds every BetterVanilla+ JAR (core and all sub-mods) on push and pull request,
+# Builds the BetterVanilla+ JAR on push and pull request,
 # verifies the packaged metadata and uploads the JARs as one CI artifact.
 
 name: build
@@ -30,7 +30,7 @@ jobs:
       - name: make gradle wrapper executable
         run: chmod +x ./gradlew
 
-      - name: build all modules and run tests
+      - name: build the mod and run tests
         run: ./gradlew --no-daemon clean build
 
       - name: verify packaged mod metadata

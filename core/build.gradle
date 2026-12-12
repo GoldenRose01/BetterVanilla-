@@ -6,6 +6,9 @@ dependencies {
 	minecraft "com.mojang:minecraft:${project.minecraft_version}"
 	implementation "net.fabricmc:fabric-loader:${project.loader_version}"
 	implementation "net.fabricmc.fabric-api:fabric-api:${project.fabric_api_version}"
+
+	// ModMenu and Cloth Config are optional: they are compile-time only, for the in-game settings screen.
+	compileOnly fileTree(dir: rootProject.file('external_mod'), include: ['modmenu-*.jar', 'cloth-config-*.jar'])
 }
 
 loom {
@@ -14,6 +17,11 @@ loom {
 			sourceSet sourceSets.main
 		}
 	}
+}
+
+// One mod JAR for the whole pack: BetterVanilla+-<version>-<mc>.jar
+tasks.named('jar') {
+	archiveBaseName = "BetterVanilla+"
 }
 
 test {

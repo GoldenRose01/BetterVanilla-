@@ -1,7 +1,5 @@
-// Root of the BetterVanilla+ monorepo. Each child project builds one Fabric mod JAR:
-//   core/                     -> BetterVanilla+-core-<version>-<mc>.jar
-//   modules/<name>/           -> BetterVanilla+-<name>-<version>-<mc>.jar
-// `./gradlew build` builds every JAR. The root itself produces no JAR.
+// BetterVanilla+ is one Fabric mod. Its only project, core/, builds the single JAR
+// BetterVanilla+-<version>-<mc>.jar. Features are toggled in config/bettervanilla/config.json.
 
 plugins {
 	id 'net.fabricmc.fabric-loom' version "${loom_version}" apply false
@@ -12,8 +10,7 @@ allprojects {
 	version = project.version
 }
 
-// ':modules' is only a folder grouping; the real mods are its children.
-configure(subprojects.findAll { it.path != ':modules' }) {
+configure(subprojects) {
 	apply plugin: 'java-library'
 
 	repositories {

@@ -4,7 +4,7 @@
 > È collocato nella cartella `project_context/` (completamente disaccoppiata dal sistema di build Gradle) per consentire a qualunque assistente o sviluppatore di comprendere immediatamente l'architettura della mod, tutte le feature in stile Vanilla-plus, la configurazione, i comandi, le convenzioni di codice e le istruzioni di build e rilascio.
 
 > **Aggiornamento architettura (2.0.0-alpha.1):** il progetto è un monorepo Gradle. Il core (`core/`) avvia da solo e
-> contiene configurazione e `/gameset`; ogni funzione è un sub-mod in `modules/`. Fonte aggiornata: `README.md` e
+> contiene configurazione e `/gameset`; ogni funzione è un modulo in `core/src/main/java/it/bettervanilla/<modulo>/`, nello stesso JAR. Fonte aggiornata: `README.md` e
 > `docs/FEATURE_STATUS.md`. Le sezioni che seguono descrivono il monolite 1.1.0 e restano come riferimento storico.
 
 ---

@@ -9,20 +9,7 @@ pluginManagement {
 	}
 }
 
-// BetterVanilla+ monorepo: one core mod plus separately installable sub-mods.
+// BetterVanilla+ is a single mod: every feature lives in the core project and is switched on or off in config.
 rootProject.name = 'bettervanilla-plus'
 
 include 'core'
-include 'modules:elevators'
-include 'modules:beacon'
-include 'modules:cauldrons'
-include 'modules:treecut'
-include 'modules:keepinventory'
-include 'modules:villagertrade'
-include 'modules:underwatertorch'
-include 'modules:glisteringmelon'
-include 'modules:trainingdummy'
-include 'modules:sniffer'
-include 'modules:dyes'
-include 'modules:farmtools'
-include 'modules:recipes'

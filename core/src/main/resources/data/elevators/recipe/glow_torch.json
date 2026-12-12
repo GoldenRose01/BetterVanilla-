@@ -1,0 +1,21 @@
+{
+  "fabric:load_conditions": [
+    {
+      "condition": "bettervanilla:feature_enabled",
+      "feature": "glow_torch"
+    }
+  ],
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "X",
+    "#"
+  ],
+  "key": {
+    "X": "minecraft:glow_ink_sac",
+    "#": "minecraft:stick"
+  },
+  "result": {
+    "id": "elevators:glow_torch",
+    "count": 4
+  }
+}
