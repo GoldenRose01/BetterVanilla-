@@ -2,7 +2,7 @@
 
 भाषाएँ: [Italiano](Home.md) | [English](en-Home.md) | [Español](es-Home.md) | [简体中文](zh-Home.md) | [हिन्दी](hi-Home.md) | [العربية](ar-Home.md) | [Português](pt-Home.md) | [বাংলা](bn-Home.md) | [Русский](ru-Home.md) | [اردو](ur-Home.md)
 
-**BetterVanilla+ 2.0.0-alpha.1 | Minecraft 26.4 | Fabric | Java 25**
+**BetterVanilla+ 2.0.0-rc.1 | Minecraft 26.4 | Fabric | Java 25**
 
 BetterVanilla+ अब एक **core** और अलग-अलग sub-mods में बँटा है। core साझा कॉन्फ़िगरेशन और `/gameset` कमांड देता है। हर सुविधा एक sub-mod है: केवल वही इंस्टॉल करें जो चाहिए।
 

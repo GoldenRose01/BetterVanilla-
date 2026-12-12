@@ -19,7 +19,7 @@ O core declara `breaks: elevators`. Se `mods` contiver o JAR 1.1.0 e o core, o F
 
 1. Feche o jogo ou o servidor e faça backup da pasta do mundo e de `config/`.
 2. Remova `BetterVanilla+-1.1.0-26.3.jar` (ou o JAR da snapshot 26.4) de `mods/`.
-3. Instale a Fabric API e o **core** (`BetterVanilla+-core-2.0.0-alpha.1-26.4.jar`).
+3. Instale a Fabric API e o **core** (`BetterVanilla+-core-2.0.0-rc.1-26.4.jar`).
 4. Instale os sub-mods de que o mundo precisa. **Para abrir um mundo com blocos de elevadores, instale o sub-mod `elevators`**; sem ele esses blocos ficam ausentes.
 5. Da mesma forma, um mundo com tochas, melões reluzentes ou bonecos de treino (quando ativados) precisa do sub-mod correspondente.
 6. Inicie o jogo e verifique no log se há erros de registro.

@@ -2,7 +2,7 @@
 
 语言：[Italiano](Home.md) | [English](en-Home.md) | [Español](es-Home.md) | [简体中文](zh-Home.md) | [हिन्दी](hi-Home.md) | [العربية](ar-Home.md) | [Português](pt-Home.md) | [বাংলা](bn-Home.md) | [Русский](ru-Home.md) | [اردو](ur-Home.md)
 
-**BetterVanilla+ 2.0.0-alpha.1 | Minecraft 26.4 | Fabric | Java 25**
+**BetterVanilla+ 2.0.0-rc.1 | Minecraft 26.4 | Fabric | Java 25**
 
 BetterVanilla+ 分为一个**核心（core）**和多个独立的子模组（sub-mod）。核心提供共享配置和 `/gameset` 命令。每个功能都是一个子模组，只安装你需要的即可。
 

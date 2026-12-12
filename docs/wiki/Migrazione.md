@@ -24,7 +24,7 @@ mostra un messaggio di incompatibilità. Rimuovi il JAR 1.1.0 prima di installar
 
 1. Chiudi il gioco o il server e fai una copia di backup della cartella del mondo e di `config/`.
 2. Rimuovi `BetterVanilla+-1.1.0-26.3.jar` (o `26.4-snapshot`) da `mods/`.
-3. Installa Fabric API e il **core** (`BetterVanilla+-core-2.0.0-alpha.1-26.4.jar`).
+3. Installa Fabric API e il **core** (`BetterVanilla+-core-2.0.0-rc.1-26.4.jar`).
 4. Installa i sub-mod che servono al mondo. **Per aprire un mondo che contiene blocchi degli ascensori, installa il sub-mod
    `elevators`**: senza di esso quei blocchi risulterebbero mancanti.
 5. Analogamente, per un mondo con le torce, i meloni luccicanti o i manichini (quando attivi) serve il rispettivo sub-mod.

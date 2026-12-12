@@ -2,7 +2,7 @@
 
 اللغات: [Italiano](Home.md) | [English](en-Home.md) | [Español](es-Home.md) | [简体中文](zh-Home.md) | [हिन्दी](hi-Home.md) | [العربية](ar-Home.md) | [Português](pt-Home.md) | [বাংলা](bn-Home.md) | [Русский](ru-Home.md) | [اردو](ur-Home.md)
 
-**BetterVanilla+ 2.0.0-alpha.1 | Minecraft 26.4 | Fabric | Java 25**
+**BetterVanilla+ 2.0.0-rc.1 | Minecraft 26.4 | Fabric | Java 25**
 
 أصبح BetterVanilla+ مقسّمًا إلى **core** وإضافات فرعية (sub-mods) منفصلة. يوفّر core الإعدادات المشتركة وأمر `/gameset`. كل ميزة إضافة فرعية مستقلة: ثبّت ما تحتاجه فقط.
 
