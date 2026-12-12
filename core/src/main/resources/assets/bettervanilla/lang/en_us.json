@@ -3,5 +3,8 @@
   "item.bettervanilla.aqua_dye": "Aqua Dye",
   "item.bettervanilla.indigo_dye": "Indigo Dye",
   "item.bettervanilla.maroon_dye": "Maroon Dye",
-  "item.bettervanilla.wooden_sickle": "Wooden Sickle"
+  "item.bettervanilla.wooden_sickle": "Wooden Sickle",
+  "item.bettervanilla.iron_sickle": "Iron Sickle",
+  "item.bettervanilla.diamond_sickle": "Diamond Sickle",
+  "item.bettervanilla.netherite_sickle": "Netherite Sickle"
 }

@@ -3,5 +3,8 @@
   "item.bettervanilla.aqua_dye": "Colorante acqua",
   "item.bettervanilla.indigo_dye": "Colorante indaco",
   "item.bettervanilla.maroon_dye": "Colorante marrone rossiccio",
-  "item.bettervanilla.wooden_sickle": "Falce di legno"
+  "item.bettervanilla.wooden_sickle": "Falce di legno",
+  "item.bettervanilla.iron_sickle": "Falce di ferro",
+  "item.bettervanilla.diamond_sickle": "Falce di diamante",
+  "item.bettervanilla.netherite_sickle": "Falce di netherite"
 }

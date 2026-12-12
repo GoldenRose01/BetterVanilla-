@@ -12,9 +12,10 @@ import net.minecraft.core.registries.Registries;
 import net.minecraft.resources.Identifier;
 import net.minecraft.resources.ResourceKey;
 import net.minecraft.world.item.Item;
+import net.minecraft.world.item.component.ItemAttributeModifiers;
 
 /**
- * Wooden sickle from Nekoma's Fixed (N41, wooden material only) with its secondary-hand attack (N07).
+ * Sickles from Nekoma's Fixed (N41, wooden, iron, diamond and netherite) with its secondary-hand attack (N07).
  * The sickle attack works while the farmtools switch is on; the attribute modifiers are always present.
  */
 public final class FarmToolsMod implements ModInitializer {
@@ -28,11 +29,18 @@ public final class FarmToolsMod implements ModInitializer {
         BetterVanillaConfig.register(defaults);
         GameSetCommands.addBranch(FEATURE, () -> FeatureCommands.toggle(FEATURE));
 
-        Identifier id = Identifier.fromNamespaceAndPath(NAMESPACE, "wooden_sickle");
-        Item sickle = Registry.register(BuiltInRegistries.ITEM, id,
+        Item wooden = registerSickle("wooden_sickle", SickleItem.woodenAttributes());
+        Item iron = registerSickle("iron_sickle", SickleItem.attributes(SickleItem.IRON_DAMAGE_BONUS));
+        Item diamond = registerSickle("diamond_sickle", SickleItem.attributes(SickleItem.DIAMOND_DAMAGE_BONUS));
+        Item netherite = registerSickle("netherite_sickle", SickleItem.attributes(SickleItem.NETHERITE_DAMAGE_BONUS));
+        CreativeTabItems.addTo("tools_and_utilities", wooden, iron, diamond, netherite);
+    }
+
+    private static Item registerSickle(String name, ItemAttributeModifiers attributes) {
+        Identifier id = Identifier.fromNamespaceAndPath(NAMESPACE, name);
+        return Registry.register(BuiltInRegistries.ITEM, id,
                 new SickleItem(new SickleItem.Properties()
                         .setId(ResourceKey.create(Registries.ITEM, id))
-                        .attributes(SickleItem.woodenAttributes())));
-        CreativeTabItems.addTo("tools_and_utilities", sickle);
+                        .attributes(attributes)));
     }
 }

@@ -1,0 +1,15 @@
+{
+  "fabric:load_conditions": [
+    {
+      "condition": "bettervanilla:feature_enabled",
+      "feature": "farmtools"
+    }
+  ],
+  "type": "minecraft:smithing_transform",
+  "addition": "minecraft:netherite_ingot",
+  "base": "bettervanilla:diamond_sickle",
+  "result": {
+    "id": "bettervanilla:netherite_sickle"
+  },
+  "template": "minecraft:netherite_upgrade_smithing_template"
+}
