@@ -1,0 +1,9 @@
+{
+	"parent": "block/block",
+	"textures": {
+		"particle": "bettervanilla:block/glistering_melon",
+		"out": "bettervanilla:block/glistering_melon",
+		"in": "bettervanilla:block/glistering_melon_in",
+		"top": "bettervanilla:block/glistering_melon_top"
+	}
+}

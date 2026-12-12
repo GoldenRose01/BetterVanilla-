@@ -2,7 +2,7 @@ package it.bettervanilla.trainingdummy;
 
 import com.google.gson.JsonObject;
 import it.bettervanilla.core.BetterVanillaConfig;
-import it.bettervanilla.core.CreativeTabItems;
+import it.bettervanilla.core.BetterVanillaTab;
 import it.bettervanilla.core.command.FeatureCommands;
 import it.bettervanilla.core.command.GameSetCommands;
 import net.fabricmc.api.ModInitializer;
@@ -40,9 +40,9 @@ public final class TrainingDummyMod implements ModInitializer {
         GameSetCommands.addBranch(FEATURE, () -> FeatureCommands.toggle(FEATURE));
 
         ResourceKey<Item> key = ResourceKey.create(Registries.ITEM,
-                Identifier.fromNamespaceAndPath("elevators", FEATURE));
+                Identifier.fromNamespaceAndPath("bettervanilla", FEATURE));
         item = Registry.register(BuiltInRegistries.ITEM, key, new TrainingDummyItem(new Item.Properties().setId(key)));
-        CreativeTabItems.addTo("functional_blocks", item);
+        BetterVanillaTab.add(item);
 
         UseEntityCallback.EVENT.register((player, level, hand, entity, hit) -> {
             if (!(entity instanceof ArmorStand stand) || !isDummy(stand) || player.isSpectator()) {
@@ -67,7 +67,7 @@ public final class TrainingDummyMod implements ModInitializer {
 
     public static void showDamage(ServerPlayer player, float amount) {
         if (BetterVanillaConfig.enabled(FEATURE)) {
-            player.sendOverlayMessage(Component.translatable("message.elevators.training_dummy.hit",
+            player.sendOverlayMessage(Component.translatable("message.bettervanilla.training_dummy.hit",
                     String.format(Locale.ROOT, "%.1f", amount)));
         }
     }

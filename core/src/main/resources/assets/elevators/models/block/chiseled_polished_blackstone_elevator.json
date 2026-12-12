@@ -1,6 +1,0 @@
-{
-  "parent": "elevators:block/cube_all",
-  "textures": {
-    "all": "elevators:block/chiseled_polished_blackstone"
-  }
-}

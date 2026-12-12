@@ -2,7 +2,7 @@ package it.bettervanilla.glisteringmelon;
 
 import com.google.gson.JsonObject;
 import it.bettervanilla.core.BetterVanillaConfig;
-import it.bettervanilla.core.CreativeTabItems;
+import it.bettervanilla.core.BetterVanillaTab;
 import it.bettervanilla.core.command.FeatureCommands;
 import it.bettervanilla.core.command.GameSetCommands;
 import net.fabricmc.api.ModInitializer;
@@ -22,7 +22,7 @@ import net.minecraft.world.level.block.state.BlockState;
 /** Placeable glistering melon block (melone luccicante piazzabile). */
 public final class GlisteringMelonMod implements ModInitializer {
     public static final String FEATURE = "glistering_melon_block";
-    private static final String NAMESPACE = "elevators";
+    private static final String NAMESPACE = "bettervanilla";
 
     @Override
     public void onInitialize() {
@@ -47,6 +47,6 @@ public final class GlisteringMelonMod implements ModInitializer {
         };
         Registry.register(BuiltInRegistries.ITEM, id, item);
         item.registerBlocks(Item.BY_BLOCK, item);
-        CreativeTabItems.addTo("natural_blocks", item);
+        BetterVanillaTab.add(item);
     }
 }

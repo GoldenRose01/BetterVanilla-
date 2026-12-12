@@ -2,7 +2,7 @@ package it.bettervanilla.dyes;
 
 import com.google.gson.JsonObject;
 import it.bettervanilla.core.BetterVanillaConfig;
-import it.bettervanilla.core.CreativeTabItems;
+import it.bettervanilla.core.BetterVanillaTab;
 import it.bettervanilla.core.command.FeatureCommands;
 import it.bettervanilla.core.command.GameSetCommands;
 import net.fabricmc.api.ModInitializer;
@@ -36,6 +36,6 @@ public final class DyesMod implements ModInitializer {
             dyes[index++] = Registry.register(BuiltInRegistries.ITEM, id,
                     new Item(new Item.Properties().setId(ResourceKey.create(Registries.ITEM, id))));
         }
-        CreativeTabItems.addTo("ingredients", dyes);
+        BetterVanillaTab.add(dyes);
     }
 }

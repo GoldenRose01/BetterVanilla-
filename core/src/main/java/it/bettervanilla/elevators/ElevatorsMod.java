@@ -15,7 +15,6 @@ import net.minecraft.world.InteractionResult;
 import net.minecraft.world.InteractionHand;
 import net.minecraft.world.entity.player.Player;
 import net.minecraft.world.item.BlockItem;
-import net.minecraft.world.item.CreativeModeTab;
 import net.minecraft.world.item.Item;
 import net.minecraft.world.item.ItemStack;
 import net.minecraft.world.level.Level;
@@ -25,6 +24,7 @@ import net.minecraft.world.level.block.state.BlockState;
 import net.minecraft.world.level.block.state.BlockBehaviour;
 import net.minecraft.world.phys.BlockHitResult;
 import it.bettervanilla.core.BetterVanillaConfig;
+import it.bettervanilla.core.BetterVanillaTab;
 import com.google.gson.JsonObject;
 import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;
@@ -36,7 +36,7 @@ import java.util.Set;
 import java.util.WeakHashMap;
 
 public final class ElevatorsMod implements ModInitializer {
-    public static final String MOD_ID = "elevators";
+    public static final String MOD_ID = "bettervanilla";
     public static final Logger LOGGER = LoggerFactory.getLogger(MOD_ID);
     private static final List<Variant> VARIANTS = List.of(
             new Variant("white_wool", Blocks.WOOL.white()),
@@ -71,7 +71,6 @@ public final class ElevatorsMod implements ModInitializer {
     );
     private static final List<Block> ELEVATOR_BLOCKS = registerBlocks();
     private static final Set<Block> ELEVATOR_BLOCK_SET = Set.copyOf(ELEVATOR_BLOCKS);
-    private static final CreativeModeTab ELEVATORS_TAB = registerCreativeTab();
     private static final Map<Player, Long> LAST_USE = new WeakHashMap<>();
 
     private static List<Block> registerBlocks() {
@@ -80,18 +79,6 @@ public final class ElevatorsMod implements ModInitializer {
             blocks.add(registerBlock(variant));
         }
         return List.copyOf(blocks);
-    }
-
-    private static CreativeModeTab registerCreativeTab() {
-        Identifier id = Identifier.fromNamespaceAndPath(MOD_ID, "elevators");
-        ResourceKey<CreativeModeTab> tabKey = ResourceKey.create(Registries.CREATIVE_MODE_TAB, id);
-        CreativeModeTab tab = CreativeModeTab.builder(CreativeModeTab.Row.TOP, 7)
-                .title(Component.translatable("itemGroup.elevators"))
-                .icon(() -> new ItemStack(BuiltInRegistries.ITEM.getValue(
-                        Identifier.fromNamespaceAndPath(MOD_ID, "copper_elevator"))))
-                .displayItems((parameters, output) -> ELEVATOR_BLOCKS.forEach(block -> output.accept(block.asItem())))
-                .build();
-        return Registry.register(BuiltInRegistries.CREATIVE_MODE_TAB, tabKey, tab);
     }
 
     private static Block registerBlock(Variant variant) {
@@ -108,6 +95,7 @@ public final class ElevatorsMod implements ModInitializer {
         Registry.register(BuiltInRegistries.ITEM, itemKey, item);
         // Without this, Block.asItem() returns AIR and the blocks never appear in the creative tab.
         item.registerBlocks(Item.BY_BLOCK, item);
+        BetterVanillaTab.add(item);
         return block;
     }
 
@@ -136,7 +124,7 @@ public final class ElevatorsMod implements ModInitializer {
         int direction = player.isShiftKeyDown() ? -1 : 1;
         BlockPos destination = findDestination(level, source, direction);
         if (destination == null) {
-            serverPlayer.sendOverlayMessage(Component.translatable("message.elevators.no_destination"));
+            serverPlayer.sendOverlayMessage(Component.translatable("message.bettervanilla.no_destination"));
             return InteractionResult.CONSUME;
         }
 
@@ -145,7 +133,7 @@ public final class ElevatorsMod implements ModInitializer {
         double z = destination.getZ() + 0.5;
         if (!level.getBlockState(destination.above()).getCollisionShape(level, destination.above()).isEmpty()
                 || !level.getBlockState(destination.above(2)).getCollisionShape(level, destination.above(2)).isEmpty()) {
-            serverPlayer.sendOverlayMessage(Component.translatable("message.elevators.blocked_destination"));
+            serverPlayer.sendOverlayMessage(Component.translatable("message.bettervanilla.blocked_destination"));
             return InteractionResult.CONSUME;
         }
 

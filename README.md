@@ -11,7 +11,7 @@ BetterVanilla+ is one Fabric mod. Every feature is a module inside the same JAR 
 ```
 core/src/main/java/it/bettervanilla/
   core/                    shared config, /gameset root, feature conditions
-  elevators/               elevator blocks (namespace elevators:*)
+  elevators/               elevator blocks (namespace bettervanilla:*)
   beacon/                  golden apple on a level 4 regeneration beacon
   cauldrons/               dirt → mud, concrete powder → concrete in water cauldrons
   treecut/                 sneak-chop trees; /gameset treecut

@@ -2,7 +2,7 @@ package it.bettervanilla.farmtools;
 
 import com.google.gson.JsonObject;
 import it.bettervanilla.core.BetterVanillaConfig;
-import it.bettervanilla.core.CreativeTabItems;
+import it.bettervanilla.core.BetterVanillaTab;
 import it.bettervanilla.core.command.FeatureCommands;
 import it.bettervanilla.core.command.GameSetCommands;
 import net.fabricmc.api.ModInitializer;
@@ -33,6 +33,6 @@ public final class FarmToolsMod implements ModInitializer {
                 new SickleItem(new SickleItem.Properties()
                         .setId(ResourceKey.create(Registries.ITEM, id))
                         .attributes(SickleItem.woodenAttributes())));
-        CreativeTabItems.addTo("tools_and_utilities", sickle);
+        BetterVanillaTab.add(sickle);
     }
 }

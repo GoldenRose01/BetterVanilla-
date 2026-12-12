@@ -2,7 +2,7 @@ package it.bettervanilla.underwatertorch;
 
 import com.google.gson.JsonObject;
 import it.bettervanilla.core.BetterVanillaConfig;
-import it.bettervanilla.core.CreativeTabItems;
+import it.bettervanilla.core.BetterVanillaTab;
 import it.bettervanilla.core.command.FeatureCommands;
 import it.bettervanilla.core.command.GameSetCommands;
 import net.fabricmc.api.ModInitializer;
@@ -38,7 +38,7 @@ import net.minecraft.world.level.material.Fluids;
 /** Waterproof glow torch (torcia subacquea). Stays lit under water; crafted from glow ink sac and stick. */
 public final class UnderwaterTorchMod implements ModInitializer {
     public static final String FEATURE = "glow_torch";
-    private static final String NAMESPACE = "elevators";
+    private static final String NAMESPACE = "bettervanilla";
     private static final BooleanProperty WATERLOGGED = BlockStateProperties.WATERLOGGED;
 
     @Override
@@ -58,7 +58,7 @@ public final class UnderwaterTorchMod implements ModInitializer {
                         ? null : super.getPlacementState(context);
             }
         });
-        CreativeTabItems.addTo("functional_blocks", torch.asItem());
+        BetterVanillaTab.add(torch.asItem());
     }
 
     private static BlockBehaviour.Properties torchProperties(String name, Block base) {

@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "waterlogged=false": {
+      "model": "bettervanilla:block/glow_torch_off"
+    },
+    "waterlogged=true": {
+      "model": "bettervanilla:block/glow_torch"
+    }
+  }
+}

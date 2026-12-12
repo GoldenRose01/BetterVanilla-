@@ -1,0 +1,7 @@
+{
+  "parent": "bettervanilla:block/cube_top",
+  "textures": {
+    "side": "bettervanilla:block/chiseled_quartz_block",
+    "top": "bettervanilla:block/chiseled_quartz_block_top"
+  }
+}

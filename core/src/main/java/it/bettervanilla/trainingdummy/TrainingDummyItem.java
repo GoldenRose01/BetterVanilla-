@@ -30,7 +30,7 @@ public final class TrainingDummyItem extends Item {
         stand.snapTo(stand.position(), player.getYRot() + 180.0F, 0.0F);
         stand.setShowArms(true);
         stand.setNoBasePlate(true);
-        stand.setCustomName(Component.translatable("item.elevators.training_dummy"));
+        stand.setCustomName(Component.translatable("item.bettervanilla.training_dummy"));
         stand.addTag(TrainingDummyMod.TAG);
         if (!level.noCollision(stand) || !level.addFreshEntity(stand)) {
             return InteractionResult.FAIL;
