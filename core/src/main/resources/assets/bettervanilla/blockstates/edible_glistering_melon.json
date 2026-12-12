@@ -1,0 +1,68 @@
+{
+  "multipart": [
+    {
+      "when": {
+        "corner_0": "true"
+      },
+      "apply": {
+        "model": "bettervanilla:block/edible_glistering_melon_corner_0"
+      }
+    },
+    {
+      "when": {
+        "corner_1": "true"
+      },
+      "apply": {
+        "model": "bettervanilla:block/edible_glistering_melon_corner_1"
+      }
+    },
+    {
+      "when": {
+        "corner_2": "true"
+      },
+      "apply": {
+        "model": "bettervanilla:block/edible_glistering_melon_corner_2"
+      }
+    },
+    {
+      "when": {
+        "corner_3": "true"
+      },
+      "apply": {
+        "model": "bettervanilla:block/edible_glistering_melon_corner_3"
+      }
+    },
+    {
+      "when": {
+        "corner_4": "true"
+      },
+      "apply": {
+        "model": "bettervanilla:block/edible_glistering_melon_corner_4"
+      }
+    },
+    {
+      "when": {
+        "corner_5": "true"
+      },
+      "apply": {
+        "model": "bettervanilla:block/edible_glistering_melon_corner_5"
+      }
+    },
+    {
+      "when": {
+        "corner_6": "true"
+      },
+      "apply": {
+        "model": "bettervanilla:block/edible_glistering_melon_corner_6"
+      }
+    },
+    {
+      "when": {
+        "corner_7": "true"
+      },
+      "apply": {
+        "model": "bettervanilla:block/edible_glistering_melon_corner_7"
+      }
+    }
+  ]
+}
