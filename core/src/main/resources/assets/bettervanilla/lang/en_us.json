@@ -76,5 +76,7 @@
   "itemGroup.bettervanilla": "BetterVanilla+",
   "item.bettervanilla.iron_sickle": "Iron Sickle",
   "item.bettervanilla.diamond_sickle": "Diamond Sickle",
-  "item.bettervanilla.netherite_sickle": "Netherite Sickle"
+  "item.bettervanilla.netherite_sickle": "Netherite Sickle",
+  "block.bettervanilla.edible_melon": "Edible Melon",
+  "block.bettervanilla.edible_glistering_melon": "Edible Glistering Melon"
 }
