@@ -3,7 +3,7 @@ package it.bettervanilla.easyanvils;
 import com.google.gson.JsonObject;
 import it.bettervanilla.core.BetterVanillaConfig;
 import it.bettervanilla.core.BetterVanillaCore;
-import it.bettervanilla.core.CreativeTabItems;
+import it.bettervanilla.core.BetterVanillaTab;
 import net.fabricmc.api.ModInitializer;
 import net.fabricmc.fabric.api.event.player.UseBlockCallback;
 import net.minecraft.ChatFormatting;
@@ -111,8 +111,9 @@ public final class EasyAnvilsMod implements ModInitializer {
         BetterVanillaConfig.register(defaults);
 
         UseBlockCallback.EVENT.register(EasyAnvilsMod::onUseBlock);
-        CreativeTabItems.addTo("functional_blocks",
-                STORED_ANVIL.asItem(), STORED_CHIPPED_ANVIL.asItem(), STORED_DAMAGED_ANVIL.asItem());
+        BetterVanillaTab.add(STORED_ANVIL.asItem());
+        BetterVanillaTab.add(STORED_CHIPPED_ANVIL.asItem());
+        BetterVanillaTab.add(STORED_DAMAGED_ANVIL.asItem());
         LOGGER.info("Easy anvils initialized");
     }
 

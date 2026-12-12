@@ -2,7 +2,7 @@ package it.bettervanilla.melon;
 
 import com.google.gson.JsonObject;
 import it.bettervanilla.core.BetterVanillaConfig;
-import it.bettervanilla.core.CreativeTabItems;
+import it.bettervanilla.core.BetterVanillaTab;
 import it.bettervanilla.core.command.FeatureCommands;
 import it.bettervanilla.core.command.GameSetCommands;
 import net.fabricmc.api.ModInitializer;
@@ -56,6 +56,6 @@ public final class MelonMod implements ModInitializer {
         };
         Registry.register(BuiltInRegistries.ITEM, id, item);
         item.registerBlocks(Item.BY_BLOCK, item);
-        CreativeTabItems.addTo("natural_blocks", item);
+        BetterVanillaTab.add(item);
     }
 }
