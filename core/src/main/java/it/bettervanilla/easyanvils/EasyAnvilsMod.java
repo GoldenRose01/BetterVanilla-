@@ -63,7 +63,7 @@ public final class EasyAnvilsMod implements ModInitializer {
     private static final StoredAnvilBlock STORED_DAMAGED_ANVIL = registerStored("stored_damaged_anvil", Blocks.DAMAGED_ANVIL);
     public static final BlockEntityType<StoredAnvilBlockEntity> STORED_ANVIL_ENTITY = registerBlockEntity();
 
-    private EasyAnvilsMod() {}
+    public EasyAnvilsMod() {}
 
     private static StoredAnvilBlock registerStored(String name, Block source) {
         Identifier id = Identifier.fromNamespaceAndPath(BetterVanillaCore.MOD_ID, name);
