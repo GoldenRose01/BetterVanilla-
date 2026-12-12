@@ -3,5 +3,8 @@
   "item.bettervanilla.aqua_dye": "Colorante acqua",
   "item.bettervanilla.indigo_dye": "Colorante indaco",
   "item.bettervanilla.maroon_dye": "Colorante marrone rossiccio",
-  "item.bettervanilla.wooden_sickle": "Falce di legno"
+  "item.bettervanilla.wooden_sickle": "Falce di legno",
+  "block.bettervanilla.stored_anvil": "Incudine con deposito",
+  "block.bettervanilla.stored_chipped_anvil": "Incudine scheggiata con deposito",
+  "block.bettervanilla.stored_damaged_anvil": "Incudine danneggiata con deposito"
 }

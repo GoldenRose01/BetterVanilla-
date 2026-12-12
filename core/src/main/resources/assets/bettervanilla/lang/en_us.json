@@ -3,5 +3,8 @@
   "item.bettervanilla.aqua_dye": "Aqua Dye",
   "item.bettervanilla.indigo_dye": "Indigo Dye",
   "item.bettervanilla.maroon_dye": "Maroon Dye",
-  "item.bettervanilla.wooden_sickle": "Wooden Sickle"
+  "item.bettervanilla.wooden_sickle": "Wooden Sickle",
+  "block.bettervanilla.stored_anvil": "Anvil with Storage",
+  "block.bettervanilla.stored_chipped_anvil": "Chipped Anvil with Storage",
+  "block.bettervanilla.stored_damaged_anvil": "Damaged Anvil with Storage"
 }
