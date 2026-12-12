@@ -12,6 +12,7 @@
   "environment": "*",
   "entrypoints": {
     "main": [
+      "it.bettervanilla.core.BetterVanillaCore",
       "it.bettervanilla.beacon.BeaconMod",
       "it.bettervanilla.cauldrons.CauldronMod",
       "it.bettervanilla.dyes.DyesMod",

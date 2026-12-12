@@ -55,6 +55,8 @@ def main():
             for pkg in FEATURE_PACKAGES:
                 if not any(n.startswith(f"it/bettervanilla/{pkg}/") and n.endswith(".class") for n in names):
                     failures.append(f"{name}: feature package '{pkg}' missing")
+            if "it.bettervanilla.core.BetterVanillaCore" not in meta.get("entrypoints", {}).get("main", []):
+                failures.append(f"{name}: core entrypoint BetterVanillaCore missing")
             for mixin in meta.get("mixins", []):
                 if mixin not in names:
                     failures.append(f"{name}: mixin config {mixin} missing")
