@@ -67,6 +67,10 @@
   "block.bettervanilla.glistering_melon_block": "Blocco di melone luccicante",
   "item.bettervanilla.training_dummy": "Manichino da allenamento",
   "message.bettervanilla.training_dummy.hit": "Colpo: %s danni",
+  "message.bettervanilla.training_dummy.weapon": "Arma: %s",
+  "message.bettervanilla.training_dummy.crit": "Critico",
+  "message.bettervanilla.training_dummy.armour": "Armatura assorbita %s",
+  "message.bettervanilla.training_dummy.smite": "Punizione +%s",
   "block.bettervanilla.glow_torch": "Torcia luminosa",
   "block.bettervanilla.wall_glow_torch": "Torcia luminosa",
   "itemGroup.bettervanilla": "BetterVanilla+"

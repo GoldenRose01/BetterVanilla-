@@ -28,7 +28,8 @@
       "it.bettervanilla.villagertrade.VillagerTradeMod"
     ],
     "client": [
-      "it.bettervanilla.elevators.ElevatorsClient"
+      "it.bettervanilla.elevators.ElevatorsClient",
+      "it.bettervanilla.trainingdummy.client.TrainingDummyClient"
     ],
     "modmenu": [
       "it.bettervanilla.treecut.client.BetterVanillaModMenuIntegration"
@@ -42,7 +43,11 @@
     "bettervanilla_keepinventory.mixins.json",
     "bettervanilla_recipes.mixins.json",
     "bettervanilla_sniffer.mixins.json",
-    "bettervanilla_trainingdummy.mixins.json"
+    "bettervanilla_trainingdummy.mixins.json",
+    {
+      "config": "bettervanilla_trainingdummy_client.mixins.json",
+      "environment": "client"
+    }
   ],
   "depends": {
     "fabricloader": ">=${loader_version}",

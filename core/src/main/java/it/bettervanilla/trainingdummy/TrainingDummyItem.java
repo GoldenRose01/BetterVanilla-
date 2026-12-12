@@ -1,16 +1,19 @@
 package it.bettervanilla.trainingdummy;
 
-import it.bettervanilla.core.BetterVanillaConfig;
+import net.minecraft.core.Direction;
 import net.minecraft.server.level.ServerLevel;
-import net.minecraft.server.level.ServerPlayer;
-import net.minecraft.core.BlockPos;
-import net.minecraft.network.chat.Component;
+import net.minecraft.sounds.SoundEvents;
+import net.minecraft.sounds.SoundSource;
+import net.minecraft.util.Mth;
 import net.minecraft.world.InteractionResult;
-import net.minecraft.world.entity.decoration.ArmorStand;
+import net.minecraft.world.entity.player.Player;
 import net.minecraft.world.item.Item;
+import net.minecraft.world.item.context.BlockPlaceContext;
 import net.minecraft.world.item.context.UseOnContext;
+import net.minecraft.world.level.gameevent.GameEvent;
+import net.minecraft.world.phys.Vec3;
 
-/** The training dummy item: places a tagged armor stand that records the damage it receives. */
+/** The training dummy item: places a {@link TrainingDummyEntity} on the clicked face. */
 public final class TrainingDummyItem extends Item {
     public TrainingDummyItem(Properties properties) {
         super(properties);
@@ -21,20 +24,25 @@ public final class TrainingDummyItem extends Item {
         if (!(context.getLevel() instanceof ServerLevel level)) {
             return InteractionResult.SUCCESS;
         }
-        if (!BetterVanillaConfig.enabled(TrainingDummyMod.FEATURE)
-                || !(context.getPlayer() instanceof ServerPlayer player) || player.isSpectator()) {
+        Player player = context.getPlayer();
+        if (!TrainingDummyMod.enabled() || player == null || player.isSpectator()
+                || context.getClickedFace() == Direction.DOWN) {
             return InteractionResult.FAIL;
         }
-        BlockPos pos = context.getClickedPos().relative(context.getClickedFace());
-        ArmorStand stand = new ArmorStand(level, pos.getX() + 0.5, pos.getY(), pos.getZ() + 0.5);
-        stand.snapTo(stand.position(), player.getYRot() + 180.0F, 0.0F);
-        stand.setShowArms(true);
-        stand.setNoBasePlate(true);
-        stand.setCustomName(Component.translatable("item.bettervanilla.training_dummy"));
-        stand.addTag(TrainingDummyMod.TAG);
-        if (!level.noCollision(stand) || !level.addFreshEntity(stand)) {
+        BlockPlaceContext placeContext = new BlockPlaceContext(context);
+        if (!placeContext.canPlace()) {
             return InteractionResult.FAIL;
         }
+        Vec3 at = Vec3.atBottomCenterOf(placeContext.getClickedPos());
+        TrainingDummyEntity dummy = new TrainingDummyEntity(TrainingDummyMod.entityType(), level);
+        dummy.snapTo(at.x, at.y, at.z, Mth.wrapDegrees(context.getRotation()) + 180.0F, 0.0F);
+        if (!level.noCollision(dummy, dummy.getBoundingBox())
+                || !level.getEntities(dummy, dummy.getBoundingBox()).isEmpty()) {
+            return InteractionResult.FAIL;
+        }
+        level.addFreshEntity(dummy);
+        level.playSound(null, at.x, at.y, at.z, SoundEvents.ARMOR_STAND_PLACE, SoundSource.BLOCKS, 0.75F, 0.8F);
+        dummy.gameEvent(GameEvent.ENTITY_PLACE, player);
         context.getItemInHand().consume(1, player);
         return InteractionResult.SUCCESS;
     }
