@@ -1,0 +1,15 @@
+{
+  "parent": "minecraft:block/white_concrete",
+  "textures": {
+    "all": "bettervanilla:block/crimson_concrete",
+    "wool": "bettervanilla:block/crimson_concrete",
+    "pattern": "bettervanilla:block/crimson_concrete",
+    "top": "bettervanilla:block/crimson_concrete",
+    "side": "bettervanilla:block/crimson_concrete",
+    "bottom": "bettervanilla:block/crimson_concrete",
+    "end": "bettervanilla:block/crimson_concrete",
+    "particle": "bettervanilla:block/crimson_concrete",
+    "wall": "bettervanilla:block/crimson_concrete",
+    "texture": "bettervanilla:block/crimson_concrete"
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "parent": "minecraft:block/brick_wall_post",
+  "textures": {
+    "all": "bettervanilla:block/crimson_bricks",
+    "wool": "bettervanilla:block/crimson_bricks",
+    "pattern": "bettervanilla:block/crimson_bricks",
+    "top": "bettervanilla:block/crimson_bricks",
+    "side": "bettervanilla:block/crimson_bricks",
+    "bottom": "bettervanilla:block/crimson_bricks",
+    "end": "bettervanilla:block/crimson_bricks",
+    "particle": "bettervanilla:block/crimson_bricks",
+    "wall": "bettervanilla:block/crimson_bricks",
+    "texture": "bettervanilla:block/crimson_bricks"
+  }
+}

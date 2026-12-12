@@ -1,0 +1,15 @@
+{
+  "parent": "minecraft:block/white_wool",
+  "textures": {
+    "all": "bettervanilla:block/aqua_wool",
+    "wool": "bettervanilla:block/aqua_wool",
+    "pattern": "bettervanilla:block/aqua_wool",
+    "top": "bettervanilla:block/aqua_wool",
+    "side": "bettervanilla:block/aqua_wool",
+    "bottom": "bettervanilla:block/aqua_wool",
+    "end": "bettervanilla:block/aqua_wool",
+    "particle": "bettervanilla:block/aqua_wool",
+    "wall": "bettervanilla:block/aqua_wool",
+    "texture": "bettervanilla:block/aqua_wool"
+  }
+}

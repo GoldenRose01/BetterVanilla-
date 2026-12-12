@@ -14,9 +14,8 @@ import net.minecraft.resources.ResourceKey;
 import net.minecraft.world.item.Item;
 
 /**
- * Four additional dyes from Nekoma's Fixed (N61): amber, aqua, indigo and crimson.
- * The items are always registered; crafting is gated by the "dyes" switch, so with the switch off
- * the dyes cannot be obtained, while already saved items remain readable.
+ * Four additional dyes from Nekoma's Fixed: amber, aqua, crimson and indigo. Crimson was called maroon in Nekoma's.
+ * Items are always registered; crafting, placement and painting are gated by the "dyes" switch.
  */
 public final class DyesMod implements ModInitializer {
     public static final String FEATURE = "dyes";
@@ -29,13 +28,23 @@ public final class DyesMod implements ModInitializer {
         BetterVanillaConfig.register(defaults);
         GameSetCommands.addBranch(FEATURE, () -> FeatureCommands.toggle(FEATURE));
 
-        Item[] dyes = new Item[4];
-        int index = 0;
-        for (String color : new String[] {"amber", "aqua", "indigo", "crimson"}) {
-            Identifier id = Identifier.fromNamespaceAndPath(NAMESPACE, color + "_dye");
-            dyes[index++] = Registry.register(BuiltInRegistries.ITEM, id,
+        Item[] dyes = new Item[DyedBlocks.COLORS.length];
+        for (int i = 0; i < DyedBlocks.COLORS.length; i++) {
+            Identifier id = Identifier.fromNamespaceAndPath(NAMESPACE, DyedBlocks.COLORS[i] + "_dye");
+            dyes[i] = Registry.register(BuiltInRegistries.ITEM, id,
                     new Item(new Item.Properties().setId(ResourceKey.create(Registries.ITEM, id))));
         }
         CreativeTabItems.addTo("ingredients", dyes);
+
+        DyedBlocks.register();
+
+        for (int i = 0; i < DyedBlocks.COLORS.length; i++) {
+            int color = i;
+            Identifier id = Identifier.fromNamespaceAndPath(NAMESPACE, DyedBlocks.COLORS[i] + "_dyed_brush");
+            DyedBrushItem brush = Registry.register(BuiltInRegistries.ITEM, id,
+                    new DyedBrushItem(color, new Item.Properties().setId(ResourceKey.create(Registries.ITEM, id))
+                            .stacksTo(1)));
+            CreativeTabItems.addTo("tools_and_utilities", brush);
+        }
     }
 }

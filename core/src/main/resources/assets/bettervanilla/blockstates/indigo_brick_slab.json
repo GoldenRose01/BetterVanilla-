@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "type=bottom": {
+      "model": "bettervanilla:block/indigo_brick_slab"
+    },
+    "type=double": {
+      "model": "bettervanilla:block/indigo_bricks"
+    },
+    "type=top": {
+      "model": "bettervanilla:block/indigo_brick_slab_top"
+    }
+  }
+}

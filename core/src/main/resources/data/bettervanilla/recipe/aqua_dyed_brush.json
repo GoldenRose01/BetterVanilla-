@@ -1,0 +1,18 @@
+{
+  "fabric:load_conditions": [
+    {
+      "condition": "bettervanilla:feature_enabled",
+      "feature": "dyes"
+    }
+  ],
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "bettervanilla:aqua_dye",
+    "minecraft:brush"
+  ],
+  "result": {
+    "id": "bettervanilla:aqua_dyed_brush",
+    "count": 1
+  }
+}

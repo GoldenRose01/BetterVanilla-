@@ -1,0 +1,15 @@
+{
+  "parent": "minecraft:block/white_wool",
+  "textures": {
+    "all": "bettervanilla:block/crimson_wool",
+    "wool": "bettervanilla:block/crimson_wool",
+    "pattern": "bettervanilla:block/crimson_wool",
+    "top": "bettervanilla:block/crimson_wool",
+    "side": "bettervanilla:block/crimson_wool",
+    "bottom": "bettervanilla:block/crimson_wool",
+    "end": "bettervanilla:block/crimson_wool",
+    "particle": "bettervanilla:block/crimson_wool",
+    "wall": "bettervanilla:block/crimson_wool",
+    "texture": "bettervanilla:block/crimson_wool"
+  }
+}

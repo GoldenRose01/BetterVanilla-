@@ -1,0 +1,15 @@
+{
+  "parent": "minecraft:block/white_stained_glass",
+  "textures": {
+    "all": "bettervanilla:block/aqua_stained_glass",
+    "wool": "bettervanilla:block/aqua_stained_glass",
+    "pattern": "bettervanilla:block/aqua_stained_glass",
+    "top": "bettervanilla:block/aqua_stained_glass",
+    "side": "bettervanilla:block/aqua_stained_glass",
+    "bottom": "bettervanilla:block/aqua_stained_glass",
+    "end": "bettervanilla:block/aqua_stained_glass",
+    "particle": "bettervanilla:block/aqua_stained_glass",
+    "wall": "bettervanilla:block/aqua_stained_glass",
+    "texture": "bettervanilla:block/aqua_stained_glass"
+  }
+}

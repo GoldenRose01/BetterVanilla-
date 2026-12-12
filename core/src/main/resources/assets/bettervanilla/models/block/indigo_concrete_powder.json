@@ -1,0 +1,15 @@
+{
+  "parent": "minecraft:block/white_concrete_powder",
+  "textures": {
+    "all": "bettervanilla:block/indigo_concrete_powder",
+    "wool": "bettervanilla:block/indigo_concrete_powder",
+    "pattern": "bettervanilla:block/indigo_concrete_powder",
+    "top": "bettervanilla:block/indigo_concrete_powder",
+    "side": "bettervanilla:block/indigo_concrete_powder",
+    "bottom": "bettervanilla:block/indigo_concrete_powder",
+    "end": "bettervanilla:block/indigo_concrete_powder",
+    "particle": "bettervanilla:block/indigo_concrete_powder",
+    "wall": "bettervanilla:block/indigo_concrete_powder",
+    "texture": "bettervanilla:block/indigo_concrete_powder"
+  }
+}
