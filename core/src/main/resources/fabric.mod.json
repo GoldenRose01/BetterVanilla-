@@ -16,6 +16,7 @@
       "it.bettervanilla.beacon.BeaconMod",
       "it.bettervanilla.cauldrons.CauldronMod",
       "it.bettervanilla.dyes.DyesMod",
+      "it.bettervanilla.easyanvils.EasyAnvilsMod",
       "it.bettervanilla.elevators.ElevatorsMod",
       "it.bettervanilla.farmtools.FarmToolsMod",
       "it.bettervanilla.glisteringmelon.GlisteringMelonMod",
@@ -39,6 +40,7 @@
   "mixins": [
     "bettervanilla_beacon.mixins.json",
     "bettervanilla_cauldrons.mixins.json",
+    "bettervanilla_easyanvils.mixins.json",
     "bettervanilla_elevators.mixins.json",
     "bettervanilla_farmtools.mixins.json",
     "bettervanilla_keepinventory.mixins.json",

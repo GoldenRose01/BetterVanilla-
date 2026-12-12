@@ -102,5 +102,8 @@
   "bettervanilla.feature.spawnProtectionRadius.tooltip": "Radius in blocks around an elevator where mobs do not spawn naturally.",
   "bettervanilla.feature.treeMaxLogs.tooltip": "Maximum number of logs removed in one tree cut. Applies when tree cutting is on.",
   "bettervanilla.feature.treeMaxLeaves.tooltip": "Maximum number of leaves removed with one tree cut. Applies when tree cutting is on.",
-  "bettervanilla.feature.treecut.tooltip": "Sets what happens when you sneak and break a tree's log: off, fell (the whole tree is cut) or chop. Applies immediately."
+  "bettervanilla.feature.treecut.tooltip": "Sets what happens when you sneak and break a tree's log: off, fell (the whole tree is cut) or chop. Applies immediately.",
+  "block.bettervanilla.stored_anvil": "Anvil with Storage",
+  "block.bettervanilla.stored_chipped_anvil": "Chipped Anvil with Storage",
+  "block.bettervanilla.stored_damaged_anvil": "Damaged Anvil with Storage"
 }

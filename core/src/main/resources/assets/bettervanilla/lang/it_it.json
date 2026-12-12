@@ -100,5 +100,8 @@
   "bettervanilla.feature.spawnProtectionRadius.tooltip": "Raggio in blocchi attorno a un ascensore in cui i mob non nascono naturalmente.",
   "bettervanilla.feature.treeMaxLogs.tooltip": "Numero massimo di tronchi rimossi con un solo taglio d'albero. Vale quando il taglio albero è attivo.",
   "bettervanilla.feature.treeMaxLeaves.tooltip": "Numero massimo di foglie rimosse con un solo taglio d'albero. Vale quando il taglio albero è attivo.",
-  "bettervanilla.feature.treecut.tooltip": "Imposta cosa succede quando ti accovacci e rompi il tronco di un albero: disattivato, abbatti (tutto l'albero) o taglia. Vale subito."
+  "bettervanilla.feature.treecut.tooltip": "Imposta cosa succede quando ti accovacci e rompi il tronco di un albero: disattivato, abbatti (tutto l'albero) o taglia. Vale subito.",
+  "block.bettervanilla.stored_anvil": "Incudine con deposito",
+  "block.bettervanilla.stored_chipped_anvil": "Incudine scheggiata con deposito",
+  "block.bettervanilla.stored_damaged_anvil": "Incudine danneggiata con deposito"
 }
