@@ -19,7 +19,7 @@ core `breaks: elevators` ঘোষণা করে। `mods`-এ 1.1.0 JAR ও c
 
 1. গেম বা সার্ভার বন্ধ করে ওয়ার্ল্ড ফোল্ডার ও `config/`-এর ব্যাকআপ নিন।
 2. `mods/` থেকে `BetterVanilla+-1.1.0-26.3.jar` (বা 26.4 snapshot JAR) সরান।
-3. Fabric API ও **core** (`BetterVanilla+-core-2.0.0-alpha.1-26.4.jar`) ইনস্টল করুন।
+3. Fabric API ও **core** (`BetterVanilla+-core-2.0.0-rc.1-26.4.jar`) ইনস্টল করুন।
 4. ওয়ার্ল্ডের জন্য প্রয়োজনীয় sub-mod ইনস্টল করুন। **elevator ব্লক আছে এমন ওয়ার্ল্ড খুলতে `elevators` sub-mod ইনস্টল করুন**; না হলে সেই ব্লকগুলো অনুপস্থিত দেখাবে।
 5. একইভাবে, glow torch, glistering melon বা training dummy থাকা ওয়ার্ল্ডের (সক্রিয় থাকলে) জন্য সংশ্লিষ্ট sub-mod লাগবে।
 6. গেম চালু করে লগে registry ত্রুটি আছে কিনা দেখুন।

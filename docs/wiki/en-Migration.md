@@ -19,7 +19,7 @@ The core declares `breaks: elevators`. If `mods` contains both the 1.1.0 JAR and
 
 1. Close the game or server and back up the world folder and `config/`.
 2. Remove `BetterVanilla+-1.1.0-26.3.jar` (or the 26.4 snapshot JAR) from `mods/`.
-3. Install Fabric API and the **core** (`BetterVanilla+-core-2.0.0-alpha.1-26.4.jar`).
+3. Install Fabric API and the **core** (`BetterVanilla+-core-2.0.0-rc.1-26.4.jar`).
 4. Install the sub-mods the world needs. **To open a world that contains elevator blocks, install the `elevators` sub-mod**; without it those blocks are missing.
 5. In the same way, a world with glow torches, glistering melons or training dummies needs the matching sub-mod, once it is enabled.
 6. Start the game and check the log for registry errors.

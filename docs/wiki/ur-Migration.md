@@ -19,7 +19,7 @@ core `breaks: elevators` کا اعلان کرتا ہے۔ اگر `mods` میں 1.
 
 1. گیم یا سرور بند کریں اور دنیا کے فولڈر اور `config/` کا بیک اپ لیں۔
 2. `mods/` سے `BetterVanilla+-1.1.0-26.3.jar` (یا 26.4 snapshot JAR) ہٹائیں۔
-3. Fabric API اور **core** (`BetterVanilla+-core-2.0.0-alpha.1-26.4.jar`) انسٹال کریں۔
+3. Fabric API اور **core** (`BetterVanilla+-core-2.0.0-rc.1-26.4.jar`) انسٹال کریں۔
 4. دنیا کے لیے درکار sub-mods انسٹال کریں۔ **elevator بلاکس والی دنیا کھولنے کے لیے `elevators` sub-mod انسٹال کریں**؛ ورنہ وہ بلاکس غائب ہوں گے۔
 5. اسی طرح، glow torch، glistering melon یا training dummy والی دنیا کو (فعال ہونے پر) متعلقہ sub-mod درکار ہے۔
 6. گیم شروع کریں اور لاگ میں registry کی خرابیاں چیک کریں۔
