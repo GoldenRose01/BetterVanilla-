@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/cauldron",
+  "textures": {
+    "inside": "bettervanilla:block/slime_cauldron_inner"
+  }
+}

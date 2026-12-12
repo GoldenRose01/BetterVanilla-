@@ -5,5 +5,9 @@
   "item.bettervanilla.crimson_dye": "Crimson Dye",
   "item.bettervanilla.wooden_sickle": "Wooden Sickle",
   "block.bettervanilla.edible_melon": "Edible Melon",
-  "block.bettervanilla.edible_glistering_melon": "Edible Glistering Melon"
+  "block.bettervanilla.edible_glistering_melon": "Edible Glistering Melon",
+  "block.bettervanilla.ice_cauldron": "Ice Cauldron",
+  "block.bettervanilla.honey_cauldron": "Honey Cauldron",
+  "block.bettervanilla.slime_cauldron": "Slime Cauldron",
+  "block.bettervanilla.magma_cauldron": "Magma Cauldron"
 }
