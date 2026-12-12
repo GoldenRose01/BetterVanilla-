@@ -1,6 +1,6 @@
 # 安装
 
-语言：[Italiano](Installazione.md) | [English](en-Installation.md) | [Español](es-Installation.md) | [简体中文](zh-Installation.md) | [हिन्दी](hi-Installation.md) | [العربية](ar-Installation.md) | [Português](pt-Installation.md) | [বাংলা](bn-Installation.md) | [Русский](ru-Installation.md) | [اردو](ur-Installation.md)
+语言: [Italiano](Installazione.md) | [English](en-Installation.md) | [Español](es-Installation.md) | [简体中文](zh-Installation.md) | [हिन्दी](hi-Installation.md) | [العربية](ar-Installation.md) | [Português](pt-Installation.md) | [বাংলা](bn-Installation.md) | [Русский](ru-Installation.md) | [اردو](ur-Installation.md)
 
 ## 要求
 
@@ -9,43 +9,40 @@
 - Fabric API **0.169.3+26.4**。
 - Java **25**。
 
-## 需要安装哪些 JAR
+## 安装哪个 JAR
 
-始终安装**核心**，然后只添加需要的子模组。子模组之间互不依赖。
+BetterVanilla+ 只有一个 JAR：`BetterVanilla+-<版本>-26.4.jar`，所有功能都包含在其中。可以在 `config/bettervanilla/config.json` 中或使用 `/gameset` 命令开启或关闭每个功能。
 
-| JAR | 内容 | 是否必需 |
+| 功能 | 内容 | 默认 |
 |---|---|---|
-| `BetterVanilla+-core-<版本>-26.4.jar` | 配置和 `/gameset` | 是 |
-| `BetterVanilla+-elevators-<版本>-26.4.jar` | 电梯 | 否 |
-| `BetterVanilla+-beacon-<版本>-26.4.jar` | 信标上的金苹果 | 否 |
-| `BetterVanilla+-cauldrons-<版本>-26.4.jar` | 炼药锅 | 否 |
-| `BetterVanilla+-treecut-<版本>-26.4.jar` | 砍伐树木 | 否 |
-| `BetterVanilla+-keepinventory-<版本>-26.4.jar` | 个人保留物品栏 | 否 |
-| `BetterVanilla+-villagertrade-<版本>-26.4.jar` | 村民交易编辑器 | 否 |
-| `BetterVanilla+-underwatertorch-<版本>-26.4.jar` | 水下发光火把（可选，默认关闭） | 否 |
-| `BetterVanilla+-glisteringmelon-<版本>-26.4.jar` | 闪光西瓜方块（可选，默认关闭） | 否 |
-| `BetterVanilla+-trainingdummy-<版本>-26.4.jar` | 训练假人（可选，默认关闭） | 否 |
-| `BetterVanilla+-sniffer-<版本>-26.4.jar` | Sniffer 挖掘战利品（可选，默认关闭） | 否 |
-| `BetterVanilla+-dyes-<版本>-26.4.jar` | 额外染料（可选，默认关闭） | 否 |
-| `BetterVanilla+-farmtools-<版本>-26.4.jar` | 木镰刀（可选，默认关闭） | 否 |
-| `BetterVanilla+-recipes-<版本>-26.4.jar` | 原版青色/橙色染料配方（可选，默认关闭） | 否 |
-
-每个子模组都需要核心。
+| elevators | 升降机 | 开启 |
+| beacon | 信标上的金苹果效果 | 开启 |
+| cauldrons | 炼药锅 | 开启 |
+| treecut | 砍树 | 开启 |
+| keepinventory | 个人死亡保留物品 | 开启 |
+| villagertrade | 村民交易编辑器 | 开启 |
+| underwatertorch | 水下发光火把 | 关闭 |
+| glisteringmelon | 闪耀西瓜块 | 关闭 |
+| trainingdummy | 训练假人 | 关闭 |
+| sniffer | 嗅探兽挖掘战利品 | 关闭 |
+| dyes | 额外染料 | 关闭 |
+| farmtools | 木镰刀 | 关闭 |
+| recipes | 原版青色和橙色染料配方，可替换 | 关闭 |
 
 ## 安装步骤
 
 1. 为 Minecraft 26.4 安装 Fabric Loader。
-2. 将 Fabric API、核心和你选择的子模组复制到 `mods` 文件夹。
-3. 删除任何 1.1.0 的 JAR。核心无法与它同时启动。请参阅[迁移指南](zh-Migration.md)。
-4. 使用 Fabric 配置文件启动 Minecraft。
+2. 将 Fabric API 和 `BetterVanilla+-<版本>-26.4.jar` 复制到 `mods` 文件夹。
+3. 删除任何 1.1.0 JAR 或旧的拆分版 BetterVanilla+ JAR。参见[迁移](zh-Migration.md)。
+4. 使用 Fabric 配置启动 Minecraft，并开启需要的功能。
 
 ## 服务器与客户端
 
-在服务器和每个连接的客户端上安装相同的子模组。缺少某个子模组时，其方块会显示为未知方块。命令和设置在服务器端执行；电梯粒子是电梯子模组的客户端效果。
+服务器和每个连接的客户端都安装同一个 JAR。命令和设置在服务器上运行；升降机粒子效果是客户端效果。
 
 ## 从源码构建
 
-使用 JDK 25 运行 `./gradlew build`（Windows 上为 `gradlew.bat build`）。所有模块的 JAR 位于 `*/build/libs/`。自动构建可在仓库的 **Actions** 标签页下载。
+使用 JDK 25 运行 `./gradlew build`（Windows 上为 `gradlew.bat build`）。JAR 位于 `core/build/libs/`。自动构建可在仓库的 **Actions** 标签页获取。
 
 ---
 
@@ -53,13 +50,13 @@
 
 - [首页](zh-Home.md)
 - [安装](zh-Installation.md)
-- [电梯](zh-Elevators.md)
-- [配方](zh-Recipes.md)
-- [炼药锅](zh-Cauldrons.md)
-- [信标](zh-Beacon.md)
+- [升降机](Ascensori.md)
+- [配方](Ricette.md)
+- [炼药锅](Calderoni.md)
+- [信标奖励](Beacon.md)
 - [命令](zh-Commands.md)
 - [迁移](zh-Migration.md)
-- [1.1.0 版本](zh-Release-1.1.0.md)
+- [1.1.0 版本](Versione-1.1.0.md)
 - [兼容性](zh-Compatibility.md)
 - [常见问题](zh-FAQ.md)
 

@@ -1,33 +1,32 @@
-# 从 1.1.0 JAR 迁移到核心与子模组
+# 从 1.1.0 JAR 迁移到 2.0
 
-语言：[Italiano](Migrazione.md) | [English](en-Migration.md) | [Español](es-Migration.md) | [简体中文](zh-Migration.md) | [हिन्दी](hi-Migration.md) | [العربية](ar-Migration.md) | [Português](pt-Migration.md) | [বাংলা](bn-Migration.md) | [Русский](ru-Migration.md) | [اردو](ur-Migration.md)
+语言: [Italiano](Migrazione.md) | [English](en-Migration.md) | [Español](es-Migration.md) | [简体中文](zh-Migration.md) | [हिन्दी](hi-Migration.md) | [العربية](ar-Migration.md) | [Português](pt-Migration.md) | [বাংলা](bn-Migration.md) | [Русский](ru-Migration.md) | [اردو](ur-Migration.md)
 
-BetterVanilla+ 2.0 不再是单个 JAR。**核心**可独立启动，包含配置和 `/gameset`。每个功能是一个需要核心的**子模组**。
+BetterVanilla+ 2.0 再次只使用一个 JAR。所有功能都包含在其中，并可在配置中分别开启或关闭。
 
-## 对存档没有影响的部分
+## 对存档保持不变的内容
 
-- **方块和物品 ID 不变。** 电梯保留 `elevators:<变体>_elevator` 的 ID 和 `elevators:elevators` 创造模式标签。用 1.1.0 JAR 保存的存档可以用新的 elevators 子模组打开。
-- **配置不变。** 文件仍为 `config/bettervanilla/config.json`，键名相同。未安装子模组的键会被保留。
-- **个人 KeepInventory 不变。** 玩家数据键 `BetterVanillaKeepInventory` 保持不变。
-- **命令不变。** `/gameset player keepinventory`、`/gameset villagertrade` 和 `/gameset treecut` 的用法与之前相同。
+- **方块和物品 ID。** 升降机保留 `elevators:<变体>_elevator` ID 和 `elevators:elevators` 创造模式物品栏。用 1.1.0 JAR 保存的存档可以用 2.0 JAR 打开。
+- **配置。** 文件仍为 `config/bettervanilla/config.json`，键名不变。
+- **个人 KeepInventory。** 玩家数据键 `BetterVanillaKeepInventory` 不变。
+- **命令。** `/gameset player keepinventory`、`/gameset villagertrade` 和 `/gameset treecut` 与以前一样工作。
 
 ## 不要混用 JAR
 
-核心声明了 `breaks: elevators`。如果 `mods` 中同时有 1.1.0 JAR 和核心，Fabric 将不会启动游戏并显示不兼容提示。安装核心前请先删除 1.1.0 JAR。
+`mods` 中只保留一个 BetterVanilla+ JAR。删除 1.1.0 JAR，以及所有拆分版 2.0 JAR（`BetterVanilla+-core-*` 或 `BetterVanilla+-<功能>-*`）。它们使用相同的模组 ID，两者同时存在时 Fabric 无法启动。
 
 ## 步骤
 
 1. 关闭游戏或服务器，备份存档文件夹和 `config/`。
-2. 从 `mods/` 中删除 `BetterVanilla+-1.1.0-26.3.jar`（或 26.4 快照版 JAR）。
-3. 安装 Fabric API 和**核心**（`BetterVanilla+-core-2.0.0-rc.1-26.4.jar`）。
-4. 安装存档需要的子模组。**要打开包含电梯方块的存档，请安装 `elevators` 子模组**；否则这些方块会缺失。
-5. 同样地，包含火把、闪光西瓜或训练假人的存档（启用后）需要对应的子模组。
-6. 启动游戏，并检查日志中是否有注册表错误。
+2. 从 `mods/` 删除 1.1.0 JAR 和所有拆分版 2.0 JAR。
+3. 安装 Fabric API 和 `BetterVanilla+-2.0.0-rc.4-26.4.jar`。
+4. 对于已有升降机方块的存档，不要关闭升降机功能，否则这些方块可能消失。发光火把、闪耀西瓜和训练假人同理：打开使用它们的存档前请先开启对应功能。
+5. 启动游戏，并检查日志中是否有注册错误。
 
 ## 客户端与服务器
 
-服务器和每个客户端必须安装相同的子模组。没有电梯子模组的客户端会将电梯显示为未知方块。
+服务器和每个客户端必须使用同一个 JAR，并保持相同的功能设置。功能关闭的客户端可能会将其方块显示为未知方块。
 
 ## 验证
 
-存档更新测试见 `docs/FEATURE_STATUS.md`。在真实存档的副本上完成测试之前，不要认为升级已得到支持。
+世界更新测试见 `docs/FEATURE_STATUS.md`。在真实存档的副本上运行测试之前，不要将此次升级视为已支持。

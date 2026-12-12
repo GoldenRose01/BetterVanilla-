@@ -2,6 +2,7 @@ package it.bettervanilla.treecut.client;
 
 import com.terraformersmc.modmenu.api.ConfigScreenFactory;
 import com.terraformersmc.modmenu.api.ModMenuApi;
+import it.bettervanilla.core.client.BetterVanillaClothScreen;
 import net.fabricmc.loader.api.FabricLoader;
 
 public final class BetterVanillaModMenuIntegration implements ModMenuApi {
@@ -9,7 +10,7 @@ public final class BetterVanillaModMenuIntegration implements ModMenuApi {
     public ConfigScreenFactory<?> getModConfigScreenFactory() {
         return parent -> {
             if (FabricLoader.getInstance().isModLoaded("cloth-config")) {
-                return TreeCutClothConfigScreen.create(parent);
+                return BetterVanillaClothScreen.create(parent);
             }
             return new TreeCutVanillaConfigScreen(parent);
         };

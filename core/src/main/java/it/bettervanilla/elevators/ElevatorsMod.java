@@ -104,8 +104,10 @@ public final class ElevatorsMod implements ModInitializer {
         Registry.register(BuiltInRegistries.BLOCK, blockKey, block);
 
         ResourceKey<Item> itemKey = ResourceKey.create(Registries.ITEM, id);
-        Item item = new BlockItem(block, new Item.Properties().setId(itemKey));
+        BlockItem item = new BlockItem(block, new Item.Properties().setId(itemKey));
         Registry.register(BuiltInRegistries.ITEM, itemKey, item);
+        // Without this, Block.asItem() returns AIR and the blocks never appear in the creative tab.
+        item.registerBlocks(Item.BY_BLOCK, item);
         return block;
     }
 

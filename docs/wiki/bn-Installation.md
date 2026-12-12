@@ -11,56 +11,53 @@
 
 ## কোন JAR ইনস্টল করবেন
 
-সবসময় **core** ইনস্টল করুন, তারপর শুধু প্রয়োজনীয় sub-mod যোগ করুন। sub-mod-গুলো একে অপরের উপর নির্ভরশীল নয়।
+BetterVanilla+ একটিমাত্র JAR: `BetterVanilla+-<সংস্করণ>-26.4.jar`। সব ফিচার এর ভেতরেই আছে। `config/bettervanilla/config.json`-এ বা `/gameset` দিয়ে প্রতিটি ফিচার চালু বা বন্ধ করুন।
 
-| JAR | বিষয়বস্তু | আবশ্যক |
+| ফিচার | বিষয়বস্তু | ডিফল্ট |
 |---|---|---|
-| `BetterVanilla+-core-<সংস্করণ>-26.4.jar` | কনফিগারেশন ও `/gameset` | হ্যাঁ |
-| `BetterVanilla+-elevators-<সংস্করণ>-26.4.jar` | elevators | না |
-| `BetterVanilla+-beacon-<সংস্করণ>-26.4.jar` | beacon-এ সোনার আপেল | না |
-| `BetterVanilla+-cauldrons-<সংস্করণ>-26.4.jar` | cauldrons | না |
-| `BetterVanilla+-treecut-<সংস্করণ>-26.4.jar` | গাছ কাটা | না |
-| `BetterVanilla+-keepinventory-<সংস্করণ>-26.4.jar` | ব্যক্তিগত keep-inventory | না |
-| `BetterVanilla+-villagertrade-<সংস্করণ>-26.4.jar` | villager ট্রেড সম্পাদক | না |
-| `BetterVanilla+-underwatertorch-<সংস্করণ>-26.4.jar` | পানির নিচের glow torch (ঐচ্ছিক, বন্ধ) | না |
-| `BetterVanilla+-glisteringmelon-<সংস্করণ>-26.4.jar` | glistering melon block (ঐচ্ছিক, বন্ধ) | না |
-| `BetterVanilla+-trainingdummy-<সংস্করণ>-26.4.jar` | training dummy (ঐচ্ছিক, বন্ধ) | না |
-| `BetterVanilla+-sniffer-<সংস্করণ>-26.4.jar` | Sniffer লুট (ঐচ্ছিক, বন্ধ) | না |
-| `BetterVanilla+-dyes-<সংস্করণ>-26.4.jar` | অতিরিক্ত রং (ঐচ্ছিক, বন্ধ) | না |
-| `BetterVanilla+-farmtools-<সংস্করণ>-26.4.jar` | কাঠের কাস্তে (ঐচ্ছিক, বন্ধ) | না |
-| `BetterVanilla+-recipes-<সংস্করণ>-26.4.jar` | ভ্যানিলা সায়ান/কমলা রঞ্জকের রেসিপি (ঐচ্ছিক, বন্ধ) | না |
-
-প্রতিটি sub-mod-এর জন্য core প্রয়োজন।
+| elevators | এলিভেটর | চালু |
+| beacon | beacon-এ সোনার আপেল | চালু |
+| cauldrons | cauldron | চালু |
+| treecut | গাছ কাটা | চালু |
+| keepinventory | ব্যক্তিগত keep-inventory | চালু |
+| villagertrade | villager ট্রেড সম্পাদক | চালু |
+| underwatertorch | পানির নিচের glow torch | বন্ধ |
+| glisteringmelon | glistering melon block | বন্ধ |
+| trainingdummy | training dummy | বন্ধ |
+| sniffer | Sniffer-এর খনন লুট | বন্ধ |
+| dyes | অতিরিক্ত রং | বন্ধ |
+| farmtools | কাঠের কাস্তে | বন্ধ |
+| recipes | ভ্যানিলা সায়ান ও কমলা রঞ্জকের রেসিপি, প্রতিস্থাপনযোগ্য | বন্ধ |
 
 ## ইনস্টল করুন
 
 1. Minecraft 26.4-এর জন্য Fabric Loader ইনস্টল করুন।
-2. Fabric API, core এবং পছন্দের sub-mod-গুলো `mods` ফোল্ডারে কপি করুন।
-3. কোনো 1.1.0 JAR সরিয়ে ফেলুন। core এর সাথে তা চলে না। দেখুন [Migration](bn-Migration.md)।
-4. Fabric প্রোফাইল দিয়ে Minecraft চালু করুন।
+2. Fabric API ও `BetterVanilla+-<সংস্করণ>-26.4.jar` `mods` ফোল্ডারে কপি করুন।
+3. কোনো 1.1.0 JAR বা পুরনো বিভক্ত BetterVanilla+ JAR সরিয়ে ফেলুন। দেখুন [মাইগ্রেশন](bn-Migration.md)।
+4. Fabric প্রোফাইল দিয়ে Minecraft চালু করুন এবং যে ফিচারগুলো দরকার সেগুলো চালু করুন।
 
 ## সার্ভার ও client
 
-সার্ভার এবং সংযুক্ত প্রতিটি client-এ একই sub-mod ইনস্টল করুন। অনুপস্থিত sub-mod-এর ব্লক অজানা ব্লক হিসেবে দেখাবে। কমান্ড ও সেটিংস সার্ভারে চলে; elevator-এর কণা হলো elevators sub-mod-এর client-প্রভাব।
+সার্ভার এবং সংযুক্ত প্রতিটি client-এ একই JAR ইনস্টল করুন। কমান্ড ও সেটিংস সার্ভারে চলে; elevator-এর কণা client-এর প্রভাব।
 
 ## সোর্স থেকে বিল্ড
 
-JDK 25 দিয়ে `./gradlew build` চালান (Windows-এ `gradlew.bat build`)। সব মডিউলের JAR `*/build/libs/`-এ থাকে। স্বয়ংক্রিয় বিল্ড রিপোজিটরির **Actions** ট্যাবে পাওয়া যায়।
+JDK 25 দিয়ে `./gradlew build` চালান (Windows-এ `gradlew.bat build`)। JAR থাকে `core/build/libs/`-এ। স্বয়ংক্রিয় বিল্ড রিপোজিটরির **Actions** ট্যাবে পাওয়া যায়।
 
 ---
 
-## সূচি
+## সূচিপত্র
 
-- [প্রচ্ছদ](bn-Home.md)
+- [হোম](bn-Home.md)
 - [ইনস্টলেশন](bn-Installation.md)
-- [Elevators](bn-Elevators.md)
-- [রেসিপি](bn-Recipes.md)
-- [Cauldrons](bn-Cauldrons.md)
-- [Beacon](bn-Beacon.md)
-- [কমান্ড](bn-Commands.md)
-- [Migration](bn-Migration.md)
-- [সংস্করণ 1.1.0](bn-Release-1.1.0.md)
-- [সামঞ্জস্য](bn-Compatibility.md)
-- [সাধারণ প্রশ্ন](bn-FAQ.md)
+- [Elevators](Ascensori.md)
+- [Recipes](Ricette.md)
+- [Cauldrons](Calderoni.md)
+- [Beacon বোনাস](Beacon.md)
+- [Commands](bn-Commands.md)
+- [মাইগ্রেশন](bn-Migration.md)
+- [সংস্করণ 1.1.0](Versione-1.1.0.md)
+- [সামঞ্জস্যতা](bn-Compatibility.md)
+- [প্রায়শই জিজ্ঞাসিত প্রশ্ন](bn-FAQ.md)
 
 [রিপোজিটরি](https://github.com/GoldenRose01/BetterVanilla-) | [সমস্যা জানান](https://github.com/GoldenRose01/BetterVanilla-/issues)

@@ -1,6 +1,7 @@
 {
-  "parent": "elevators:block/cube_all",
+  "parent": "elevators:block/cube_top",
   "textures": {
-    "all": "elevators:block/chiseled_tuff_bricks"
+    "side": "elevators:block/chiseled_tuff_bricks",
+    "top": "elevators:block/chiseled_tuff_bricks_top"
   }
 }

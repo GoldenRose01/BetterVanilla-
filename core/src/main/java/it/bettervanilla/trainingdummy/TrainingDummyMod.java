@@ -2,6 +2,7 @@ package it.bettervanilla.trainingdummy;
 
 import com.google.gson.JsonObject;
 import it.bettervanilla.core.BetterVanillaConfig;
+import it.bettervanilla.core.CreativeTabItems;
 import it.bettervanilla.core.command.FeatureCommands;
 import it.bettervanilla.core.command.GameSetCommands;
 import net.fabricmc.api.ModInitializer;
@@ -41,6 +42,7 @@ public final class TrainingDummyMod implements ModInitializer {
         ResourceKey<Item> key = ResourceKey.create(Registries.ITEM,
                 Identifier.fromNamespaceAndPath("elevators", FEATURE));
         item = Registry.register(BuiltInRegistries.ITEM, key, new TrainingDummyItem(new Item.Properties().setId(key)));
+        CreativeTabItems.addTo("functional_blocks", item);
 
         UseEntityCallback.EVENT.register((player, level, hand, entity, hit) -> {
             if (!(entity instanceof ArmorStand stand) || !isDummy(stand) || player.isSpectator()) {

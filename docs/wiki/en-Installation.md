@@ -9,43 +9,40 @@ Languages: [Italiano](Installazione.md) | [English](en-Installation.md) | [Espa√
 - Fabric API **0.169.3+26.4**.
 - Java **25**.
 
-## Which JARs to install
+## Which JAR to install
 
-Always install the **core**, then add only the sub-mods you need. Sub-mods do not depend on each other.
+BetterVanilla+ is one JAR: `BetterVanilla+-<version>-26.4.jar`. All features are inside it. Turn each feature on or off in `config/bettervanilla/config.json` or with `/gameset`.
 
-| JAR | Contents | Required |
+| Feature | Contents | Default |
 |---|---|---|
-| `BetterVanilla+-core-<version>-26.4.jar` | configuration and `/gameset` | yes |
-| `BetterVanilla+-elevators-<version>-26.4.jar` | elevators | no |
-| `BetterVanilla+-beacon-<version>-26.4.jar` | golden apple on beacons | no |
-| `BetterVanilla+-cauldrons-<version>-26.4.jar` | cauldrons | no |
-| `BetterVanilla+-treecut-<version>-26.4.jar` | tree cutting | no |
-| `BetterVanilla+-keepinventory-<version>-26.4.jar` | personal keep-inventory | no |
-| `BetterVanilla+-villagertrade-<version>-26.4.jar` | villager trade editor | no |
-| `BetterVanilla+-underwatertorch-<version>-26.4.jar` | underwater glow torch (optional, off) | no |
-| `BetterVanilla+-glisteringmelon-<version>-26.4.jar` | glistering melon block (optional, off) | no |
-| `BetterVanilla+-trainingdummy-<version>-26.4.jar` | training dummy (optional, off) | no |
-| `BetterVanilla+-sniffer-<version>-26.4.jar` | Sniffer digging loot (optional, off) | no |
-| `BetterVanilla+-dyes-<version>-26.4.jar` | extra dyes (optional, off) | no |
-| `BetterVanilla+-farmtools-<version>-26.4.jar` | wooden sickle (optional, off) | no |
-| `BetterVanilla+-recipes-<version>-26.4.jar` | vanilla cyan/orange dye recipes, replaceable (optional, off) | no |
-
-Every sub-mod requires the core.
+| elevators | elevators | on |
+| beacon | golden apple on beacons | on |
+| cauldrons | cauldrons | on |
+| treecut | tree cutting | on |
+| keepinventory | personal keep-inventory | on |
+| villagertrade | villager trade editor | on |
+| underwatertorch | underwater glow torch | off |
+| glisteringmelon | glistering melon block | off |
+| trainingdummy | training dummy | off |
+| sniffer | Sniffer digging loot | off |
+| dyes | extra dyes | off |
+| farmtools | wooden sickle | off |
+| recipes | vanilla cyan and orange dye recipes, replaceable | off |
 
 ## Install
 
 1. Install Fabric Loader for Minecraft 26.4.
-2. Copy Fabric API, the core and your chosen sub-mods into `mods`.
-3. Remove any 1.1.0 JAR. The core does not start alongside it. See [Migration](en-Migration.md).
-4. Start Minecraft with the Fabric profile.
+2. Copy Fabric API and `BetterVanilla+-<version>-26.4.jar` into `mods`.
+3. Remove any 1.1.0 JAR or older split BetterVanilla+ JAR. See [Migration](en-Migration.md).
+4. Start Minecraft with the Fabric profile and turn on the features you want.
 
 ## Server and client
 
-Install the same sub-mods on the server and on every client that connects. A block from a missing sub-mod appears as an unknown block. Commands and settings run on the server; elevator particles are a client effect of the elevators sub-mod.
+Install the same JAR on the server and on every client that connects. Commands and settings run on the server; elevator particles are a client effect.
 
 ## Build from source
 
-With JDK 25, run `./gradlew build` (on Windows, `gradlew.bat build`). The JARs of all modules are in `*/build/libs/`. Automated builds are available from the repository's **Actions** tab.
+With JDK 25, run `./gradlew build` (on Windows, `gradlew.bat build`). The JAR is in `core/build/libs/`. Automated builds are available from the repository's **Actions** tab.
 
 ---
 

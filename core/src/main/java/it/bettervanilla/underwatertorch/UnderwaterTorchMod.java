@@ -2,6 +2,7 @@ package it.bettervanilla.underwatertorch;
 
 import com.google.gson.JsonObject;
 import it.bettervanilla.core.BetterVanillaConfig;
+import it.bettervanilla.core.CreativeTabItems;
 import it.bettervanilla.core.command.FeatureCommands;
 import it.bettervanilla.core.command.GameSetCommands;
 import net.fabricmc.api.ModInitializer;
@@ -57,6 +58,7 @@ public final class UnderwaterTorchMod implements ModInitializer {
                         ? null : super.getPlacementState(context);
             }
         });
+        CreativeTabItems.addTo("functional_blocks", torch.asItem());
     }
 
     private static BlockBehaviour.Properties torchProperties(String name, Block base) {

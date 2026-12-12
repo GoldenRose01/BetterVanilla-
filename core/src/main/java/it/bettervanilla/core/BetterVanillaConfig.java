@@ -12,6 +12,7 @@ import java.nio.charset.StandardCharsets;
 import java.nio.file.Files;
 import java.nio.file.Path;
 import java.util.ArrayList;
+import java.util.LinkedHashMap;
 import java.util.List;
 import java.util.Map;
 
@@ -121,6 +122,22 @@ public final class BetterVanillaConfig {
         ensureLoaded();
         values.addProperty(key, value);
         save();
+    }
+
+    /** Stores a number value and persists the file. Ignored when the existing file could not be parsed. */
+    public static synchronized void setInt(String key, int value) {
+        ensureLoaded();
+        values.addProperty(key, value);
+        save();
+    }
+
+    /** Defaults of every registered key, in registration order. Used to build the settings screen. */
+    public static synchronized Map<String, JsonElement> defaults() {
+        Map<String, JsonElement> copy = new LinkedHashMap<>();
+        for (Map.Entry<String, JsonElement> entry : DEFAULTS.entrySet()) {
+            copy.put(entry.getKey(), entry.getValue().deepCopy());
+        }
+        return copy;
     }
 
     private static void ensureLoaded() {

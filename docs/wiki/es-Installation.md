@@ -11,56 +11,53 @@ Idiomas: [Italiano](Installazione.md) | [English](en-Installation.md) | [Españo
 
 ## Qué JAR instalar
 
-Instala siempre el **núcleo** y luego añade solo los sub-mods que necesites. Los sub-mods no dependen entre sí.
+BetterVanilla+ es un único JAR: `BetterVanilla+-<versión>-26.4.jar`. Todas las funciones están dentro. Activa o desactiva cada función en `config/bettervanilla/config.json` o con `/gameset`.
 
-| JAR | Contenido | Obligatorio |
+| Función | Contenido | Por defecto |
 |---|---|---|
-| `BetterVanilla+-core-<versión>-26.4.jar` | configuración y `/gameset` | sí |
-| `BetterVanilla+-elevators-<versión>-26.4.jar` | ascensores | no |
-| `BetterVanilla+-beacon-<versión>-26.4.jar` | manzana dorada en beacons | no |
-| `BetterVanilla+-cauldrons-<versión>-26.4.jar` | calderos | no |
-| `BetterVanilla+-treecut-<versión>-26.4.jar` | tala de árboles | no |
-| `BetterVanilla+-keepinventory-<versión>-26.4.jar` | conservación personal del inventario | no |
-| `BetterVanilla+-villagertrade-<versión>-26.4.jar` | editor de intercambios de aldeanos | no |
-| `BetterVanilla+-underwatertorch-<versión>-26.4.jar` | antorcha subacuática (opcional, desactivada) | no |
-| `BetterVanilla+-glisteringmelon-<versión>-26.4.jar` | bloque de melón brillante (opcional, desactivado) | no |
-| `BetterVanilla+-trainingdummy-<versión>-26.4.jar` | maniquí de entrenamiento (opcional, desactivado) | no |
-| `BetterVanilla+-sniffer-<versión>-26.4.jar` | botín del Sniffer (opcional, desactivado) | no |
-| `BetterVanilla+-dyes-<versión>-26.4.jar` | colorantes extra (opcional, desactivado) | no |
-| `BetterVanilla+-farmtools-<versión>-26.4.jar` | hoz de madera (opcional, desactivado) | no |
-| `BetterVanilla+-recipes-<versión>-26.4.jar` | recetas vanilla de tinte cian/naranja (opcional, desactivado) | no |
+| elevators | ascensores | activada |
+| beacon | manzana dorada en beacons | activada |
+| cauldrons | calderos | activada |
+| treecut | tala de árboles | activada |
+| keepinventory | keep-inventory personal | activada |
+| villagertrade | editor de intercambios de aldeanos | activada |
+| underwatertorch | antorcha luminosa bajo el agua | desactivada |
+| glisteringmelon | bloque de melón brillante | desactivada |
+| trainingdummy | muñeco de entrenamiento | desactivada |
+| sniffer | botín de Sniffer | desactivada |
+| dyes | tintes adicionales | desactivada |
+| farmtools | hoz de madera | desactivada |
+| recipes | recetas originales de tintes cian y naranja, reemplazables | desactivada |
 
-Cada sub-mod requiere el núcleo.
-
-## Instalar
+## Instalación
 
 1. Instala Fabric Loader para Minecraft 26.4.
-2. Copia Fabric API, el núcleo y los sub-mods elegidos en `mods`.
-3. Elimina cualquier JAR 1.1.0. El núcleo no arranca junto a él. Consulta [Migración](es-Migration.md).
-4. Inicia Minecraft con el perfil de Fabric.
+2. Copia Fabric API y `BetterVanilla+-<versión>-26.4.jar` en la carpeta `mods`.
+3. Elimina cualquier JAR 1.1.0 o JAR dividido anterior de BetterVanilla+. Consulta [Migración](es-Migration.md).
+4. Inicia Minecraft con el perfil de Fabric y activa las funciones que quieras.
 
 ## Servidor y cliente
 
-Instala los mismos sub-mods en el servidor y en cada cliente que se conecte. Un bloque de un sub-mod que falte aparece como bloque desconocido. Los comandos y ajustes se ejecutan en el servidor; las partículas de los ascensores son un efecto del cliente del sub-mod elevators.
+Instala el mismo JAR en el servidor y en cada cliente que se conecte. Los comandos y ajustes se ejecutan en el servidor; las partículas de los ascensores son un efecto del cliente.
 
-## Compilar desde el código
+## Compilar desde el código fuente
 
-Con JDK 25, ejecuta `./gradlew build` (en Windows, `gradlew.bat build`). Los JAR de todos los módulos están en `*/build/libs/`. Las compilaciones automáticas están en la pestaña **Actions** del repositorio.
+Con JDK 25 ejecuta `./gradlew build` (en Windows, `gradlew.bat build`). El JAR está en `core/build/libs/`. Las compilaciones automáticas están en la pestaña **Actions** del repositorio.
 
 ---
 
-## Contenido
+## Índice
 
 - [Inicio](es-Home.md)
 - [Instalación](es-Installation.md)
-- [Ascensores](es-Elevators.md)
-- [Recetas](es-Recipes.md)
-- [Calderos](es-Cauldrons.md)
-- [Beacon](es-Beacon.md)
+- [Ascensores](Ascensori.md)
+- [Recetas](Ricette.md)
+- [Calderos](Calderoni.md)
+- [Bonus de beacon](Beacon.md)
 - [Comandos](es-Commands.md)
 - [Migración](es-Migration.md)
-- [Versión 1.1.0](es-Release-1.1.0.md)
+- [Versión 1.1.0](Versione-1.1.0.md)
 - [Compatibilidad](es-Compatibility.md)
 - [Preguntas frecuentes](es-FAQ.md)
 
-[Repositorio](https://github.com/GoldenRose01/BetterVanilla-) | [Notificar un problema](https://github.com/GoldenRose01/BetterVanilla-/issues)
+[Repositorio](https://github.com/GoldenRose01/BetterVanilla-) | [Informar de un problema](https://github.com/GoldenRose01/BetterVanilla-/issues)

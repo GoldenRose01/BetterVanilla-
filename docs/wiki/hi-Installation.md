@@ -5,62 +5,59 @@
 ## आवश्यकताएँ
 
 - Minecraft Java **26.4**।
-- Fabric Loader **0.20.1** या बाद का।
+- Fabric Loader **0.20.1** या उसके बाद का संस्करण।
 - Fabric API **0.169.3+26.4**।
 - Java **25**।
 
-## कौन-से JAR इंस्टॉल करें
+## कौन सा JAR इंस्टॉल करें
 
-हमेशा **core** इंस्टॉल करें, फिर केवल ज़रूरी sub-mods जोड़ें। sub-mods एक-दूसरे पर निर्भर नहीं हैं।
+BetterVanilla+ एक ही JAR है: `BetterVanilla+-<संस्करण>-26.4.jar`। सभी सुविधाएँ इसी के अंदर हैं। हर सुविधा को `config/bettervanilla/config.json` में या `/gameset` से चालू या बंद करें।
 
-| JAR | सामग्री | ज़रूरी |
+| सुविधा | सामग्री | डिफ़ॉल्ट |
 |---|---|---|
-| `BetterVanilla+-core-<संस्करण>-26.4.jar` | कॉन्फ़िगरेशन और `/gameset` | हाँ |
-| `BetterVanilla+-elevators-<संस्करण>-26.4.jar` | elevators | नहीं |
-| `BetterVanilla+-beacon-<संस्करण>-26.4.jar` | beacon पर सुनहरा सेब | नहीं |
-| `BetterVanilla+-cauldrons-<संस्करण>-26.4.jar` | cauldrons | नहीं |
-| `BetterVanilla+-treecut-<संस्करण>-26.4.jar` | पेड़ काटना | नहीं |
-| `BetterVanilla+-keepinventory-<संस्करण>-26.4.jar` | व्यक्तिगत keep-inventory | नहीं |
-| `BetterVanilla+-villagertrade-<संस्करण>-26.4.jar` | villager ट्रेड संपादक | नहीं |
-| `BetterVanilla+-underwatertorch-<संस्करण>-26.4.jar` | पानी के अंदर glow torch (वैकल्पिक, बंद) | नहीं |
-| `BetterVanilla+-glisteringmelon-<संस्करण>-26.4.jar` | glistering melon block (वैकल्पिक, बंद) | नहीं |
-| `BetterVanilla+-trainingdummy-<संस्करण>-26.4.jar` | training dummy (वैकल्पिक, बंद) | नहीं |
-| `BetterVanilla+-sniffer-<संस्करण>-26.4.jar` | Sniffer लूट (वैकल्पिक, बंद) | नहीं |
-| `BetterVanilla+-dyes-<संस्करण>-26.4.jar` | अतिरिक्त रंग (वैकल्पिक, बंद) | नहीं |
-| `BetterVanilla+-farmtools-<संस्करण>-26.4.jar` | लकड़ी की दरांती (वैकल्पिक, बंद) | नहीं |
-| `BetterVanilla+-recipes-<संस्करण>-26.4.jar` | वेनिला सियान/नारंगी रंग की रेसिपी (वैकल्पिक, बंद) | नहीं |
-
-हर sub-mod को core चाहिए।
+| elevators | एलिवेटर | चालू |
+| beacon | बीकन पर सुनहरा सेब | चालू |
+| cauldrons | कढ़ाई | चालू |
+| treecut | पेड़ काटना | चालू |
+| keepinventory | निजी keep-inventory | चालू |
+| villagertrade | गाँव वालों के व्यापार का संपादक | चालू |
+| underwatertorch | पानी के नीचे चमकती मशाल | बंद |
+| glisteringmelon | चमकते तरबूज़ का ब्लॉक | बंद |
+| trainingdummy | प्रशिक्षण पुतला | बंद |
+| sniffer | Sniffer की खुदाई का लूट | बंद |
+| dyes | अतिरिक्त रंग | बंद |
+| farmtools | लकड़ी की दरांती | बंद |
+| recipes | वेनिला सियान और नारंगी रंग की रेसिपी, बदलने योग्य | बंद |
 
 ## इंस्टॉल करें
 
 1. Minecraft 26.4 के लिए Fabric Loader इंस्टॉल करें।
-2. Fabric API, core और चुने हुए sub-mods को `mods` फ़ोल्डर में कॉपी करें।
-3. कोई भी 1.1.0 JAR हटा दें। core उसके साथ शुरू नहीं होता। देखें [Migration](hi-Migration.md)।
-4. Fabric प्रोफ़ाइल से Minecraft शुरू करें।
+2. Fabric API और `BetterVanilla+-<संस्करण>-26.4.jar` को `mods` फ़ोल्डर में कॉपी करें।
+3. कोई भी 1.1.0 JAR या पुराना विभाजित BetterVanilla+ JAR हटाएँ। देखें [माइग्रेशन](hi-Migration.md)।
+4. Fabric प्रोफ़ाइल से Minecraft शुरू करें और जो सुविधाएँ चाहिए उन्हें चालू करें।
 
-## सर्वर और client
+## सर्वर और क्लाइंट
 
-सर्वर और हर जुड़ने वाले client पर एक ही sub-mods इंस्टॉल करें। जिस sub-mod की कमी हो, उसके ब्लॉक अज्ञात ब्लॉक के रूप में दिखेंगे। कमांड और सेटिंग सर्वर पर चलती हैं; elevator के कण elevators sub-mod का client-प्रभाव हैं।
+सर्वर और जुड़ने वाले हर क्लाइंट पर एक ही JAR इंस्टॉल करें। कमांड और सेटिंग्स सर्वर पर चलते हैं; एलिवेटर के कण क्लाइंट पर दिखने वाला प्रभाव हैं।
 
 ## स्रोत से बिल्ड
 
-JDK 25 के साथ `./gradlew build` चलाएँ (Windows पर `gradlew.bat build`)। सभी मॉड्यूल के JAR `*/build/libs/` में होंगे। स्वचालित बिल्ड रिपॉज़िटरी के **Actions** टैब में मिलते हैं।
+JDK 25 के साथ `./gradlew build` चलाएँ (Windows पर `gradlew.bat build`)। JAR `core/build/libs/` में होता है। स्वचालित बिल्ड रिपॉज़िटरी के **Actions** टैब में उपलब्ध हैं।
 
 ---
 
-## सूची
+## विषय-सूची
 
-- [मुखपृष्ठ](hi-Home.md)
+- [होम](hi-Home.md)
 - [इंस्टॉलेशन](hi-Installation.md)
-- [Elevators](hi-Elevators.md)
-- [रेसिपी](hi-Recipes.md)
-- [Cauldrons](hi-Cauldrons.md)
-- [Beacon](hi-Beacon.md)
+- [एलिवेटर](Ascensori.md)
+- [रेसिपी](Ricette.md)
+- [कढ़ाई](Calderoni.md)
+- [बीकन बोनस](Beacon.md)
 - [कमांड](hi-Commands.md)
-- [Migration](hi-Migration.md)
-- [संस्करण 1.1.0](hi-Release-1.1.0.md)
+- [माइग्रेशन](hi-Migration.md)
+- [संस्करण 1.1.0](Versione-1.1.0.md)
 - [संगतता](hi-Compatibility.md)
 - [अक्सर पूछे जाने वाले प्रश्न](hi-FAQ.md)
 
-[रिपॉज़िटरी](https://github.com/GoldenRose01/BetterVanilla-) | [समस्या दर्ज करें](https://github.com/GoldenRose01/BetterVanilla-/issues)
+[रिपॉज़िटरी](https://github.com/GoldenRose01/BetterVanilla-) | [समस्या रिपोर्ट करें](https://github.com/GoldenRose01/BetterVanilla-/issues)
