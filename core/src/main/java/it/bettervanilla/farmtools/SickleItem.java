@@ -20,10 +20,15 @@ import net.minecraft.world.level.Level;
 /**
  * Sickle from Nekoma's Fixed (SickleItem, N07 secondary-hand attack and attack speed).
  * Wooden material: attack damage +1.0 and attack speed -2.4, as the JAR sets them.
+ * Iron, diamond and netherite keep the same attack speed; their damage bonus is the wooden one plus the
+ * step vanilla adds from wooden to that material's sword (iron +2, diamond +3, netherite +4).
  * The secondary-hand mechanic runs only while the farmtools switch is on.
  */
 public final class SickleItem extends Item {
     static final double DAMAGE_BONUS = 1.0;
+    static final double IRON_DAMAGE_BONUS = 3.0;
+    static final double DIAMOND_DAMAGE_BONUS = 4.0;
+    static final double NETHERITE_DAMAGE_BONUS = 5.0;
     static final double SPEED_BONUS = -2.4;
     static final int COOLDOWN_TICKS = 12;
     static final int TICKER_CAP = 5;
@@ -39,9 +44,14 @@ public final class SickleItem extends Item {
 
     /** Attribute modifiers for the wooden sickle, the same values the JAR uses for wood. */
     public static ItemAttributeModifiers woodenAttributes() {
+        return attributes(DAMAGE_BONUS);
+    }
+
+    /** Attribute modifiers for a sickle with the given damage bonus and the shared sickle attack speed. */
+    public static ItemAttributeModifiers attributes(double damageBonus) {
         return ItemAttributeModifiers.builder()
                 .add(Attributes.ATTACK_DAMAGE,
-                        new AttributeModifier(Item.BASE_ATTACK_DAMAGE_ID, DAMAGE_BONUS, AttributeModifier.Operation.ADD_VALUE),
+                        new AttributeModifier(Item.BASE_ATTACK_DAMAGE_ID, damageBonus, AttributeModifier.Operation.ADD_VALUE),
                         EquipmentSlotGroup.MAINHAND)
                 .add(Attributes.ATTACK_SPEED,
                         new AttributeModifier(Item.BASE_ATTACK_SPEED_ID, SPEED_BONUS, AttributeModifier.Operation.ADD_VALUE),

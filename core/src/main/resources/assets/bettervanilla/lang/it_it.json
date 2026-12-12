@@ -73,5 +73,8 @@
   "message.bettervanilla.training_dummy.smite": "Punizione +%s",
   "block.bettervanilla.glow_torch": "Torcia luminosa",
   "block.bettervanilla.wall_glow_torch": "Torcia luminosa",
-  "itemGroup.bettervanilla": "BetterVanilla+"
+  "itemGroup.bettervanilla": "BetterVanilla+",
+  "item.bettervanilla.iron_sickle": "Falce di ferro",
+  "item.bettervanilla.diamond_sickle": "Falce di diamante",
+  "item.bettervanilla.netherite_sickle": "Falce di netherite"
 }

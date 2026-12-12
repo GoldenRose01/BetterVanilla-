@@ -1,6 +1,9 @@
 {
-	"replace": false,
-	"values": [
-		"bettervanilla:wooden_sickle"
-	]
+  "replace": false,
+  "values": [
+    "bettervanilla:wooden_sickle",
+    "bettervanilla:iron_sickle",
+    "bettervanilla:diamond_sickle",
+    "bettervanilla:netherite_sickle"
+  ]
 }

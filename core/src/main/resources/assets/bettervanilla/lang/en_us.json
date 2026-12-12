@@ -73,5 +73,8 @@
   "message.bettervanilla.training_dummy.smite": "Smite +%s",
   "block.bettervanilla.glow_torch": "Glow Torch",
   "block.bettervanilla.wall_glow_torch": "Glow Torch",
-  "itemGroup.bettervanilla": "BetterVanilla+"
+  "itemGroup.bettervanilla": "BetterVanilla+",
+  "item.bettervanilla.iron_sickle": "Iron Sickle",
+  "item.bettervanilla.diamond_sickle": "Diamond Sickle",
+  "item.bettervanilla.netherite_sickle": "Netherite Sickle"
 }
