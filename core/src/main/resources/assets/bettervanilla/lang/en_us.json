@@ -53,5 +53,12 @@
   "block.bettervanilla.indigo_brick_slab": "Indigo Brick Slab",
   "block.bettervanilla.indigo_brick_stairs": "Indigo Brick Stairs",
   "block.bettervanilla.indigo_brick_wall": "Indigo Brick Wall",
-  "item.bettervanilla.indigo_dyed_brush": "Indigo Dyed Brush"
+  "item.bettervanilla.indigo_dyed_brush": "Indigo Dyed Brush",
+  "block.bettervanilla.baobab_log": "Baobab Log",
+  "block.bettervanilla.stripped_baobab_log": "Stripped Baobab Log",
+  "block.bettervanilla.baobab_planks": "Baobab Planks",
+  "block.bettervanilla.baobab_stairs": "Baobab Stairs",
+  "block.bettervanilla.baobab_slab": "Baobab Slab",
+  "block.bettervanilla.baobab_fence": "Baobab Fence",
+  "block.bettervanilla.baobab_leaves": "Baobab Leaves"
 }

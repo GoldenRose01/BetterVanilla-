@@ -1,0 +1,14 @@
+{
+  "parent": "minecraft:block/oak_stairs_outer",
+  "textures": {
+    "all": "bettervanilla:block/baobab_planks",
+    "pattern": "bettervanilla:block/baobab_planks",
+    "top": "bettervanilla:block/baobab_planks",
+    "side": "bettervanilla:block/baobab_planks",
+    "bottom": "bettervanilla:block/baobab_planks",
+    "end": "bettervanilla:block/baobab_planks",
+    "particle": "bettervanilla:block/baobab_planks",
+    "texture": "bettervanilla:block/baobab_planks",
+    "wall": "bettervanilla:block/baobab_planks"
+  }
+}

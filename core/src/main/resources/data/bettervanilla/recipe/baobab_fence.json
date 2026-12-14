@@ -1,0 +1,22 @@
+{
+  "fabric:load_conditions": [
+    {
+      "condition": "bettervanilla:feature_enabled",
+      "feature": "savanna"
+    }
+  ],
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "#X#",
+    "#X#"
+  ],
+  "key": {
+    "#": "bettervanilla:baobab_planks",
+    "X": "minecraft:stick"
+  },
+  "result": {
+    "id": "bettervanilla:baobab_fence",
+    "count": 3
+  }
+}
