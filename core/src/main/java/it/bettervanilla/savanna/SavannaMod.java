@@ -8,8 +8,17 @@ import it.bettervanilla.core.command.FeatureCommands;
 import it.bettervanilla.core.command.GameSetCommands;
 import net.fabricmc.api.ModInitializer;
 import net.minecraft.core.Registry;
-import net.minecraft.core.registries.BuiltInRegistries;
 import net.minecraft.core.registries.Registries;
+import net.minecraft.core.registries.BuiltInRegistries;
+import net.minecraft.util.random.WeightedList;
+import net.minecraft.world.level.biome.Biomes;
+import net.minecraft.world.level.block.SaplingBlock;
+import net.minecraft.world.level.block.grower.TreeGrower;
+import net.minecraft.world.level.levelgen.GenerationStep;
+import net.minecraft.world.level.levelgen.feature.Feature;
+import net.minecraft.world.level.levelgen.placement.PlacedFeature;
+import net.fabricmc.fabric.api.biome.v1.BiomeModifications;
+import net.fabricmc.fabric.api.biome.v1.BiomeSelectors;
 import net.minecraft.resources.Identifier;
 import net.minecraft.resources.ResourceKey;
 import net.minecraft.world.item.BlockItem;
@@ -27,12 +36,21 @@ import net.minecraft.world.level.block.state.BlockState;
 
 /**
  * Baobab wood from Nekoma's Fixed: logs, stripped logs, planks, stairs, slab, fence and leaves. Logs craft into
- * planks, so the baobab set fits the normal wood set. The sapling, tree, fruit, termites and hollow logs are not
- * included yet. Everything is gated by the "savanna" switch.
+ * planks, so the baobab set fits the normal wood set. The sapling and tree are included; fruit, seeds, termites and hollow logs are not yet. Everything is gated by the "savanna" switch.
  */
 public final class SavannaMod implements ModInitializer {
     public static final String FEATURE = "savanna";
     private static final String NAMESPACE = "bettervanilla";
+
+    /** The wide baobab tree, a configured feature from data/bettervanilla/worldgen/feature/baobab.json. */
+    private static final ResourceKey<Feature> BAOBAB_TREE = ResourceKey.create(Registries.FEATURE,
+            Identifier.fromNamespaceAndPath(NAMESPACE, "baobab"));
+    /** Its placement, used by the biome modification below. */
+    private static final ResourceKey<PlacedFeature> BAOBAB_PLACED = ResourceKey.create(Registries.PLACED_FEATURE,
+            Identifier.fromNamespaceAndPath(NAMESPACE, "baobab"));
+    /** Grows the sapling into the baobab tree. */
+    private static final TreeGrower BAOBAB_GROWER = new TreeGrower(WeightedList.of(BAOBAB_TREE),
+            WeightedList.of(), WeightedList.of(), BAOBAB_TREE);
 
     @Override
     public void onInitialize() {
@@ -55,6 +73,15 @@ public final class SavannaMod implements ModInitializer {
                 BlockBehaviour.Properties.ofFullCopy(Blocks.OAK_FENCE), "baobab_fence")), "building_blocks");
         register("baobab_leaves", new LeavesBlock(Optional.empty(), withId(
                 BlockBehaviour.Properties.ofFullCopy(Blocks.OAK_LEAVES), "baobab_leaves")), "natural_blocks");
+        register("baobab_sapling", new SaplingBlock(BAOBAB_GROWER, withId(
+                BlockBehaviour.Properties.ofFullCopy(Blocks.OAK_SAPLING), "baobab_sapling")), "natural_blocks");
+
+        // Baobabs grow in savanna biomes only, and only while the switch is on at startup.
+        if (BetterVanillaConfig.enabled(FEATURE)) {
+            BiomeModifications.addFeature(
+                    BiomeSelectors.includeByKey(Biomes.SAVANNA, Biomes.SAVANNA_PLATEAU, Biomes.WINDSWEPT_SAVANNA),
+                    GenerationStep.Decoration.VEGETAL_DECORATION, BAOBAB_PLACED);
+        }
     }
 
     private static BlockBehaviour.Properties withId(BlockBehaviour.Properties props, String path) {
