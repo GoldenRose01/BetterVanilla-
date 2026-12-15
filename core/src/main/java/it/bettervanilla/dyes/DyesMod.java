@@ -11,7 +11,10 @@ import net.minecraft.core.registries.BuiltInRegistries;
 import net.minecraft.core.registries.Registries;
 import net.minecraft.resources.Identifier;
 import net.minecraft.resources.ResourceKey;
+import net.minecraft.core.component.DataComponents;
+import net.minecraft.world.item.BundleItem;
 import net.minecraft.world.item.Item;
+import net.minecraft.world.item.component.BundleContents;
 
 /**
  * Four additional dyes from Nekoma's Fixed: amber, aqua, crimson and indigo. Crimson was called maroon in Nekoma's.
@@ -45,6 +48,14 @@ public final class DyesMod implements ModInitializer {
                     new DyedBrushItem(color, DyedBrushItem.properties(color,
                             new Item.Properties().setId(ResourceKey.create(Registries.ITEM, id)))));
             CreativeTabItems.addTo("tools_and_utilities", brush);
+        }
+
+        for (int i = 0; i < DyedBlocks.COLORS.length; i++) {
+            Identifier id = Identifier.fromNamespaceAndPath(NAMESPACE, DyedBlocks.COLORS[i] + "_bundle");
+            Item bundle = Registry.register(BuiltInRegistries.ITEM, id,
+                    new BundleItem(new Item.Properties().setId(ResourceKey.create(Registries.ITEM, id))
+                            .stacksTo(1).component(DataComponents.BUNDLE_CONTENTS, BundleContents.EMPTY)));
+            CreativeTabItems.addTo("tools_and_utilities", bundle);
         }
     }
 }

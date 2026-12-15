@@ -60,5 +60,9 @@
   "block.bettervanilla.crimson_candle": "Candela cremisi",
   "block.bettervanilla.indigo_froglight": "Ranocchiluce indaco",
   "block.bettervanilla.indigo_candle": "Candela indaco",
-  "block.bettervanilla.baobab_sapling": "Germoglio di baobab"
+  "block.bettervanilla.baobab_sapling": "Germoglio di baobab",
+  "item.bettervanilla.amber_bundle": "Fagotto ambra",
+  "item.bettervanilla.aqua_bundle": "Fagotto acqua",
+  "item.bettervanilla.crimson_bundle": "Fagotto cremisi",
+  "item.bettervanilla.indigo_bundle": "Fagotto indaco"
 }

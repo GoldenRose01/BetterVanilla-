@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    "bettervanilla:amber_bundle",
+    "bettervanilla:aqua_bundle",
+    "bettervanilla:crimson_bundle",
+    "bettervanilla:indigo_bundle"
+  ]
+}

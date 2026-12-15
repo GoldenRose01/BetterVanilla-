@@ -73,5 +73,9 @@
   "block.bettervanilla.baobab_slab": "Baobab Slab",
   "block.bettervanilla.baobab_fence": "Baobab Fence",
   "block.bettervanilla.baobab_leaves": "Baobab Leaves",
-  "block.bettervanilla.baobab_sapling": "Baobab Sapling"
+  "block.bettervanilla.baobab_sapling": "Baobab Sapling",
+  "item.bettervanilla.amber_bundle": "Amber Bundle",
+  "item.bettervanilla.aqua_bundle": "Aqua Bundle",
+  "item.bettervanilla.crimson_bundle": "Crimson Bundle",
+  "item.bettervanilla.indigo_bundle": "Indigo Bundle"
 }
