@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/template_glass_pane_noside_alt",
+  "textures": {
+    "pane": "bettervanilla:block/aqua_stained_glass",
+    "edge": "bettervanilla:block/aqua_stained_glass",
+    "particle": "bettervanilla:block/aqua_stained_glass"
+  }
+}

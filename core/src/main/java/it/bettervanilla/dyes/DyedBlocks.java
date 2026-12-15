@@ -31,14 +31,14 @@ import java.util.Map;
 
 /**
  * Blocks for the four dyes (amber, aqua, crimson, indigo): wool, carpet, concrete, concrete powder,
- * glazed terracotta, stained glass, and bricks with slab, stairs and wall. The dyed brush paints any of them
+ * glazed terracotta, stained glass, stained glass pane, and bricks with slab, stairs and wall. The dyed brush paints any of them
  * in place, keeping the block's properties such as facing or half.
  */
 public final class DyedBlocks {
     public static final String[] COLORS = {"amber", "aqua", "crimson", "indigo"};
     public static final String[] FAMILIES = {
             "wool", "carpet", "concrete", "concrete_powder", "glazed_terracotta",
-            "stained_glass", "bricks", "brick_slab", "brick_stairs", "brick_wall"};
+            "stained_glass", "bricks", "brick_slab", "brick_stairs", "brick_wall", "stained_glass_pane"};
 
     private static final Block[][] BLOCKS = new Block[FAMILIES.length][COLORS.length];
     private static final Map<Block, int[]> LOOKUP = new HashMap<>();
@@ -79,6 +79,8 @@ public final class DyedBlocks {
             case "brick_stairs" -> block = new StairBlock(BLOCKS[6][color].defaultBlockState(),
                     withId(BlockBehaviour.Properties.ofFullCopy(Blocks.BRICK_STAIRS), id));
             case "brick_wall" -> block = new WallBlock(withId(BlockBehaviour.Properties.ofFullCopy(Blocks.BRICK_WALL), id));
+            case "stained_glass_pane" -> block = new DyedPaneBlock(withId(
+                    BlockBehaviour.Properties.ofFullCopy(Blocks.GLASS_PANE), id));
             default -> throw new IllegalStateException("Unknown dyed family " + FAMILIES[family]);
         }
         return block;
@@ -101,7 +103,7 @@ public final class DyedBlocks {
         };
         Registry.register(BuiltInRegistries.ITEM, id, item);
         item.registerBlocks(Item.BY_BLOCK, item);
-        CreativeTabItems.addTo(family >= 6 ? "building_blocks" : "colored_blocks", item);
+        CreativeTabItems.addTo(FAMILIES[family].startsWith("brick") ? "building_blocks" : "colored_blocks", item);
     }
 
     /**

@@ -42,8 +42,8 @@ public final class DyesMod implements ModInitializer {
             int color = i;
             Identifier id = Identifier.fromNamespaceAndPath(NAMESPACE, DyedBlocks.COLORS[i] + "_dyed_brush");
             DyedBrushItem brush = Registry.register(BuiltInRegistries.ITEM, id,
-                    new DyedBrushItem(color, new Item.Properties().setId(ResourceKey.create(Registries.ITEM, id))
-                            .stacksTo(1)));
+                    new DyedBrushItem(color, DyedBrushItem.properties(color,
+                            new Item.Properties().setId(ResourceKey.create(Registries.ITEM, id)))));
             CreativeTabItems.addTo("tools_and_utilities", brush);
         }
     }
