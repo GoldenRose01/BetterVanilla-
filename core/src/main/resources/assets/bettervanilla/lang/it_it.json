@@ -51,5 +51,13 @@
   "block.bettervanilla.indigo_bricks": "Mattoni Indaco",
   "block.bettervanilla.indigo_brick_slab": "Lastra di mattoni Indaco",
   "block.bettervanilla.indigo_brick_stairs": "Scale di mattoni Indaco",
-  "block.bettervanilla.indigo_brick_wall": "Muro di mattoni Indaco"
+  "block.bettervanilla.indigo_brick_wall": "Muro di mattoni Indaco",
+  "block.bettervanilla.amber_froglight": "Ranocchiluce ambra",
+  "block.bettervanilla.amber_candle": "Candela ambra",
+  "block.bettervanilla.aqua_froglight": "Ranocchiluce acqua",
+  "block.bettervanilla.aqua_candle": "Candela acqua",
+  "block.bettervanilla.crimson_froglight": "Ranocchiluce cremisi",
+  "block.bettervanilla.crimson_candle": "Candela cremisi",
+  "block.bettervanilla.indigo_froglight": "Ranocchiluce indaco",
+  "block.bettervanilla.indigo_candle": "Candela indaco"
 }

@@ -15,9 +15,11 @@ import net.minecraft.world.item.context.BlockPlaceContext;
 import net.minecraft.world.level.Level;
 import net.minecraft.world.level.block.Block;
 import net.minecraft.world.level.block.Blocks;
+import net.minecraft.world.level.block.CandleBlock;
 import net.minecraft.world.level.block.CarpetBlock;
 import net.minecraft.world.level.block.ConcretePowderBlock;
 import net.minecraft.world.level.block.GlazedTerracottaBlock;
+import net.minecraft.world.level.block.RotatedPillarBlock;
 import net.minecraft.world.level.block.SlabBlock;
 import net.minecraft.world.level.block.StairBlock;
 import net.minecraft.world.level.block.TransparentBlock;
@@ -31,14 +33,14 @@ import java.util.Map;
 
 /**
  * Blocks for the four dyes (amber, aqua, crimson, indigo): wool, carpet, concrete, concrete powder,
- * glazed terracotta, stained glass, stained glass pane, and bricks with slab, stairs and wall. The dyed brush paints any of them
+ * glazed terracotta, stained glass, stained glass pane, froglight, candle, and bricks with slab, stairs and wall. The dyed brush paints any of them
  * in place, keeping the block's properties such as facing or half.
  */
 public final class DyedBlocks {
     public static final String[] COLORS = {"amber", "aqua", "crimson", "indigo"};
     public static final String[] FAMILIES = {
             "wool", "carpet", "concrete", "concrete_powder", "glazed_terracotta",
-            "stained_glass", "bricks", "brick_slab", "brick_stairs", "brick_wall", "stained_glass_pane"};
+            "stained_glass", "bricks", "brick_slab", "brick_stairs", "brick_wall", "stained_glass_pane", "froglight", "candle"};
 
     private static final Block[][] BLOCKS = new Block[FAMILIES.length][COLORS.length];
     private static final Map<Block, int[]> LOOKUP = new HashMap<>();
@@ -81,6 +83,10 @@ public final class DyedBlocks {
             case "brick_wall" -> block = new WallBlock(withId(BlockBehaviour.Properties.ofFullCopy(Blocks.BRICK_WALL), id));
             case "stained_glass_pane" -> block = new DyedPaneBlock(withId(
                     BlockBehaviour.Properties.ofFullCopy(Blocks.GLASS_PANE), id));
+            case "froglight" -> block = new RotatedPillarBlock(withId(
+                    BlockBehaviour.Properties.ofFullCopy(Blocks.OCHRE_FROGLIGHT), id));
+            case "candle" -> block = new CandleBlock(withId(
+                    BlockBehaviour.Properties.ofFullCopy(Blocks.CANDLE), id));
             default -> throw new IllegalStateException("Unknown dyed family " + FAMILIES[family]);
         }
         return block;

@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:block/template_candle",
+  "textures": {
+    "all": "bettervanilla:block/aqua_candle",
+    "particle": "bettervanilla:block/aqua_candle"
+  }
+}
