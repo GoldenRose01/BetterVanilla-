@@ -81,5 +81,9 @@
   "block.bettervanilla.amber_bed": "Amber Bed",
   "block.bettervanilla.aqua_bed": "Aqua Bed",
   "block.bettervanilla.crimson_bed": "Crimson Bed",
-  "block.bettervanilla.indigo_bed": "Indigo Bed"
+  "block.bettervanilla.indigo_bed": "Indigo Bed",
+  "block.bettervanilla.amber_shulker_box": "Amber Shulker Box",
+  "block.bettervanilla.aqua_shulker_box": "Aqua Shulker Box",
+  "block.bettervanilla.crimson_shulker_box": "Crimson Shulker Box",
+  "block.bettervanilla.indigo_shulker_box": "Indigo Shulker Box"
 }

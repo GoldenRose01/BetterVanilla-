@@ -39,6 +39,10 @@
   "mixins": [
     "bettervanilla_beacon.mixins.json",
     "bettervanilla_cauldrons.mixins.json",
+    {
+      "config": "bettervanilla_dyes.mixins.json",
+      "environment": "client"
+    },
     "bettervanilla_elevators.mixins.json",
     "bettervanilla_farmtools.mixins.json",
     "bettervanilla_keepinventory.mixins.json",

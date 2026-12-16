@@ -68,5 +68,9 @@
   "block.bettervanilla.amber_bed": "Letto ambra",
   "block.bettervanilla.aqua_bed": "Letto acqua",
   "block.bettervanilla.crimson_bed": "Letto cremisi",
-  "block.bettervanilla.indigo_bed": "Letto indaco"
+  "block.bettervanilla.indigo_bed": "Letto indaco",
+  "block.bettervanilla.amber_shulker_box": "Scatola shulker ambra",
+  "block.bettervanilla.aqua_shulker_box": "Scatola shulker acqua",
+  "block.bettervanilla.crimson_shulker_box": "Scatola shulker cremisi",
+  "block.bettervanilla.indigo_shulker_box": "Scatola shulker indaco"
 }

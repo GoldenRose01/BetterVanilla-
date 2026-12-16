@@ -56,6 +56,17 @@ public final class DyesMod implements ModInitializer {
         }
 
         for (int i = 0; i < DyedBlocks.COLORS.length; i++) {
+            Identifier boxId = Identifier.fromNamespaceAndPath(NAMESPACE, DyedBlocks.COLORS[i] + "_shulker_box");
+            Block box = Registry.register(BuiltInRegistries.BLOCK, boxId, new DyedShulkerBoxBlock(i,
+                    BlockBehaviour.Properties.ofFullCopy(Blocks.SHULKER_BOX).setId(ResourceKey.create(Registries.BLOCK, boxId))));
+            BlockItem boxItem = new BlockItem(box, new Item.Properties().setId(ResourceKey.create(Registries.ITEM, boxId))
+                    .useBlockDescriptionPrefix());
+            Registry.register(BuiltInRegistries.ITEM, boxId, boxItem);
+            boxItem.registerBlocks(Item.BY_BLOCK, boxItem);
+            CreativeTabItems.addTo("colored_blocks", boxItem);
+        }
+
+        for (int i = 0; i < DyedBlocks.COLORS.length; i++) {
             Identifier bedId = Identifier.fromNamespaceAndPath(NAMESPACE, DyedBlocks.COLORS[i] + "_bed");
             Block bed = Registry.register(BuiltInRegistries.BLOCK, bedId, new DyedBedBlock(
                     BlockBehaviour.Properties.ofFullCopy(Blocks.BED.pick(DyeColor.WHITE)).setId(ResourceKey.create(Registries.BLOCK, bedId))));
