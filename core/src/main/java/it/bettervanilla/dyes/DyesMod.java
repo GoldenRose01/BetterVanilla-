@@ -12,7 +12,12 @@ import net.minecraft.core.registries.Registries;
 import net.minecraft.resources.Identifier;
 import net.minecraft.resources.ResourceKey;
 import net.minecraft.core.component.DataComponents;
+import net.minecraft.world.item.BlockItem;
+import net.minecraft.world.item.DyeColor;
 import net.minecraft.world.item.BundleItem;
+import net.minecraft.world.level.block.Block;
+import net.minecraft.world.level.block.Blocks;
+import net.minecraft.world.level.block.state.BlockBehaviour;
 import net.minecraft.world.item.Item;
 import net.minecraft.world.item.component.BundleContents;
 
@@ -48,6 +53,17 @@ public final class DyesMod implements ModInitializer {
                     new DyedBrushItem(color, DyedBrushItem.properties(color,
                             new Item.Properties().setId(ResourceKey.create(Registries.ITEM, id)))));
             CreativeTabItems.addTo("tools_and_utilities", brush);
+        }
+
+        for (int i = 0; i < DyedBlocks.COLORS.length; i++) {
+            Identifier bedId = Identifier.fromNamespaceAndPath(NAMESPACE, DyedBlocks.COLORS[i] + "_bed");
+            Block bed = Registry.register(BuiltInRegistries.BLOCK, bedId, new DyedBedBlock(
+                    BlockBehaviour.Properties.ofFullCopy(Blocks.BED.pick(DyeColor.WHITE)).setId(ResourceKey.create(Registries.BLOCK, bedId))));
+            BlockItem bedItem = new BlockItem(bed, new Item.Properties().setId(ResourceKey.create(Registries.ITEM, bedId))
+                    .useBlockDescriptionPrefix());
+            Registry.register(BuiltInRegistries.ITEM, bedId, bedItem);
+            bedItem.registerBlocks(Item.BY_BLOCK, bedItem);
+            CreativeTabItems.addTo("colored_blocks", bedItem);
         }
 
         for (int i = 0; i < DyedBlocks.COLORS.length; i++) {

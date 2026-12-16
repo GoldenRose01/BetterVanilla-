@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/template_bed_head",
+  "textures": {
+    "east": "bettervanilla:block/aqua_bed_head_east",
+    "up": "bettervanilla:block/aqua_bed_head_up",
+    "west": "bettervanilla:block/aqua_bed_head_west"
+  }
+}

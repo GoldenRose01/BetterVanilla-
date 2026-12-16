@@ -64,5 +64,9 @@
   "item.bettervanilla.amber_bundle": "Fagotto ambra",
   "item.bettervanilla.aqua_bundle": "Fagotto acqua",
   "item.bettervanilla.crimson_bundle": "Fagotto cremisi",
-  "item.bettervanilla.indigo_bundle": "Fagotto indaco"
+  "item.bettervanilla.indigo_bundle": "Fagotto indaco",
+  "block.bettervanilla.amber_bed": "Letto ambra",
+  "block.bettervanilla.aqua_bed": "Letto acqua",
+  "block.bettervanilla.crimson_bed": "Letto cremisi",
+  "block.bettervanilla.indigo_bed": "Letto indaco"
 }

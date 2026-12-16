@@ -1,0 +1,9 @@
+{
+  "parent": "minecraft:block/template_bed_foot",
+  "textures": {
+    "east": "bettervanilla:block/indigo_bed_foot_east",
+    "south": "bettervanilla:block/indigo_bed_foot_south",
+    "up": "bettervanilla:block/indigo_bed_foot_up",
+    "west": "bettervanilla:block/indigo_bed_foot_west"
+  }
+}
