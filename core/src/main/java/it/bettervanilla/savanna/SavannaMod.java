@@ -27,7 +27,6 @@ import net.minecraft.world.item.context.BlockPlaceContext;
 import net.minecraft.world.level.block.Block;
 import net.minecraft.world.level.block.Blocks;
 import net.minecraft.world.level.block.FenceBlock;
-import net.minecraft.world.level.block.LeavesBlock;
 import net.minecraft.world.level.block.RotatedPillarBlock;
 import net.minecraft.world.level.block.SlabBlock;
 import net.minecraft.world.level.block.StairBlock;
@@ -36,7 +35,7 @@ import net.minecraft.world.level.block.state.BlockState;
 
 /**
  * Baobab wood from Nekoma's Fixed: logs, stripped logs, planks, stairs, slab, fence and leaves. Logs craft into
- * planks, so the baobab set fits the normal wood set. The sapling and tree are included; fruit, seeds, termites and hollow logs are not yet. Everything is gated by the "savanna" switch.
+ * planks, so the baobab set fits the normal wood set. The sapling, tree, fruit and rope are included; seeds, termites and hollow logs are not yet. Everything is gated by the "savanna" switch.
  */
 public final class SavannaMod implements ModInitializer {
     public static final String FEATURE = "savanna";
@@ -48,6 +47,11 @@ public final class SavannaMod implements ModInitializer {
     /** Its placement, used by the biome modification below. */
     private static final ResourceKey<PlacedFeature> BAOBAB_PLACED = ResourceKey.create(Registries.PLACED_FEATURE,
             Identifier.fromNamespaceAndPath(NAMESPACE, "baobab"));
+    /** Blocks used by the leaves, fruit and rope. Set during startup. */
+    public static Block BAOBAB_LEAVES;
+    public static Block BAOBAB_FRUIT;
+    public static Block BAOBAB_ROPE;
+
     /** Grows the sapling into the baobab tree. */
     private static final TreeGrower BAOBAB_GROWER = new TreeGrower(WeightedList.of(BAOBAB_TREE),
             WeightedList.of(), WeightedList.of(), BAOBAB_TREE);
@@ -71,8 +75,12 @@ public final class SavannaMod implements ModInitializer {
                 BlockBehaviour.Properties.ofFullCopy(Blocks.OAK_SLAB), "baobab_slab")), "building_blocks");
         register("baobab_fence", new FenceBlock(withId(
                 BlockBehaviour.Properties.ofFullCopy(Blocks.OAK_FENCE), "baobab_fence")), "building_blocks");
-        register("baobab_leaves", new LeavesBlock(Optional.empty(), withId(
+        BAOBAB_LEAVES = register("baobab_leaves", new BaobabLeavesBlock(Optional.empty(), withId(
                 BlockBehaviour.Properties.ofFullCopy(Blocks.OAK_LEAVES), "baobab_leaves")), "natural_blocks");
+        BAOBAB_FRUIT = registerUnplaceable("baobab_fruit", new BaobabFruitBlock(withId(
+                BlockBehaviour.Properties.ofFullCopy(Blocks.OAK_LEAVES).noCollision(), "baobab_fruit")));
+        BAOBAB_ROPE = registerUnplaceable("baobab_rope", new BaobabRopeBlock(withId(
+                BlockBehaviour.Properties.ofFullCopy(Blocks.VINE), "baobab_rope")));
         register("baobab_sapling", new SaplingBlock(BAOBAB_GROWER, withId(
                 BlockBehaviour.Properties.ofFullCopy(Blocks.OAK_SAPLING), "baobab_sapling")), "natural_blocks");
 
@@ -87,6 +95,12 @@ public final class SavannaMod implements ModInitializer {
     private static BlockBehaviour.Properties withId(BlockBehaviour.Properties props, String path) {
         Identifier id = Identifier.fromNamespaceAndPath(NAMESPACE, path);
         return props.setId(ResourceKey.create(Registries.BLOCK, id));
+    }
+
+    /** A block with no item: fruit and rope only come from the tree itself. */
+    private static Block registerUnplaceable(String path, Block block) {
+        Identifier id = Identifier.fromNamespaceAndPath(NAMESPACE, path);
+        return Registry.register(BuiltInRegistries.BLOCK, id, block);
     }
 
     private static Block register(String path, Block block, String tab) {

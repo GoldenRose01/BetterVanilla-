@@ -1,0 +1,16 @@
+{
+  "variants": {
+    "age=0": {
+      "model": "bettervanilla:block/baobab_fruit"
+    },
+    "age=1": {
+      "model": "bettervanilla:block/baobab_fruit"
+    },
+    "age=2": {
+      "model": "bettervanilla:block/baobab_fruit"
+    },
+    "age=3": {
+      "model": "bettervanilla:block/baobab_fruit"
+    }
+  }
+}
