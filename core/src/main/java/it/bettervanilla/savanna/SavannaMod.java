@@ -45,6 +45,8 @@ public final class SavannaMod implements ModInitializer {
     private static final ResourceKey<Feature> BAOBAB_TREE = ResourceKey.create(Registries.FEATURE,
             Identifier.fromNamespaceAndPath(NAMESPACE, "baobab"));
     /** Its placement, used by the biome modification below. */
+    private static final ResourceKey<PlacedFeature> TERMITE_MOUND_PLACED = ResourceKey.create(Registries.PLACED_FEATURE,
+            Identifier.fromNamespaceAndPath(NAMESPACE, "termite_mound"));
     private static final ResourceKey<PlacedFeature> BAOBAB_PLACED = ResourceKey.create(Registries.PLACED_FEATURE,
             Identifier.fromNamespaceAndPath(NAMESPACE, "baobab"));
     /** Blocks used by the leaves, fruit and rope. Set during startup. */
@@ -52,6 +54,8 @@ public final class SavannaMod implements ModInitializer {
     public static Block BAOBAB_FRUIT;
     public static Block BAOBAB_ROPE;
     public static Block BAOBAB_SEEDS;
+    public static Block TERMITE_MOUND;
+    public static Block HOLLOW_LOG;
 
     /** Grows the sapling into the baobab tree. */
     private static final TreeGrower BAOBAB_GROWER = new TreeGrower(WeightedList.of(BAOBAB_TREE),
@@ -86,12 +90,20 @@ public final class SavannaMod implements ModInitializer {
                 BlockBehaviour.Properties.ofFullCopy(Blocks.OAK_LEAVES).noCollision(), "baobab_seeds")), "natural_blocks");
         register("baobab_sapling", new SaplingBlock(BAOBAB_GROWER, withId(
                 BlockBehaviour.Properties.ofFullCopy(Blocks.OAK_SAPLING), "baobab_sapling")), "natural_blocks");
+        HOLLOW_LOG = registerUnplaceable("hollow_log", new RotatedPillarBlock(withId(
+                BlockBehaviour.Properties.ofFullCopy(Blocks.OAK_LOG), "hollow_log")));
+        TERMITE_MOUND = register("termite_mound", new TermiteMoundBlock(withId(
+                BlockBehaviour.Properties.ofFullCopy(Blocks.DIRT), "termite_mound")), "natural_blocks");
 
         // Baobabs grow in savanna biomes only, and only while the switch is on at startup.
         if (BetterVanillaConfig.enabled(FEATURE)) {
             BiomeModifications.addFeature(
                     BiomeSelectors.includeByKey(Biomes.SAVANNA, Biomes.SAVANNA_PLATEAU, Biomes.WINDSWEPT_SAVANNA),
                     GenerationStep.Decoration.VEGETAL_DECORATION, BAOBAB_PLACED);
+            BiomeModifications.addFeature(
+                    BiomeSelectors.includeByKey(Biomes.SAVANNA, Biomes.SAVANNA_PLATEAU, Biomes.WINDSWEPT_SAVANNA,
+                            Biomes.DESERT),
+                    GenerationStep.Decoration.VEGETAL_DECORATION, TERMITE_MOUND_PLACED);
         }
     }
 

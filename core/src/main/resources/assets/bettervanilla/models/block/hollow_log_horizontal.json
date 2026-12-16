@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:block/cube_column_horizontal",
+  "textures": {
+    "end": "bettervanilla:block/hollow_log_top",
+    "side": "bettervanilla:block/hollow_log"
+  }
+}
