@@ -26,7 +26,7 @@ abstract class NaturalSpawnerMixin {
             double distance,
             CallbackInfoReturnable<Boolean> cir
     ) {
-        int radius = it.bettervanilla.core.BetterVanillaConfig.number("spawnProtectionRadius", 0, 8);
+        int radius = level.getGameRules().get(it.bettervanilla.core.GameplayRules.SPAWN_PROTECTION_RADIUS);
         if (radius == 0) return;
         for (int dx = -radius; dx <= radius; dx++) {
             for (int dy = -radius; dy <= radius; dy++) {

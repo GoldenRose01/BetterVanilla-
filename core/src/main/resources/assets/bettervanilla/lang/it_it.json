@@ -103,5 +103,27 @@
   "bettervanilla.feature.treecut.tooltip": "Imposta cosa succede quando ti accovacci e rompi il tronco di un albero: disattivato, abbatti (tutto l'albero) o taglia. Vale subito.",
   "block.bettervanilla.stored_anvil": "Incudine con deposito",
   "block.bettervanilla.stored_chipped_anvil": "Incudine scheggiata con deposito",
-  "block.bettervanilla.stored_damaged_anvil": "Incudine danneggiata con deposito"
+  "block.bettervanilla.stored_damaged_anvil": "Incudine danneggiata con deposito",
+
+  "gamerule.category.bettervanilla.bettervanilla": "BetterVanilla+",
+  "gamerule.bettervanilla.beacon_enabled": "Sazietà da mela d'oro sul Faro",
+  "gamerule.bettervanilla.beacon_enabled.description": "Permette a una mela d'oro lasciata cadere su un Faro attivo con Rigenerazione selezionata di dare sazietà ai giocatori vicini.",
+  "gamerule.bettervanilla.beacon_required_level": "Livello richiesto del Faro",
+  "gamerule.bettervanilla.beacon_required_level.description": "Livello minimo della piramide del Faro (da 1 a 4) richiesto per l'effetto della mela d'oro.",
+  "gamerule.bettervanilla.beacon_cooldown_ticks": "Cooldown del Faro (tick)",
+  "gamerule.bettervanilla.beacon_cooldown_ticks.description": "Tick (20 al secondo) prima che lo stesso Faro possa usare un'altra mela d'oro.",
+  "gamerule.bettervanilla.beacon_range": "Raggio del Faro",
+  "gamerule.bettervanilla.beacon_range.description": "Raggio in blocchi attorno al Faro entro cui i giocatori ricevono sazietà dalla mela d'oro.",
+  "gamerule.bettervanilla.beacon_saturation_amplifier": "Livello di sazietà del Faro",
+  "gamerule.bettervanilla.beacon_saturation_amplifier.description": "Intensità della sazietà data ai giocatori vicini (0 corrisponde al livello I).",
+  "gamerule.bettervanilla.elevator_range": "Raggio dell'ascensore",
+  "gamerule.bettervanilla.elevator_range.description": "Distanza massima in blocchi in cui un ascensore cerca il piano successivo.",
+  "gamerule.bettervanilla.elevator_cooldown_ticks": "Cooldown dell'ascensore (tick)",
+  "gamerule.bettervanilla.elevator_cooldown_ticks.description": "Tick (20 al secondo) che un giocatore deve attendere tra un uso e l'altro dell'ascensore.",
+  "gamerule.bettervanilla.spawn_protection_radius": "Raggio di protezione dagli spawn degli ascensori",
+  "gamerule.bettervanilla.spawn_protection_radius.description": "Raggio in blocchi attorno a un ascensore in cui i mob non nascono naturalmente.",
+  "gamerule.bettervanilla.tree_max_logs": "Tronchi massimi del taglio albero",
+  "gamerule.bettervanilla.tree_max_logs.description": "Numero massimo di tronchi rimossi con un solo taglio d'albero.",
+  "gamerule.bettervanilla.tree_max_leaves": "Foglie massime del taglio albero",
+  "gamerule.bettervanilla.tree_max_leaves.description": "Numero massimo di foglie rimosse con un solo taglio d'albero."
 }

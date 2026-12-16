@@ -105,5 +105,27 @@
   "bettervanilla.feature.treecut.tooltip": "Sets what happens when you sneak and break a tree's log: off, fell (the whole tree is cut) or chop. Applies immediately.",
   "block.bettervanilla.stored_anvil": "Anvil with Storage",
   "block.bettervanilla.stored_chipped_anvil": "Chipped Anvil with Storage",
-  "block.bettervanilla.stored_damaged_anvil": "Damaged Anvil with Storage"
+  "block.bettervanilla.stored_damaged_anvil": "Damaged Anvil with Storage",
+
+  "gamerule.category.bettervanilla.bettervanilla": "BetterVanilla+",
+  "gamerule.bettervanilla.beacon_enabled": "Beacon golden apple saturation",
+  "gamerule.bettervanilla.beacon_enabled.description": "Lets a golden apple dropped on an active Beacon with Regeneration selected give saturation to nearby players.",
+  "gamerule.bettervanilla.beacon_required_level": "Beacon required level",
+  "gamerule.bettervanilla.beacon_required_level.description": "Minimum Beacon pyramid level (1 to 4) needed for the golden apple effect.",
+  "gamerule.bettervanilla.beacon_cooldown_ticks": "Beacon cooldown (ticks)",
+  "gamerule.bettervanilla.beacon_cooldown_ticks.description": "Ticks (20 per second) before the same Beacon can use another golden apple.",
+  "gamerule.bettervanilla.beacon_range": "Beacon range",
+  "gamerule.bettervanilla.beacon_range.description": "Radius in blocks around the Beacon where players receive saturation from the golden apple.",
+  "gamerule.bettervanilla.beacon_saturation_amplifier": "Beacon saturation level",
+  "gamerule.bettervanilla.beacon_saturation_amplifier.description": "Strength of the saturation given to nearby players (0 is level I).",
+  "gamerule.bettervanilla.elevator_range": "Elevator range",
+  "gamerule.bettervanilla.elevator_range.description": "Maximum distance in blocks an elevator searches for the next floor.",
+  "gamerule.bettervanilla.elevator_cooldown_ticks": "Elevator cooldown (ticks)",
+  "gamerule.bettervanilla.elevator_cooldown_ticks.description": "Ticks (20 per second) a player must wait between elevator uses.",
+  "gamerule.bettervanilla.spawn_protection_radius": "Elevator spawn protection radius",
+  "gamerule.bettervanilla.spawn_protection_radius.description": "Radius in blocks around an elevator where mobs do not spawn naturally.",
+  "gamerule.bettervanilla.tree_max_logs": "Tree cut max logs",
+  "gamerule.bettervanilla.tree_max_logs.description": "Maximum number of logs removed in one tree cut.",
+  "gamerule.bettervanilla.tree_max_leaves": "Tree cut max leaves",
+  "gamerule.bettervanilla.tree_max_leaves.description": "Maximum number of leaves removed in one tree cut."
 }

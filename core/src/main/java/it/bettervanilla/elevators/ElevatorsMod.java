@@ -7,6 +7,7 @@ import net.minecraft.core.registries.BuiltInRegistries;
 import net.minecraft.core.registries.Registries;
 import net.minecraft.resources.Identifier;
 import net.minecraft.resources.ResourceKey;
+import net.minecraft.server.level.ServerLevel;
 import net.minecraft.server.level.ServerPlayer;
 import net.minecraft.network.chat.Component;
 import net.minecraft.sounds.SoundEvents;
@@ -25,6 +26,7 @@ import net.minecraft.world.level.block.state.BlockBehaviour;
 import net.minecraft.world.phys.BlockHitResult;
 import it.bettervanilla.core.BetterVanillaConfig;
 import it.bettervanilla.core.BetterVanillaTab;
+import it.bettervanilla.core.GameplayRules;
 import com.google.gson.JsonObject;
 import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;
@@ -102,12 +104,9 @@ public final class ElevatorsMod implements ModInitializer {
     @Override
     public void onInitialize() {
         JsonObject defaults = new JsonObject();
-        defaults.addProperty("elevatorRange", 128);
-        defaults.addProperty("elevatorCooldownTicks", 8);
         defaults.addProperty("particleRadius", 15);
         defaults.addProperty("particleIntervalTicks", 10);
         defaults.addProperty("particlesPerElevator", 4);
-        defaults.addProperty("spawnProtectionRadius", 2);
         BetterVanillaConfig.register(defaults);
         LOGGER.info("Elevators initialized with {} elevator variants", ELEVATOR_BLOCKS.size());
     }
@@ -115,14 +114,15 @@ public final class ElevatorsMod implements ModInitializer {
     private static InteractionResult useElevator(Player player, Level level, BlockPos source) {
         if (level.isClientSide()) return InteractionResult.SUCCESS;
         if (!(player instanceof ServerPlayer serverPlayer)) return InteractionResult.PASS;
+        if (!(level instanceof ServerLevel serverLevel)) return InteractionResult.PASS;
 
         long now = level.getGameTime();
         Long previous = LAST_USE.get(serverPlayer);
-        if (previous != null && now - previous < BetterVanillaConfig.number("elevatorCooldownTicks", 0, 1200)) return InteractionResult.CONSUME;
+        if (previous != null && now - previous < serverLevel.getGameRules().get(GameplayRules.ELEVATOR_COOLDOWN_TICKS)) return InteractionResult.CONSUME;
         LAST_USE.put(serverPlayer, now);
 
         int direction = player.isShiftKeyDown() ? -1 : 1;
-        BlockPos destination = findDestination(level, source, direction);
+        BlockPos destination = findDestination(level, source, direction, serverLevel.getGameRules().get(GameplayRules.ELEVATOR_RANGE));
         if (destination == null) {
             serverPlayer.sendOverlayMessage(Component.translatable("message.bettervanilla.no_destination"));
             return InteractionResult.CONSUME;
@@ -164,10 +164,10 @@ public final class ElevatorsMod implements ModInitializer {
         }
     }
 
-    private static BlockPos findDestination(Level level, BlockPos source, int direction) {
+    private static BlockPos findDestination(Level level, BlockPos source, int direction, int range) {
         int minY = level.getMinY();
         int maxY = level.getMaxY() - 2;
-        for (int distance = 1; distance <= BetterVanillaConfig.number("elevatorRange", 1, 4096); distance++) {
+        for (int distance = 1; distance <= range; distance++) {
             int y = source.getY() + direction * distance;
             if (y < minY || y > maxY) break;
             BlockPos candidate = new BlockPos(source.getX(), y, source.getZ());

@@ -1,6 +1,7 @@
 package it.bettervanilla.treecut;
 
 import it.bettervanilla.core.BetterVanillaConfig;
+import it.bettervanilla.core.GameplayRules;
 import net.fabricmc.fabric.api.event.player.PlayerBlockBreakEvents;
 import net.fabricmc.loader.api.FabricLoader;
 import net.minecraft.core.BlockPos;
@@ -215,8 +216,8 @@ public final class TreeFeller {
     private static record TreeScanResult(Set<BlockPos> logs, Set<BlockPos> leaves) {}
 
     private static TreeScanResult scanTree(ServerLevel level, BlockPos startPos, BlockState startState) {
-        int maxLogs = BetterVanillaConfig.number("treeMaxLogs", 10, 1024);
-        int maxLeaves = BetterVanillaConfig.number("treeMaxLeaves", 10, 2048);
+        int maxLogs = level.getGameRules().get(GameplayRules.TREE_MAX_LOGS);
+        int maxLeaves = level.getGameRules().get(GameplayRules.TREE_MAX_LEAVES);
 
         Set<BlockPos> logs = new LinkedHashSet<>();
         Set<BlockPos> leaves = new LinkedHashSet<>();

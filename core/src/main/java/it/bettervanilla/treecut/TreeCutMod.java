@@ -14,8 +14,6 @@ public final class TreeCutMod implements ModInitializer {
     public void onInitialize() {
         JsonObject defaults = new JsonObject();
         defaults.addProperty(TreeCutSettings.KEY, TreeCutMode.FELL.getId());
-        defaults.addProperty("treeMaxLogs", 256);
-        defaults.addProperty("treeMaxLeaves", 512);
         BetterVanillaConfig.register(defaults);
 
         TreeFeller.register();

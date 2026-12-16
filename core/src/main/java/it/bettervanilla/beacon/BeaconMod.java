@@ -7,12 +7,7 @@ import net.fabricmc.api.ModInitializer;
 public final class BeaconMod implements ModInitializer {
     @Override
     public void onInitialize() {
-        JsonObject defaults = new JsonObject();
-        defaults.addProperty("beaconEnabled", true);
-        defaults.addProperty("beaconRequiredLevel", 4);
-        defaults.addProperty("beaconCooldownTicks", 20);
-        defaults.addProperty("beaconRange", 50);
-        defaults.addProperty("saturationAmplifier", 4);
-        BetterVanillaConfig.register(defaults);
+        // Beacon settings are gamerules now (see GameplayRules); no config defaults remain here.
+        BetterVanillaConfig.register(new JsonObject());
     }
 }
