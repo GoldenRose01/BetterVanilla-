@@ -1,0 +1,16 @@
+{
+  "fabric:load_conditions": [
+    {
+      "condition": "bettervanilla:feature_enabled",
+      "feature": "dyes"
+    }
+  ],
+  "type": "minecraft:crafting_transmute",
+  "category": "equipment",
+  "group": "bed_dye",
+  "input": "#minecraft:beds",
+  "material": "bettervanilla:crimson_dye",
+  "result": {
+    "id": "bettervanilla:crimson_bed"
+  }
+}

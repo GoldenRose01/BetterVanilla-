@@ -1,0 +1,21 @@
+{
+  "fabric:load_conditions": [
+    {
+      "condition": "bettervanilla:feature_enabled",
+      "feature": "dyes"
+    }
+  ],
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "###",
+    "###"
+  ],
+  "key": {
+    "#": "bettervanilla:aqua_stained_glass"
+  },
+  "result": {
+    "id": "bettervanilla:aqua_stained_glass_pane",
+    "count": 16
+  }
+}

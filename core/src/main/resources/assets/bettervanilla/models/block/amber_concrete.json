@@ -1,0 +1,15 @@
+{
+  "parent": "minecraft:block/white_concrete",
+  "textures": {
+    "all": "bettervanilla:block/amber_concrete",
+    "wool": "bettervanilla:block/amber_concrete",
+    "pattern": "bettervanilla:block/amber_concrete",
+    "top": "bettervanilla:block/amber_concrete",
+    "side": "bettervanilla:block/amber_concrete",
+    "bottom": "bettervanilla:block/amber_concrete",
+    "end": "bettervanilla:block/amber_concrete",
+    "particle": "bettervanilla:block/amber_concrete",
+    "wall": "bettervanilla:block/amber_concrete",
+    "texture": "bettervanilla:block/amber_concrete"
+  }
+}

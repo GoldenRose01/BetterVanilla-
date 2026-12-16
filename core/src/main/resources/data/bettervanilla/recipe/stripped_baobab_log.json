@@ -1,0 +1,17 @@
+{
+  "fabric:load_conditions": [
+    {
+      "condition": "bettervanilla:feature_enabled",
+      "feature": "savanna"
+    }
+  ],
+  "type": "minecraft:crafting_shapeless",
+  "category": "building",
+  "ingredients": [
+    "bettervanilla:baobab_log"
+  ],
+  "result": {
+    "id": "bettervanilla:stripped_baobab_log",
+    "count": 1
+  }
+}

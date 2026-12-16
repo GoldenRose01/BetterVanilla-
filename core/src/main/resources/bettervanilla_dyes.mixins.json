@@ -1,0 +1,9 @@
+{
+  "required": true,
+  "package": "it.bettervanilla.dyes.mixin",
+  "compatibilityLevel": "JAVA_25",
+  "client": ["ShulkerBoxRendererMixin", "ShulkerBoxRenderStateMixin"],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

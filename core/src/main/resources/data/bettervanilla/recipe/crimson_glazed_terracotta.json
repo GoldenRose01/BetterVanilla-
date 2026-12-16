@@ -1,0 +1,18 @@
+{
+  "fabric:load_conditions": [
+    {
+      "condition": "bettervanilla:feature_enabled",
+      "feature": "dyes"
+    }
+  ],
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "bettervanilla:crimson_dye",
+    "minecraft:white_glazed_terracotta"
+  ],
+  "result": {
+    "id": "bettervanilla:crimson_glazed_terracotta",
+    "count": 1
+  }
+}

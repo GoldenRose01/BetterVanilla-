@@ -1,0 +1,15 @@
+{
+  "parent": "minecraft:block/brick_slab",
+  "textures": {
+    "all": "bettervanilla:block/aqua_bricks",
+    "wool": "bettervanilla:block/aqua_bricks",
+    "pattern": "bettervanilla:block/aqua_bricks",
+    "top": "bettervanilla:block/aqua_bricks",
+    "side": "bettervanilla:block/aqua_bricks",
+    "bottom": "bettervanilla:block/aqua_bricks",
+    "end": "bettervanilla:block/aqua_bricks",
+    "particle": "bettervanilla:block/aqua_bricks",
+    "wall": "bettervanilla:block/aqua_bricks",
+    "texture": "bettervanilla:block/aqua_bricks"
+  }
+}

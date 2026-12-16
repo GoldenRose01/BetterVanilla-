@@ -1,0 +1,15 @@
+{
+  "parent": "minecraft:block/white_carpet",
+  "textures": {
+    "all": "bettervanilla:block/indigo_wool",
+    "wool": "bettervanilla:block/indigo_wool",
+    "pattern": "bettervanilla:block/indigo_wool",
+    "top": "bettervanilla:block/indigo_wool",
+    "side": "bettervanilla:block/indigo_wool",
+    "bottom": "bettervanilla:block/indigo_wool",
+    "end": "bettervanilla:block/indigo_wool",
+    "particle": "bettervanilla:block/indigo_wool",
+    "wall": "bettervanilla:block/indigo_wool",
+    "texture": "bettervanilla:block/indigo_wool"
+  }
+}

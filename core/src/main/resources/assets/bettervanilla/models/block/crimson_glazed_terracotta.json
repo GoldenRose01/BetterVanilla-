@@ -1,0 +1,15 @@
+{
+  "parent": "minecraft:block/white_glazed_terracotta",
+  "textures": {
+    "all": "bettervanilla:block/crimson_glazed_terracotta",
+    "wool": "bettervanilla:block/crimson_glazed_terracotta",
+    "pattern": "bettervanilla:block/crimson_glazed_terracotta",
+    "top": "bettervanilla:block/crimson_glazed_terracotta",
+    "side": "bettervanilla:block/crimson_glazed_terracotta",
+    "bottom": "bettervanilla:block/crimson_glazed_terracotta",
+    "end": "bettervanilla:block/crimson_glazed_terracotta",
+    "particle": "bettervanilla:block/crimson_glazed_terracotta",
+    "wall": "bettervanilla:block/crimson_glazed_terracotta",
+    "texture": "bettervanilla:block/crimson_glazed_terracotta"
+  }
+}

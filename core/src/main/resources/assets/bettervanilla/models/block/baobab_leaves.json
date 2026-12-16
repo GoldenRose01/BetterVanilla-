@@ -1,0 +1,14 @@
+{
+  "parent": "minecraft:block/oak_leaves",
+  "textures": {
+    "all": "bettervanilla:block/baobab_leaves",
+    "pattern": "bettervanilla:block/baobab_leaves",
+    "top": "bettervanilla:block/baobab_leaves",
+    "side": "bettervanilla:block/baobab_leaves",
+    "bottom": "bettervanilla:block/baobab_leaves",
+    "end": "bettervanilla:block/baobab_leaves",
+    "particle": "bettervanilla:block/baobab_leaves",
+    "texture": "bettervanilla:block/baobab_leaves",
+    "wall": "bettervanilla:block/baobab_leaves"
+  }
+}

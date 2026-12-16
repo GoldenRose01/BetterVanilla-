@@ -1,0 +1,15 @@
+{
+  "parent": "minecraft:block/brick_stairs",
+  "textures": {
+    "all": "bettervanilla:block/indigo_bricks",
+    "wool": "bettervanilla:block/indigo_bricks",
+    "pattern": "bettervanilla:block/indigo_bricks",
+    "top": "bettervanilla:block/indigo_bricks",
+    "side": "bettervanilla:block/indigo_bricks",
+    "bottom": "bettervanilla:block/indigo_bricks",
+    "end": "bettervanilla:block/indigo_bricks",
+    "particle": "bettervanilla:block/indigo_bricks",
+    "wall": "bettervanilla:block/indigo_bricks",
+    "texture": "bettervanilla:block/indigo_bricks"
+  }
+}

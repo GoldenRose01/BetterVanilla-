@@ -1,0 +1,15 @@
+{
+  "parent": "minecraft:block/white_concrete_powder",
+  "textures": {
+    "all": "bettervanilla:block/amber_concrete_powder",
+    "wool": "bettervanilla:block/amber_concrete_powder",
+    "pattern": "bettervanilla:block/amber_concrete_powder",
+    "top": "bettervanilla:block/amber_concrete_powder",
+    "side": "bettervanilla:block/amber_concrete_powder",
+    "bottom": "bettervanilla:block/amber_concrete_powder",
+    "end": "bettervanilla:block/amber_concrete_powder",
+    "particle": "bettervanilla:block/amber_concrete_powder",
+    "wall": "bettervanilla:block/amber_concrete_powder",
+    "texture": "bettervanilla:block/amber_concrete_powder"
+  }
+}

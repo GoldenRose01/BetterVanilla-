@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "type=bottom": {
+      "model": "bettervanilla:block/amber_brick_slab"
+    },
+    "type=double": {
+      "model": "bettervanilla:block/amber_bricks"
+    },
+    "type=top": {
+      "model": "bettervanilla:block/amber_brick_slab_top"
+    }
+  }
+}

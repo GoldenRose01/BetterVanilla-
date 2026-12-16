@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/cauldron",
+  "textures": {
+    "inside": "bettervanilla:block/honey_cauldron_inner"
+  }
+}

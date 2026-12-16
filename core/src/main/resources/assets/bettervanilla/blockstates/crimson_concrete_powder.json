@@ -1,0 +1,21 @@
+{
+  "variants": {
+    "": [
+      {
+        "model": "bettervanilla:block/crimson_concrete_powder"
+      },
+      {
+        "model": "bettervanilla:block/crimson_concrete_powder",
+        "y": 90
+      },
+      {
+        "model": "bettervanilla:block/crimson_concrete_powder",
+        "y": 180
+      },
+      {
+        "model": "bettervanilla:block/crimson_concrete_powder",
+        "y": 270
+      }
+    ]
+  }
+}

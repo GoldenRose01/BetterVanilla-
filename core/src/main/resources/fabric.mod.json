@@ -23,6 +23,7 @@
       "it.bettervanilla.keepinventory.KeepInventoryMod",
       "it.bettervanilla.melon.MelonMod",
       "it.bettervanilla.recipes.RecipesMod",
+      "it.bettervanilla.savanna.SavannaMod",
       "it.bettervanilla.sniffer.SnifferMod",
       "it.bettervanilla.trainingdummy.TrainingDummyMod",
       "it.bettervanilla.treecut.TreeCutMod",
@@ -31,7 +32,8 @@
     ],
     "client": [
       "it.bettervanilla.elevators.ElevatorsClient",
-      "it.bettervanilla.trainingdummy.client.TrainingDummyClient"
+      "it.bettervanilla.trainingdummy.client.TrainingDummyClient",
+      "it.bettervanilla.savanna.client.TermiteClient"
     ],
     "modmenu": [
       "it.bettervanilla.treecut.client.BetterVanillaModMenuIntegration"
@@ -41,6 +43,14 @@
     "bettervanilla_beacon.mixins.json",
     "bettervanilla_cauldrons.mixins.json",
     "bettervanilla_easyanvils.mixins.json",
+    {
+      "config": "bettervanilla_dyes.mixins.json",
+      "environment": "client"
+    },
+    {
+      "config": "bettervanilla_termite.mixins.json",
+      "environment": "client"
+    },
     "bettervanilla_elevators.mixins.json",
     "bettervanilla_farmtools.mixins.json",
     "bettervanilla_keepinventory.mixins.json",

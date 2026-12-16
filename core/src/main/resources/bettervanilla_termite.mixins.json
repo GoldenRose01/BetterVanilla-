@@ -1,0 +1,9 @@
+{
+  "required": true,
+  "package": "it.bettervanilla.savanna.client.mixin",
+  "compatibilityLevel": "JAVA_25",
+  "client": ["EntityRenderersMixin"],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

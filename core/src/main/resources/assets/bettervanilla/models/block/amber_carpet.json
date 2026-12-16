@@ -1,0 +1,15 @@
+{
+  "parent": "minecraft:block/white_carpet",
+  "textures": {
+    "all": "bettervanilla:block/amber_wool",
+    "wool": "bettervanilla:block/amber_wool",
+    "pattern": "bettervanilla:block/amber_wool",
+    "top": "bettervanilla:block/amber_wool",
+    "side": "bettervanilla:block/amber_wool",
+    "bottom": "bettervanilla:block/amber_wool",
+    "end": "bettervanilla:block/amber_wool",
+    "particle": "bettervanilla:block/amber_wool",
+    "wall": "bettervanilla:block/amber_wool",
+    "texture": "bettervanilla:block/amber_wool"
+  }
+}
