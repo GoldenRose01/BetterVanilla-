@@ -1,5 +1,6 @@
 package it.bettervanilla.dyes;
 
+import it.bettervanilla.core.CreativeTabItems;
 import com.google.gson.JsonObject;
 import it.bettervanilla.core.BetterVanillaConfig;
 import it.bettervanilla.core.BetterVanillaTab;

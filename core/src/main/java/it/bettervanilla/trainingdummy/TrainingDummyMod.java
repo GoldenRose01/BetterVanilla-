@@ -2,14 +2,16 @@ package it.bettervanilla.trainingdummy;
 
 import com.google.gson.JsonObject;
 import it.bettervanilla.core.BetterVanillaConfig;
-import it.bettervanilla.core.BetterVanillaTab;
+import it.bettervanilla.core.CreativeTabItems;
 import it.bettervanilla.core.command.FeatureCommands;
 import it.bettervanilla.core.command.GameSetCommands;
 import net.fabricmc.api.ModInitializer;
+import net.fabricmc.fabric.api.particle.v1.FabricParticleTypes;
 import net.fabricmc.fabric.api.object.builder.v1.entity.FabricDefaultAttributeRegistry;
 import net.minecraft.core.BlockPos;
 import net.minecraft.core.Direction;
 import net.minecraft.core.Registry;
+import net.minecraft.core.particles.SimpleParticleType;
 import net.minecraft.core.registries.BuiltInRegistries;
 import net.minecraft.core.registries.Registries;
 import net.minecraft.resources.Identifier;
@@ -28,9 +30,10 @@ import net.minecraft.world.level.block.HorizontalDirectionalBlock;
  */
 public final class TrainingDummyMod implements ModInitializer {
     public static final String FEATURE = "training_dummy";
-    private static final Identifier ID = Identifier.fromNamespaceAndPath("bettervanilla", FEATURE);
+    private static final Identifier ID = Identifier.fromNamespaceAndPath("elevators", FEATURE);
     private static Item item;
     private static EntityType<TrainingDummyEntity> entityType;
+    private static SimpleParticleType numberParticle;
 
     @Override
     public void onInitialize() {
@@ -49,7 +52,11 @@ public final class TrainingDummyMod implements ModInitializer {
 
         ResourceKey<Item> key = ResourceKey.create(Registries.ITEM, ID);
         item = Registry.register(BuiltInRegistries.ITEM, key, new TrainingDummyItem(new Item.Properties().setId(key)));
-        BetterVanillaTab.add(item);
+        CreativeTabItems.addTo("functional_blocks", item);
+
+        // The floating damage number of a hit (Nekoma's NUMBER particle); the client supplies its provider.
+        numberParticle = Registry.register(BuiltInRegistries.PARTICLE_TYPE, ID.withPath(FEATURE + "_number"),
+                FabricParticleTypes.simple());
     }
 
     /** Whether the feature is switched on. Summoning, hits and the redstone output all check this. */
@@ -63,6 +70,10 @@ public final class TrainingDummyMod implements ModInitializer {
 
     public static EntityType<TrainingDummyEntity> entityType() {
         return entityType;
+    }
+
+    public static SimpleParticleType numberParticle() {
+        return numberParticle;
     }
 
     /**
