@@ -1,8 +1,6 @@
 {
   "type": "minecraft:simple_block",
-  "config": {
-    "to_place": {
-      "Name": "bettervanilla:termite_mound"
-    }
+  "to_place": {
+    "Name": "bettervanilla:termite_mound"
   }
 }

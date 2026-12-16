@@ -30,7 +30,8 @@
       "it.bettervanilla.villagertrade.VillagerTradeMod"
     ],
     "client": [
-      "it.bettervanilla.elevators.ElevatorsClient"
+      "it.bettervanilla.elevators.ElevatorsClient",
+      "it.bettervanilla.savanna.client.TermiteClient"
     ],
     "modmenu": [
       "it.bettervanilla.treecut.client.BetterVanillaModMenuIntegration"
@@ -41,6 +42,10 @@
     "bettervanilla_cauldrons.mixins.json",
     {
       "config": "bettervanilla_dyes.mixins.json",
+      "environment": "client"
+    },
+    {
+      "config": "bettervanilla_termite.mixins.json",
       "environment": "client"
     },
     "bettervanilla_elevators.mixins.json",

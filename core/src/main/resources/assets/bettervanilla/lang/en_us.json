@@ -94,5 +94,6 @@
   "block.bettervanilla.baobab_rope": "Baobab Rope",
   "block.bettervanilla.baobab_seeds": "Baobab Seeds",
   "block.bettervanilla.termite_mound": "Termite Mound",
-  "block.bettervanilla.hollow_log": "Hollow Log"
+  "block.bettervanilla.hollow_log": "Hollow Log",
+  "entity.bettervanilla.termite": "Termite"
 }

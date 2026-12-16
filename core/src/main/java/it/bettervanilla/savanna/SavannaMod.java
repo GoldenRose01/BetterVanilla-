@@ -7,6 +7,8 @@ import it.bettervanilla.core.CreativeTabItems;
 import it.bettervanilla.core.command.FeatureCommands;
 import it.bettervanilla.core.command.GameSetCommands;
 import net.fabricmc.api.ModInitializer;
+import net.fabricmc.fabric.api.object.builder.v1.entity.FabricDefaultAttributeRegistry;
+import net.minecraft.world.entity.EntityType;
 import net.minecraft.core.Registry;
 import net.minecraft.core.registries.Registries;
 import net.minecraft.core.registries.BuiltInRegistries;
@@ -94,6 +96,8 @@ public final class SavannaMod implements ModInitializer {
                 BlockBehaviour.Properties.ofFullCopy(Blocks.OAK_LOG), "hollow_log")));
         TERMITE_MOUND = register("termite_mound", new TermiteMoundBlock(withId(
                 BlockBehaviour.Properties.ofFullCopy(Blocks.DIRT), "termite_mound")), "natural_blocks");
+        EntityType<Termite> termite = Termite.register();
+        FabricDefaultAttributeRegistry.register(termite, Termite.createAttributes());
 
         // Baobabs grow in savanna biomes only, and only while the switch is on at startup.
         if (BetterVanillaConfig.enabled(FEATURE)) {

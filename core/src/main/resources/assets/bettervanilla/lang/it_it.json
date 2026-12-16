@@ -81,5 +81,6 @@
   "block.bettervanilla.baobab_rope": "Corda di baobab",
   "block.bettervanilla.baobab_seeds": "Semi di baobab",
   "block.bettervanilla.termite_mound": "Termitaio",
-  "block.bettervanilla.hollow_log": "Tronco cavo"
+  "block.bettervanilla.hollow_log": "Tronco cavo",
+  "entity.bettervanilla.termite": "Termite"
 }
