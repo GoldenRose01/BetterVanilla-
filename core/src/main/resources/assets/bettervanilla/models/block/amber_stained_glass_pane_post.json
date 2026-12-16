@@ -1,8 +1,13 @@
 {
   "parent": "minecraft:block/template_glass_pane_post",
   "textures": {
-    "pane": "bettervanilla:block/amber_stained_glass",
-    "edge": "bettervanilla:block/amber_stained_glass",
-    "particle": "bettervanilla:block/amber_stained_glass"
+    "pane": {
+      "force_translucent": true,
+      "sprite": "bettervanilla:block/amber_stained_glass"
+    },
+    "edge": {
+      "force_translucent": true,
+      "sprite": "bettervanilla:block/amber_stained_glass"
+    }
   }
 }

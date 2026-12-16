@@ -1,15 +1,6 @@
 {
   "parent": "minecraft:block/brick_wall_inventory",
   "textures": {
-    "all": "bettervanilla:block/amber_bricks",
-    "wool": "bettervanilla:block/amber_bricks",
-    "pattern": "bettervanilla:block/amber_bricks",
-    "top": "bettervanilla:block/amber_bricks",
-    "side": "bettervanilla:block/amber_bricks",
-    "bottom": "bettervanilla:block/amber_bricks",
-    "end": "bettervanilla:block/amber_bricks",
-    "particle": "bettervanilla:block/amber_bricks",
-    "wall": "bettervanilla:block/amber_bricks",
-    "texture": "bettervanilla:block/amber_bricks"
+    "wall": "bettervanilla:block/amber_bricks"
   }
 }
