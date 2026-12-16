@@ -35,7 +35,7 @@ import net.minecraft.world.level.block.state.BlockState;
 
 /**
  * Baobab wood from Nekoma's Fixed: logs, stripped logs, planks, stairs, slab, fence and leaves. Logs craft into
- * planks, so the baobab set fits the normal wood set. The sapling, tree, fruit and rope are included; seeds, termites and hollow logs are not yet. Everything is gated by the "savanna" switch.
+ * planks, so the baobab set fits the normal wood set. The sapling, tree, fruit, rope and seeds are included; termites and hollow logs are not yet. Everything is gated by the "savanna" switch.
  */
 public final class SavannaMod implements ModInitializer {
     public static final String FEATURE = "savanna";
@@ -51,6 +51,7 @@ public final class SavannaMod implements ModInitializer {
     public static Block BAOBAB_LEAVES;
     public static Block BAOBAB_FRUIT;
     public static Block BAOBAB_ROPE;
+    public static Block BAOBAB_SEEDS;
 
     /** Grows the sapling into the baobab tree. */
     private static final TreeGrower BAOBAB_GROWER = new TreeGrower(WeightedList.of(BAOBAB_TREE),
@@ -81,6 +82,8 @@ public final class SavannaMod implements ModInitializer {
                 BlockBehaviour.Properties.ofFullCopy(Blocks.OAK_LEAVES).noCollision(), "baobab_fruit")));
         BAOBAB_ROPE = registerUnplaceable("baobab_rope", new BaobabRopeBlock(withId(
                 BlockBehaviour.Properties.ofFullCopy(Blocks.VINE), "baobab_rope")));
+        BAOBAB_SEEDS = register("baobab_seeds", new BaobabSeedsBlock(withId(
+                BlockBehaviour.Properties.ofFullCopy(Blocks.OAK_LEAVES).noCollision(), "baobab_seeds")), "natural_blocks");
         register("baobab_sapling", new SaplingBlock(BAOBAB_GROWER, withId(
                 BlockBehaviour.Properties.ofFullCopy(Blocks.OAK_SAPLING), "baobab_sapling")), "natural_blocks");
 
