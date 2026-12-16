@@ -72,5 +72,9 @@
   "block.bettervanilla.amber_shulker_box": "Scatola shulker ambra",
   "block.bettervanilla.aqua_shulker_box": "Scatola shulker acqua",
   "block.bettervanilla.crimson_shulker_box": "Scatola shulker cremisi",
-  "block.bettervanilla.indigo_shulker_box": "Scatola shulker indaco"
+  "block.bettervanilla.indigo_shulker_box": "Scatola shulker indaco",
+  "item.bettervanilla.amber_harness": "Imbracatura ambra",
+  "item.bettervanilla.aqua_harness": "Imbracatura acqua",
+  "item.bettervanilla.crimson_harness": "Imbracatura cremisi",
+  "item.bettervanilla.indigo_harness": "Imbracatura indaco"
 }

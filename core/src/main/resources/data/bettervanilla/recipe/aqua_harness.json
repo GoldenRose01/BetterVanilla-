@@ -1,0 +1,19 @@
+{
+  "fabric:load_conditions": [
+    {
+      "condition": "bettervanilla:feature_enabled",
+      "feature": "dyes"
+    }
+  ],
+  "type": "minecraft:crafting_shapeless",
+  "category": "equipment",
+  "group": "harness_dye",
+  "ingredients": [
+    "bettervanilla:aqua_dye",
+    "minecraft:white_harness"
+  ],
+  "result": {
+    "id": "bettervanilla:aqua_harness",
+    "count": 1
+  }
+}

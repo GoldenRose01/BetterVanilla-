@@ -12,6 +12,12 @@ import net.minecraft.core.registries.Registries;
 import net.minecraft.resources.Identifier;
 import net.minecraft.resources.ResourceKey;
 import net.minecraft.core.component.DataComponents;
+import net.minecraft.core.HolderSet;
+import net.minecraft.world.entity.EntityType;
+import net.minecraft.world.entity.EquipmentSlot;
+import net.minecraft.world.item.equipment.Equippable;
+import net.minecraft.world.item.equipment.EquipmentAsset;
+import net.minecraft.world.item.equipment.EquipmentAssets;
 import net.minecraft.world.item.BlockItem;
 import net.minecraft.world.item.DyeColor;
 import net.minecraft.world.item.BundleItem;
@@ -75,6 +81,21 @@ public final class DyesMod implements ModInitializer {
             Registry.register(BuiltInRegistries.ITEM, bedId, bedItem);
             bedItem.registerBlocks(Item.BY_BLOCK, bedItem);
             CreativeTabItems.addTo("colored_blocks", bedItem);
+        }
+
+        // Harnesses for the happy ghast: an equipment asset per colour with its own layer texture.
+        HolderSet<EntityType<?>> happyGhast = HolderSet.direct(
+                BuiltInRegistries.ENTITY_TYPE.get(Identifier.withDefaultNamespace("happy_ghast")).orElseThrow());
+        for (int i = 0; i < DyedBlocks.COLORS.length; i++) {
+            Identifier id = Identifier.fromNamespaceAndPath(NAMESPACE, DyedBlocks.COLORS[i] + "_harness");
+            Equippable equippable = Equippable.builder(EquipmentSlot.BODY)
+                    .setAsset(ResourceKey.create(EquipmentAssets.ROOT_ID, id))
+                    .setAllowedEntities(happyGhast)
+                    .build();
+            Item harness = Registry.register(BuiltInRegistries.ITEM, id,
+                    new Item(new Item.Properties().setId(ResourceKey.create(Registries.ITEM, id)).stacksTo(1)
+                            .component(DataComponents.EQUIPPABLE, equippable)));
+            CreativeTabItems.addTo("tools_and_utilities", harness);
         }
 
         for (int i = 0; i < DyedBlocks.COLORS.length; i++) {

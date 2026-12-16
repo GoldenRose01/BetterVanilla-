@@ -85,5 +85,9 @@
   "block.bettervanilla.amber_shulker_box": "Amber Shulker Box",
   "block.bettervanilla.aqua_shulker_box": "Aqua Shulker Box",
   "block.bettervanilla.crimson_shulker_box": "Crimson Shulker Box",
-  "block.bettervanilla.indigo_shulker_box": "Indigo Shulker Box"
+  "block.bettervanilla.indigo_shulker_box": "Indigo Shulker Box",
+  "item.bettervanilla.amber_harness": "Amber Harness",
+  "item.bettervanilla.aqua_harness": "Aqua Harness",
+  "item.bettervanilla.crimson_harness": "Crimson Harness",
+  "item.bettervanilla.indigo_harness": "Indigo Harness"
 }
