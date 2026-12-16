@@ -8,11 +8,33 @@ import net.minecraft.client.model.geom.builders.CubeListBuilder;
 import net.minecraft.client.model.geom.builders.LayerDefinition;
 import net.minecraft.client.model.geom.builders.MeshDefinition;
 import net.minecraft.client.model.geom.builders.PartDefinition;
+import net.minecraft.core.Rotations;
 
 /** The dummy's humanoid model, geometry taken from Nekoma's Fixed (64x64 texture, slim or wide arms). */
 public final class TrainingDummyModel extends HumanoidModel<TrainingDummyRenderState> {
     public TrainingDummyModel(ModelPart root) {
         super(root);
+    }
+
+    /** Applies the synced pose (degrees) on top of the default animation; a missing pose leaves the part alone. */
+    @Override
+    public void setupAnim(TrainingDummyRenderState state) {
+        super.setupAnim(state);
+        applyPose(this.head, state.headPose);
+        applyPose(this.body, state.bodyPose);
+        applyPose(this.leftArm, state.leftArmPose);
+        applyPose(this.rightArm, state.rightArmPose);
+        applyPose(this.leftLeg, state.leftLegPose);
+        applyPose(this.rightLeg, state.rightLegPose);
+    }
+
+    private static void applyPose(ModelPart part, Rotations pose) {
+        if (pose == null) {
+            return;
+        }
+        part.xRot = (float) Math.toRadians(pose.x());
+        part.yRot = (float) Math.toRadians(pose.y());
+        part.zRot = (float) Math.toRadians(pose.z());
     }
 
     public static LayerDefinition createLayer(boolean slim) {

@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "waterlogged=false": {
+      "model": "elevators:block/glow_torch_off"
+    },
+    "waterlogged=true": {
+      "model": "elevators:block/glow_torch"
+    }
+  }
+}
