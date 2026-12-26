@@ -21,7 +21,6 @@ core/src/main/java/it/bettervanilla/
   glisteringmelon/         optional placeable glistering melon block (off by default)
   trainingdummy/           optional training dummy (off by default)
   farmtools/ dyes/ recipes/ sniffer/   further features
-rust/                      Horizon package (separate build, not part of Gradle)
 jar/                       previously released JARs (kept for reference and migration)
 ```
 
